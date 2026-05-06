@@ -1,0 +1,91 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "한국장학재단",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ]
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "학자금",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ]
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "지원",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ]
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "정보",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ]
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,6 @@
+20:33:18 | config.logging_setup | INFO | Logging to /Users/moonshim/PycharmProjects/PythonProject/data/test0506/logs/20260506_203318.log
+20:33:19 | module.data_setup.json_loader | INFO | Processing 180 rows from json.xlsx
+20:33:19 | module.data_setup.json_loader | INFO | Wrote 180 JSON files to /Users/moonshim/PycharmProjects/PythonProject/data/test0506/json
+20:33:19 | module.data_setup.query_loader | INFO | Processing 20 rows from queries.xlsx
+20:33:19 | module.data_setup.query_loader | INFO | Wrote 20 query files to /Users/moonshim/PycharmProjects/PythonProject/data/test0506/query
+20:33:19 | process.setup_workspace | INFO | Workspace /Users/moonshim/PycharmProjects/PythonProject/data/test0506 ready: 180 documents, 20 queries

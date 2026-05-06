@@ -1,0 +1,26 @@
+{
+    "name": "국립암센터_국가암정보센터 통계로 보는 암",
+    "description": "이 데이터는 국립암센터 국가암정보센터에서 제공하는 통계로 보는 암 관련 정보를 제공하는 오픈 API입니다. 암 발생률, 생존율, 사망률, 환자 수 등 다양한 암 통계 지표를 연도별, 성별, 연령별로 확인할 수 있으며, 암 관리 정책 수립과 연구에 활용됩니다. 본 데이터는 암 역학 연구, 공공보건 정책 및 암 예방 활동에 유용하며, 국립암센터 국가암정보센터의 통계로 보는 암 카테고리에서도 확인 가능합니다. URL : https://cancer.go.kr/lay1/S1T639C640/contents.do",
+    "url": "https://www.data.go.kr/data/15122208/openapi.do",
+    "keywords": "국가암정보센터,암,암정보,암환자수,발생률,암통계,의료 데이터,공공 보건 데이터",
+    "license": "공공저작물_출처표시 + 상업적 이용금지 + 변경금지",
+    "dateCreated": "2023-09-04",
+    "dateModified": "2025-05-29",
+    "datePublished": "2023-09-04",
+    "creator": {
+        "name": "국립암센터",
+        "contactPoint": {
+            "contactType": "암지식정보센터",
+            "telephone": "031-920-2023",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "보건 - 보건의료",
+    "encodingFormat": "TEXT",
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "augmeta": "암, 암 발생, 암 생존, 암 사망, 암 환자, 암 통계, 연도별 통계, 성별 통계, 연령별 통계, 암 관리 정책, 암 연구, 공공보건, 암 예방, 국립암센터, 국가암정보센터, 의료 데이터, 공공 데이터"
+}

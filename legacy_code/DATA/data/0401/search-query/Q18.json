@@ -1,0 +1,598 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "should": [
+                {
+                    "bool": {
+                        "must": [
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "고등교육",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "고등교육기관",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "대학교육",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "고등교육정책",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "고등교육통계",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "고등교육법",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "고등교육기관현황",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "졸업 후",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "졸업자 진로",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "졸업자 현황",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "졸업생 추적조사",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "졸업생 진로현황",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "졸업생 사회진출",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "졸업자 사후관리",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "취업률",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "취업자 비율",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "취업통계",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "고용률",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "졸업생 취업률",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "취업성과지표",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "취업현황",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            }
+                        ],
+                        "boost": 10.0
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "고등교육",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고등교육기관",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "대학교육",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고등교육정책",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고등교육통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고등교육법",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고등교육기관현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "졸업 후",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "졸업자 진로",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "졸업자 현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "졸업생 추적조사",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "졸업생 진로현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "졸업생 사회진출",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "졸업자 사후관리",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "취업률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "취업자 비율",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "취업통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고용률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "졸업생 취업률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "취업성과지표",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "취업현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1,
+                        "boost": 1.0
+                    }
+                }
+            ],
+            "minimum_should_match": 1
+        }
+    }
+}

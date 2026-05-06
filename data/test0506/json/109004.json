@@ -1,0 +1,28 @@
+{
+    "name": "국립암센터_담도암 레지스트리 메타정보",
+    "alternateName": "국립암센터_담도암 레지스트리 메타정보_20200110",
+    "description": "이 데이터는 국립암센터에서 구축한 담도암 레지스트리 메타정보( 제공 데이터 항목, 타입, 사이즈, 항목별건수, 샘플데이터 등)로, 담도암 환자의 진단, 치료, 경과, 생존 정보 등 전 주기적 임상 정보를 체계적으로 수록하고 있습니다. 포함 항목은 환자의 기본 인구통계학적 정보, 병리학적 진단, 병기(TNM 등), 조직학적 아형, 유전자 변이 결과, 수술 및 항암치료, 방사선치료 정보, 치료반응 평가, 재발 여부, 사망정보 등입니다. 해당 레지스트리는 담도암의 특성과 치료 반응, 생존율, 재발률 등 주요 임상 지표 분석에 활용할 수 있습니다.",
+    "url": "https://www.data.go.kr/data/15048698/fileData.do",
+    "keywords": "암검진,코호트,담도암,진단정보,치료이력,메타 데이터,의료 데이터,공공 보건 데이터",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2020-07-10",
+    "dateModified": "2025-06-05",
+    "datePublished": "2020-07-10",
+    "creator": {
+        "name": "국립암센터",
+        "contactPoint": {
+            "contactType": "암빅데이터센터",
+            "telephone": "031-920-0771",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "보건 - 보건의료",
+    "datasetTimeInterval": "수시 (1회성 데이터)",
+    "encodingFormat": "CSV",
+    "legislation": "국가정보화기본법",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

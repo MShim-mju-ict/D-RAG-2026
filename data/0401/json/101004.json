@@ -1,0 +1,28 @@
+{
+    "name": "서울특별시 서초구_코로나 사망자 월별 현황",
+    "alternateName": "서울특별시 서초구_코로나 사망자 월별 현황_20230831",
+    "description": "서울특별시 서초구 코로나 사망자 월별 현황에 대한 데이터로 2020년부터 2023년 8월까지 코로나 사망자 수에 대한 정보를 제공합니다. 정부 방침에 따라 23년8월31일부터 코로나19 감염병을 2급에서 4급으로 하향하여 추후 집계하지 않습니다. 본 자료는 지역 내 감염병 확산 및 대응 상황을 분석하는 데 활용할 수 있으며, 감염병 관련 정책 수립, 보건의료 자원 배분, 시민 건강 안전 확보 등을 위한 기초 자료로서의 가치가 있다. 공공 보건의 투명성과 데이터 기반 행정 강화를 위해 개방되며, 사용자는 이를 통해 시기별 사망자 변동 양상 및 누적 규모를 명확히 파악할 수 있다.",
+    "url": "https://www.data.go.kr/data/15105013/fileData.do",
+    "keywords": "코로나,사망자,월별 현황,코로나19,코로나통계,감염병통계,보건의료,질병관리",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2025-02-04",
+    "dateModified": "2026-01-21",
+    "datePublished": "2025-02-04",
+    "creator": {
+        "name": "서울특별시 서초구",
+        "contactPoint": {
+            "contactType": "스마트도시과",
+            "telephone": "02-2155-6432",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "보건 - 보건의료",
+    "datasetTimeInterval": "수시 (1회성 데이터)",
+    "encodingFormat": "CSV",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

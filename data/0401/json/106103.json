@@ -1,0 +1,28 @@
+{
+    "name": "보건복지부_치매환자 등록 현황",
+    "alternateName": "보건복지부_치매환자 등록 현황_20231231",
+    "description": "보건복지부에서 2015년부터 2023년까지 치매환자 등록 현황 데이터를 시도별/성별로 분류하여 데이터를 제공하고 있습니다. <통계 이용 시 주의사항> 1) 2018년부터 치매안심통합관리시스템(Ansys)을 통하여 중복자 및 사망자 자료를 정비하여 제공하고 있습니다. 2) 치매 환자：치매안심센터 또는 의료기관에서 치매 진단을 받은 자를 의미합니다. 3) 조사방법：치매안심센터 전산시스템(ANSYS)에 등록된 자료를 취합하여 작성하였습니다. 4) 조사체계：보건복지부 ↔ 중앙치매센터",
+    "url": "https://www.data.go.kr/data/15128068/fileData.do",
+    "keywords": "치매,환자,치매안심센터,치매등록,시도,데이터,성별",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2025-05-08",
+    "dateModified": "2025-06-11",
+    "datePublished": "2025-05-08",
+    "creator": {
+        "name": "보건복지부",
+        "contactPoint": {
+            "contactType": "정보통계담당관",
+            "telephone": "044-202-2239",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "사회복지 - 사회복지일반",
+    "datasetTimeInterval": "연간",
+    "encodingFormat": "CSV",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

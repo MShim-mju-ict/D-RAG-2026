@@ -1,0 +1,28 @@
+{
+    "name": "서울특별시 서대문구_성별 외국인 현황",
+    "alternateName": "서울특별시 서대문구_성별 외국인 현황_20250723",
+    "description": "서울특별시 서대문구 관내에 현재 거주하고 있는 외국인의 (국적별 인원 및 성별 인원) 통계에 대한 데이터를 제공합니다. 이 데이터는 외국인 관련 정책을 수립하는 데 있어 기초 자료로 이용할 수 있습니다. 예를 들어, 특정 국적의 외국인 수가 급증하는 지역을 파악하여 다문화 지원 센터를 확충하거나, 체류 자격별 인원 분포를 분석하여 외국인 노동자나 유학생을 위한 맞춤형 정책을 마련하는 데 활용할 수 있습니다. 또한, 외국인들이 주로 거주하는 지역의 특성을 분석하여 지역 사회와의 통합을 위한 프로그램을 개발하는 데도 유용합니다.",
+    "url": "https://www.data.go.kr/data/15055366/fileData.do",
+    "keywords": "외국인,성별,통계,국적별,외국인 현황",
+    "license": "공공저작물_출처표시",
+    "dateCreated": "2021-08-25",
+    "dateModified": "2025-08-07",
+    "datePublished": "2021-08-25",
+    "creator": {
+        "name": "서울특별시 서대문구",
+        "contactPoint": {
+            "contactType": "스마트정보과",
+            "telephone": "02-330-8732",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "일반공공행정 - 일반행정",
+    "datasetTimeInterval": "수시 (자동 갱신)",
+    "encodingFormat": "CSV",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

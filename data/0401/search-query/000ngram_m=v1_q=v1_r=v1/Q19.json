@@ -1,0 +1,75 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "안양시",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "학원",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "주소",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "name": "제주특별자치도_연령별외국인등록현황",
+    "alternateName": "제주특별자치도_연령별외국인등록현황_20231101",
+    "description": "\"제주특별자치도 내 연령별 외국인 등록현황 데이터를 제공합니다. 항목: 연령구분(9세이하~70세이상), 성별 등 *자료: 행정안전부, 지방자치단체 외국인주민 현황 통계표(2023.11.1. 기준) *본 통계는 법무부에서 발표하는 '지역별 등록외국인 현황'과 작성기준 및 기준일자가 다르므로 통계 이용시 유의하시기 바랍니다. 자세한 사항은 제주도청 홈페이지에서 확인하시기 바랍니다. https://www.jeju.go.kr/open/open/iopenboard.htm?category=1139\" ",
+    "url": "https://www.data.go.kr/data/15045326/fileData.do",
+    "keywords": "외국인주민,국적취득자,외국인근로자,결혼이민자,유학생,외국국적동포,인구현황,나이",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2025-06-05",
+    "dateModified": "2025-06-05",
+    "datePublished": "2025-06-05",
+    "creator": {
+        "name": "제주특별자치도",
+        "contactPoint": {
+            "contactType": "디지털혁신과",
+            "telephone": "064-710-2584",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "대한민국 제주도",
+    "temporalCoverage": "",
+    "additionalType": "일반공공행정 - 일반행정",
+    "datasetTimeInterval": "연간",
+    "encodingFormat": "CSV",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

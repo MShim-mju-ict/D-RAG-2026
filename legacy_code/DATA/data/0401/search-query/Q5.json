@@ -1,0 +1,409 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "should": [
+                {
+                    "bool": {
+                        "must": [
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "건강검진",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "국가건강검진",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "정기건강진단",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "건강진단",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "의료검진",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "종합건강검진",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "공공보건의료검진",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "수검율",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "건강검진 수검률",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "검진 참여율",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "검진 이행률",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "국가건강검진 수검률",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "의료검진 수검률",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "공공보건사업 수검률",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            }
+                        ],
+                        "boost": 10.0
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "건강검진",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "국가건강검진",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "정기건강진단",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "건강진단",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "의료검진",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "종합건강검진",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "공공보건의료검진",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "수검율",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "건강검진 수검률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "검진 참여율",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "검진 이행률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "국가건강검진 수검률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "의료검진 수검률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "공공보건사업 수검률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1,
+                        "boost": 1.0
+                    }
+                }
+            ],
+            "minimum_should_match": 1
+        }
+    }
+}

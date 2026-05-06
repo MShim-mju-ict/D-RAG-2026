@@ -1,0 +1,1252 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "should": [
+                {
+                    "bool": {
+                        "must": [
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*대학수학시험능력시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*대학수학시험능력시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*대학수학시험능력시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*대학수학시험능력시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*대학수학시험능력시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*수능*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*수능*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*수능*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*수능*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*수능*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*대학입시시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*대학입시시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*대학입시시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*대학입시시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*대학입시시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*학력평가시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*학력평가시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*학력평가시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*학력평가시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*학력평가시험*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*대입수능*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*대입수능*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*대입수능*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*대입수능*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*대입수능*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*연도별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*연도별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*연도별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*연도별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*연도별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*연도간*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*연도간*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*연도간*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*연도간*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*연도간*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*년도별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*년도별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*년도별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*년도별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*년도별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*연도구분*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*연도구분*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*연도구분*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*연도구분*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*연도구분*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*년도경과*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*년도경과*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*년도경과*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*년도경과*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*년도경과*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*응시자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*응시자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*응시자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*응시자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*응시자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*지원자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*지원자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*지원자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*지원자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*지원자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*수험생 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*수험생 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*수험생 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*수험생 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*수험생 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*시험자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*시험자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*시험자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*시험자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*시험자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*등록자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*등록자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*등록자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*등록자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*등록자 수*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            }
+                        ],
+                        "boost": 10.0
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*대학수학시험능력시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*대학수학시험능력시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*대학수학시험능력시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*대학수학시험능력시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*대학수학시험능력시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*수능*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*수능*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*수능*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*수능*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*수능*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*대학입시시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*대학입시시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*대학입시시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*대학입시시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*대학입시시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*학력평가시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*학력평가시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*학력평가시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*학력평가시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*학력평가시험*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*대입수능*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*대입수능*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*대입수능*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*대입수능*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*대입수능*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*연도별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*연도별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*연도별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*연도별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*연도별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*연도간*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*연도간*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*연도간*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*연도간*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*연도간*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*년도별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*년도별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*년도별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*년도별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*년도별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*연도구분*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*연도구분*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*연도구분*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*연도구분*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*연도구분*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*년도경과*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*년도경과*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*년도경과*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*년도경과*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*년도경과*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*응시자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*응시자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*응시자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*응시자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*응시자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*지원자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*지원자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*지원자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*지원자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*지원자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*수험생 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*수험생 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*수험생 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*수험생 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*수험생 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*시험자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*시험자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*시험자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*시험자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*시험자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*등록자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*등록자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*등록자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*등록자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*등록자 수*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1,
+                        "boost": 1.0
+                    }
+                }
+            ],
+            "minimum_should_match": 1
+        }
+    }
+}

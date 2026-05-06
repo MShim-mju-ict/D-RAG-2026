@@ -1,0 +1,520 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "should": [
+                {
+                    "bool": {
+                        "must": [
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "서울시 구별",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "서울특별시 행정구역",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "서울특별시 자치구",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "서울특별시 구별 현황",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "서울특별시 구별 통계",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "서울특별시 구별 분포",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "초등학생 수",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "초등학교 학생 수",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "초등교육 학생 수",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "초등학교 재학생 수",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "초등학교 학령인구",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "초등학교 학생 현황",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "통계",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "통계자료",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "통계정보",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "통계 데이터",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "통계현황",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "통계지표",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            }
+                        ],
+                        "boost": 10.0
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "서울시 구별",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울특별시 행정구역",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울특별시 자치구",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울특별시 구별 현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울특별시 구별 통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울특별시 구별 분포",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "초등학생 수",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "초등학교 학생 수",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "초등교육 학생 수",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "초등학교 재학생 수",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "초등학교 학령인구",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "초등학교 학생 현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "통계자료",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "통계정보",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "통계 데이터",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "통계현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "통계지표",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1,
+                        "boost": 1.0
+                    }
+                }
+            ],
+            "minimum_should_match": 1
+        }
+    }
+}

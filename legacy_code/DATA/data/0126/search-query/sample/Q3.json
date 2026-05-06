@@ -1,0 +1,292 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "should": [
+                {
+                    "bool": {
+                        "must": [
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*서울*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*서울*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*서울*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*서울*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*서울*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*원인별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*원인별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*원인별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*원인별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*원인별*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*사망율*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*사망율*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*사망율*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*사망율*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*사망율*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            }
+                        ],
+                        "boost": 10.0
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*서울*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*서울*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*서울*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*서울*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*서울*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*원인별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*원인별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*원인별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*원인별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*원인별*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*사망율*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*사망율*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*사망율*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*사망율*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*사망율*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1,
+                        "boost": 1.0
+                    }
+                }
+            ],
+            "minimum_should_match": 1
+        }
+    }
+}

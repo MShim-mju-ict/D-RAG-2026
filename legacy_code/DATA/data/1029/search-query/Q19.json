@@ -1,0 +1,1252 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "should": [
+                {
+                    "bool": {
+                        "must": [
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*안양시*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*안양시*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*안양시*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*안양시*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*안양시*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*안양시청*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*안양시청*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*안양시청*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*안양시청*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*안양시청*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*안양시 지역*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*안양시 지역*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*안양시 지역*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*안양시 지역*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*안양시 지역*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*안양 지역사회*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*안양 지역사회*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*안양 지역사회*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*안양 지역사회*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*안양 지역사회*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*경기도 안양시*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*경기도 안양시*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*경기도 안양시*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*경기도 안양시*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*경기도 안양시*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*학원*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*학원*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*학원*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*학원*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*학원*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*교육기관*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*교육기관*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*교육기관*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*교육기관*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*교육기관*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*사설 교육기관*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*사설 교육기관*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*사설 교육기관*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*사설 교육기관*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*사설 교육기관*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*보습학원*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*보습학원*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*보습학원*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*보습학원*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*보습학원*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*교육 시설*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*교육 시설*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*교육 시설*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*교육 시설*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*교육 시설*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*주소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*주소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*주소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*주소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*주소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*위치정보*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*위치정보*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*위치정보*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*위치정보*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*위치정보*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*지번*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*지번*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*지번*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*지번*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*지번*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*도로명 주소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*도로명 주소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*도로명 주소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*도로명 주소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*도로명 주소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*주소지*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*주소지*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*주소지*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*주소지*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*주소지*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            }
+                        ],
+                        "boost": 10.0
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*안양시*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*안양시*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*안양시*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*안양시*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*안양시*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*안양시청*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*안양시청*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*안양시청*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*안양시청*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*안양시청*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*안양시 지역*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*안양시 지역*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*안양시 지역*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*안양시 지역*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*안양시 지역*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*안양 지역사회*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*안양 지역사회*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*안양 지역사회*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*안양 지역사회*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*안양 지역사회*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*경기도 안양시*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*경기도 안양시*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*경기도 안양시*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*경기도 안양시*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*경기도 안양시*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*학원*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*학원*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*학원*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*학원*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*학원*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*교육기관*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*교육기관*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*교육기관*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*교육기관*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*교육기관*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*사설 교육기관*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*사설 교육기관*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*사설 교육기관*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*사설 교육기관*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*사설 교육기관*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*보습학원*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*보습학원*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*보습학원*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*보습학원*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*보습학원*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*교육 시설*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*교육 시설*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*교육 시설*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*교육 시설*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*교육 시설*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*주소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*주소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*주소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*주소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*주소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*위치정보*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*위치정보*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*위치정보*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*위치정보*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*위치정보*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*지번*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*지번*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*지번*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*지번*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*지번*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*도로명 주소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*도로명 주소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*도로명 주소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*도로명 주소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*도로명 주소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*주소지*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*주소지*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*주소지*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*주소지*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*주소지*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1,
+                        "boost": 1.0
+                    }
+                }
+            ],
+            "minimum_should_match": 1
+        }
+    }
+}

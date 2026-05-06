@@ -1,0 +1,26 @@
+{
+    "name": "국민건강보험공단_특정 질환별 연도별 진료현황",
+    "alternateName": "국민건강보험공단_특정 질환별 연도별 진료현황_20211231",
+    "description": "2018년~2021년 특정 행위코드분류별 진료 인원 현황( 1. 수진기준(한의분류 제외, 약국 제외) 연령(연말기준) 2. 건강보험 급여실적(의료급여 제외)이며, 비급여는 제외...2022년6월 지급분까지 반영 * 연도별 수가코드 중복을 제외한 실제 진료인원이며, 개별 환자별 입원 일수는 부존재정보 - \"*\" 는 5이하의 값으로 개인정보보호를 위하여 \"*\" 처리함 ",
+    "url": "https://www.data.go.kr/data/15102482/fileData.do",
+    "keywords": "연령별,연도별,진료인원",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2022-07-19",
+    "dateModified": "2022-07-20",
+    "datePublished": "2022-07-19",
+    "creator": {
+        "name": "국민건강보험공단",
+        "contactPoint": {
+            "contactType": "빅데이터통계부",
+            "telephone": "033-736-3463",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "additionalType": "보건 - 건강보험",
+    "datasetTimeInterval": "수시 (1회성 데이터)",
+    "encodingFormat": "XLSX",
+    "legislation": "국민건강보험법제 14조제1항 , 동법 시행령 제9조의2(공단의 업무)",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

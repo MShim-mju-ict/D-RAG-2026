@@ -1,0 +1,29 @@
+{
+    "name": "한국장학재단_학자금지원정보(대학생)",
+    "alternateName": "한국장학재단_학자금지원정보(대학생)_20260109",
+    "description": "한국장학재단, 전국 지자체, 민간장학재단, 대학 등에서 대학생 및 대학원생을 대상으로 지원하는 학자금 정보(운영기관, 상품명, 상품구분, 학자금 지원 유형, 신청대상, 신청기간, 지원금액, 지원인원 등)입니다. 학자금 지원정보(대학생)에 관한 자세한 정보는 재단 홈페이지(https://portal.kosaf.go.kr/CO/jspAction.do?forwardOnlyFlag=N&forwardPage=pt/sm/cstmdsgngoods/PTSMCstmDsgnGoods_10M&beanName=PTSMCstmDsgnGoodsSVC&methodName=getItgnSrchCstmDsgnGoodsList&inputVOName=kr.go.kosaf.portal.pt.sm.cstmdsgngoods.svc.PTSMCstmDsgnGoodsSVO&ignoreSession=Y&no=1&lgclMenuClssCd=ss02&smclMenuClssCd=ss0201&naviParam=MK,01,01,01)를 참고바랍니다. ",
+    "url": "https://www.data.go.kr/data/15028252/fileData.do",
+    "keywords": "장학금,학자금,스마트맞춤설계,대학생,청년",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2026-01-15",
+    "dateModified": "2026-01-15",
+    "datePublished": "2026-01-15",
+    "creator": {
+        "name": "한국장학재단",
+        "contactPoint": {
+            "contactType": "장학사업점검부",
+            "telephone": "053-238-2412",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "교육 - 고등교육",
+    "datasetTimeInterval": "월간",
+    "encodingFormat": "CSV",
+    "legislation": "보유근거: 한국장학재단 설립 등에 관한 법률 제15조3항, 4의2",
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "augmeta": "장학금, 학자금, 스마트맞춤설계, 대학생, 청년, 2026년, 월별, 한국장학재단, 전국, 지자체, 민간장학재단, 대학, 운영기관, 지원 유형, 신청 대상, 신청 기간, 지원 금액, 지원 인원, 교육, 고등교육"
+}

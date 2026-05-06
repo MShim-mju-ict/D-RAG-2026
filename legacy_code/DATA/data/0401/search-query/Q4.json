@@ -1,0 +1,598 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "should": [
+                {
+                    "bool": {
+                        "must": [
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "약국",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "의약품 판매업소",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "의약품 취급업소",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "약사법상 약국",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "의료기관 외 의약품 판매소",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "약국 개설 등록",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "약국 영업 신고",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "현황",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "실태",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "통계",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "현행 상태",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "운영 현황",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "현황 자료",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "현황 보고",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "정보",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "데이터",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "자료",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "공공데이터",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "행정정보",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "통계자료",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "정보 제공",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            }
+                        ],
+                        "boost": 10.0
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "약국",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "의약품 판매업소",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "의약품 취급업소",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "약사법상 약국",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "의료기관 외 의약품 판매소",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "약국 개설 등록",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "약국 영업 신고",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "실태",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "현행 상태",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "운영 현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "현황 자료",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "현황 보고",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "정보",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "데이터",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "자료",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "공공데이터",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "행정정보",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "통계자료",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "정보 제공",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1,
+                        "boost": 1.0
+                    }
+                }
+            ],
+            "minimum_should_match": 1
+        }
+    }
+}

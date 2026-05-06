@@ -1,0 +1,26 @@
+{
+    "name": "서울특별시_코로나19 자치구별 확진자 및 사망자 현황",
+    "alternateName": "서울특별시_코로나19 자치구별 확진자 및 사망자 현황_20231020",
+    "description": "서울특별시 기준의 코로나19 자치구별 확진자 및 사망자 현황입니다. ※ 데이터는 잠정통계로 질병관리청 조사 결과에 따라 수시 변동될 수 있습니다.",
+    "url": "https://www.data.go.kr/data/15081054/fileData.do",
+    "keywords": "확진자,코로나,사망자",
+    "license": "공공저작물_출처표시",
+    "dateCreated": "2021-05-03",
+    "dateModified": "2023-10-23",
+    "datePublished": "2021-05-03",
+    "creator": {
+        "name": "서울특별시",
+        "contactPoint": {
+            "contactType": "감염병연구센터",
+            "telephone": "02-2133-9477",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "additionalType": "보건 - 보건의료",
+    "datasetTimeInterval": "수시 (1회성 데이터)",
+    "encodingFormat": "XLSX",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

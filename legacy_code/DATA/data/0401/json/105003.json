@@ -1,0 +1,25 @@
+{
+    "name": "경상북도 영주시_임상병리검사업무현황",
+    "description": "영주시 임상병리검사 업무에 대한 현황 정보를 제공하는 API로 검사종류, 검사건수, 시기, 대상, 항목 등 주요 진단 검사 데이터에 대한 접근을 가능하게 합니다. 지역 내 공공의료기관에서 실시한 검사 실적을 확인함으로써 지역 보건 의료에 대한 이해를 높일 수 있습니다. 또한 질병 발생 동향을 모니터링하고 예방접종이나 건강검진 정책 수립 시 참고자료로 활용할 수 있으며, 감염병 대응 등에 있어 데이터 기반 의사결정을 지원하는데 효과적입니다. 기타 지역 보건 자원 분석 등 다양한 헬스케어 비즈니스에 활용될 수 있습니다. 본 API는 REST방식이며 JSON포맷을 제공합니다.",
+    "url": "https://www.data.go.kr/data/15110927/openapi.do",
+    "keywords": "진단검사통계,병리분석현황,공공보건,진료지원,지역의료,검체처리흐름,의료운영,헬스케어",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2022-12-21",
+    "dateModified": "2025-07-02",
+    "datePublished": "2022-12-21",
+    "creator": {
+        "name": "경상북도 영주시",
+        "contactPoint": {
+            "contactType": "홍보전산실",
+            "telephone": "054-639-6443",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "보건 - 보건의료",
+    "encodingFormat": "JSON",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

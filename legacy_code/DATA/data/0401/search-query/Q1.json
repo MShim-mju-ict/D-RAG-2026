@@ -1,0 +1,676 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "should": [
+                {
+                    "bool": {
+                        "must": [
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "강남",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "강남구",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "서울특별시 강남구",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "강남지역",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "강남구 행정구역",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "강남구청",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "강남구 통계",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "강남구 정책",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "코로나",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "코로나바이러스감염증-19",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "COVID-19",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "신종 코로나바이러스 감염증",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "감염병",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "전염병",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "감염병 재난",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "감염병 예방 및 관리",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "multi_match": {
+                                                "query": "사망자",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "사망자 수",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "사망 통계",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "사망자 현황",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "사망률",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "인구 사망 통계",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "사망자 보고",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        },
+                                        {
+                                            "multi_match": {
+                                                "query": "사망자 집계",
+                                                "fields": [
+                                                    "name",
+                                                    "alternateName",
+                                                    "description",
+                                                    "keywords",
+                                                    "augmeta"
+                                                ],
+                                                "type": "phrase"
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            }
+                        ],
+                        "boost": 10.0
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "강남",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "강남구",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울특별시 강남구",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "강남지역",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "강남구 행정구역",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "강남구청",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "강남구 통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "강남구 정책",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "코로나",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "코로나바이러스감염증-19",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "COVID-19",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "신종 코로나바이러스 감염증",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "감염병",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "전염병",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "감염병 재난",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "감염병 예방 및 관리",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "사망자",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "사망자 수",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "사망 통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "사망자 현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "사망률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "인구 사망 통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "사망자 보고",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "사망자 집계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "augmeta"
+                                    ],
+                                    "type": "phrase"
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1,
+                        "boost": 1.0
+                    }
+                }
+            ],
+            "minimum_should_match": 1
+        }
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "name": "서울특별시_대형학원 정보",
+    "alternateName": "서울특별시_대형학원 정보_20181112",
+    "description": "서울특별시 대형학원의 학원명, 주소, 위치정보 등을 제공합니다. 공중의 이용으로 인해 건강 및 공중위생에 영향을 미칠 수 있는 연면적 2천제곱미터이상의 학원에 대한 정보입니다. ",
+    "url": "https://www.data.go.kr/data/15047327/fileData.do",
+    "keywords": "대형학원,학원,학원시설",
+    "license": "공공저작물_출처표시",
+    "dateCreated": "2018-06-29",
+    "dateModified": "2021-05-20",
+    "datePublished": "2018-06-29",
+    "creator": {
+        "name": "서울특별시",
+        "contactPoint": {
+            "contactType": "데이터전략과",
+            "telephone": "02-2133-4279",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "additionalType": "문화체육관광 - 문화예술",
+    "datasetTimeInterval": "수시 (1회성 데이터)",
+    "encodingFormat": "CSV",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

@@ -1,0 +1,29 @@
+{
+    "name": "법무부_47(외국인 유학생) 월별 외국인 유학생 국적(지역)별 현황",
+    "alternateName": "법무부_47(외국인 유학생) 월별 외국인 유학생 국적(지역)별 현황_20251231",
+    "description": "국내 체류중인 외국인 유학생의 국적별, 체류자격별 현황을 월별로 제공 *외국인유학생 : 체류자격 D-2(유학), D-4-1(한국어연수), D-4-7(외국어연수)을 소지하고 체류중인 외국인 D-2 : 전문대학 이상의 교육기관 또는 학술연구기관에서 정규과정의 교육을 받거나 특정 연구를 하려는 사람) D-4 : 법무부장관이 정하는 요건을 갖춘 교육기관이나 기업체, 단체 등에서 교육 또는 연수를 받거나 연구활동에 종사하려는사람[연수기관으로부터 체재비를 초과하는 보수(報酬)를 받거나 유학(D-2)ㆍ기술연수(D-3) 체류자격에 해당하는 사람은제외한다] D-4-1(한국어연수), D-4-7(외국어연수)",
+    "url": "https://www.data.go.kr/data/15100039/fileData.do",
+    "keywords": "외국인유학생,국적별,체류자격,D2,D41,D47",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2026-01-21",
+    "dateModified": "2026-01-21",
+    "datePublished": "2026-01-21",
+    "creator": {
+        "name": "법무부",
+        "contactPoint": {
+            "contactType": "외국인정보빅데이터팀",
+            "telephone": "02-2110-4476",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "공공질서및안전 - 법무및검찰",
+    "datasetTimeInterval": "월간",
+    "encodingFormat": "CSV",
+    "legislation": "출입국관리법 시행령 별표 등",
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "augmeta": "외국인, 유학생, 국적, 지역, 현황, 체류자격, 월별, 법무부, 대한민국, 통계, 교육, 체류, D-2, D-4-1, D-4-7, 2025, 대학생, 연구원, 연수생"
+}

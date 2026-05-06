@@ -1,0 +1,26 @@
+{
+    "name": "국립암센터_국가암정보센터 암예방과 검진",
+    "description": "이 데이터는 국립암센터 국가암정보센터에서 제공하는 암예방과 검진 관련 정보를 제공하는 오픈 API입니다. 암 예방을 위한 생활습관 수칙, 국가암검진 프로그램, 검진 대상 및 방법 등에 대한 정보를 포함하고 있어 국민의 암 조기 발견과 예방 활동에 도움을 줍니다. 본 데이터는 보건교육, 암예방 캠페인, 공공의료 서비스 및 연구 자료로 활용될 수 있으며, 국립암센터 국가암정보센터의 \"암예방과 검진\" 카테고리에서도 확인가능합니다. URL : https://cancer.go.kr/lay1/S1T200C201/contents.do",
+    "url": "https://www.data.go.kr/data/15122212/openapi.do",
+    "keywords": "암예방,암,암정보,조기진단,건강검진,생활습관,의료 데이터,공공 보건 데이터",
+    "license": "공공저작물_출처표시 + 상업적 이용금지 + 변경금지",
+    "dateCreated": "2023-09-04",
+    "dateModified": "2025-05-29",
+    "datePublished": "2023-09-04",
+    "creator": {
+        "name": "국립암센터",
+        "contactPoint": {
+            "contactType": "암지식정보센터",
+            "telephone": "031-920-2023",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "보건 - 보건의료",
+    "encodingFormat": "TEXT",
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "augmeta": "암예방, 암, 암정보, 조기진단, 건강검진, 생활습관, 의료 데이터, 공공 보건 데이터, 국가암검진, 예방, 국립암센터, 암예방 캠페인, 보건교육, 공공의료 서비스, 연구 자료, 정보제공, 조기발견, 검진대상, 검진방법, 건강생활, 국가암정보센터, 오픈 API, 암치료, 검진참여, 암관리, 예방수칙"
+}

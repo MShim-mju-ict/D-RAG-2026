@@ -1,0 +1,27 @@
+{
+    "name": "강원도 횡성군_노인요양시설현황",
+    "alternateName": "강원도 횡성군_노인요양시설현황_20210811",
+    "description": "강원도 횡성군 노인요양시설현황 데이터로 시설종류, 관리기관명, 대표자명, 설치일자, 주소, 정원 등의 정보를 제공합니다. ",
+    "url": "https://www.data.go.kr/data/3034641/fileData.do",
+    "keywords": "횡성군,경로시설,노인시설",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2017-12-01",
+    "dateModified": "2021-10-08",
+    "datePublished": "2017-12-01",
+    "creator": {
+        "name": "강원특별자치도 횡성군",
+        "contactPoint": {
+            "contactType": "자치행정과",
+            "telephone": "033-340-2102",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "additionalType": "사회복지 - 사회복지일반",
+    "datasetTimeInterval": "연간",
+    "encodingFormat": "CSV",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "augmeta": "횡성군, 강원도, 노인요양시설, 요양시설현황, 시설종류, 관리기관, 노인복지, 사회복지, 설치일자, 주소정보, 정원, 2017년, 2021년, 연도별, 강원특별자치도, 사회복지일반, 경로시설, 노인시설횡성, 강원, 노인요양기관, 복지시설, 관리기관명, 복지서비스, 사회복지시설, 노인복지시설, 설치날짜, 주소, 인원수용, 2017, 2021, 연간, 강원특별자치, 복지일반, 양로원, 요양원"
+}

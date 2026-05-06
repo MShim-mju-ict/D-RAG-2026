@@ -1,0 +1,1659 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "should": [
+                {
+                    "bool": {
+                        "must": [
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*외국인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*외국인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*외국인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*외국인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*외국인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*국제인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*국제인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*국제인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*국제인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*국제인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*해외 인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*해외 인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*해외 인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*해외 인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*해외 인*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*외국 국적자*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*외국 국적자*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*외국 국적자*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*외국 국적자*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*외국 국적자*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*국외자*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*국외자*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*국외자*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*국외자*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*국외자*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*유학*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*유학*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*유학*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*유학*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*유학*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*해외 유학*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*해외 유학*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*해외 유학*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*해외 유학*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*해외 유학*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*유학생활*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*유학생활*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*유학생활*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*유학생활*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*유학생활*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*국제 교육*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*국제 교육*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*국제 교육*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*국제 교육*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*국제 교육*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*해외 교육*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*해외 교육*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*해외 교육*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*해외 교육*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*해외 교육*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*대학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*대학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*대학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*대학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*대학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*학부생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*학부생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*학부생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*학부생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*학부생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*재학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*재학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*재학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*재학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*재학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*대학원생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*대학원생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*대학원생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*대학원생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*대학원생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*전문대 학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*전문대 학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*전문대 학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*전문대 학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*전문대 학생*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*현황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*현황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*현황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*현황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*현황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*실태*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*실태*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*실태*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*실태*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*실태*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*현상*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*현상*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*현상*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*현상*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*현상*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*상황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*상황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*상황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*상황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*상황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*통계*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*통계*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*통계*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*통계*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*통계*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            }
+                        ],
+                        "boost": 10.0
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*외국인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*외국인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*외국인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*외국인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*외국인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*국제인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*국제인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*국제인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*국제인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*국제인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*해외 인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*해외 인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*해외 인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*해외 인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*해외 인*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*외국 국적자*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*외국 국적자*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*외국 국적자*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*외국 국적자*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*외국 국적자*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*국외자*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*국외자*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*국외자*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*국외자*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*국외자*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*유학*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*유학*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*유학*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*유학*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*유학*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*해외 유학*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*해외 유학*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*해외 유학*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*해외 유학*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*해외 유학*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*유학생활*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*유학생활*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*유학생활*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*유학생활*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*유학생활*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*국제 교육*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*국제 교육*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*국제 교육*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*국제 교육*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*국제 교육*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*해외 교육*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*해외 교육*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*해외 교육*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*해외 교육*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*해외 교육*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*대학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*대학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*대학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*대학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*대학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*학부생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*학부생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*학부생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*학부생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*학부생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*재학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*재학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*재학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*재학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*재학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*대학원생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*대학원생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*대학원생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*대학원생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*대학원생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*전문대 학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*전문대 학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*전문대 학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*전문대 학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*전문대 학생*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*현황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*현황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*현황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*현황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*현황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*실태*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*실태*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*실태*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*실태*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*실태*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*현상*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*현상*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*현상*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*현상*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*현상*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*상황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*상황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*상황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*상황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*상황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*통계*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*통계*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*통계*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*통계*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*통계*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1,
+                        "boost": 1.0
+                    }
+                }
+            ],
+            "minimum_should_match": 1
+        }
+    }
+}

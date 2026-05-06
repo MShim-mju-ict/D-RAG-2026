@@ -1,0 +1,28 @@
+{
+    "name": "교육부_에듀넷티클리어_주제별 학습자료_과목별",
+    "alternateName": "교육부_에듀넷티클리어_주제별 학습자료_과목별_20230817",
+    "description": "한국교육학술정보원이 운영하는 에듀넷티클리어에서는 주제별, 과목별로 다양한 학습자료를 제공합니다. 이 자료는 사회, 과학, 음악, 미술, 체육, 기술, 가정, 실과와 같은 범교과학습주제로 세분화되어 있으며, 수업과 연구에 유용한 교육정책자료와 커뮤니티도 함께 지원합니다. 학습주제와 과목별 카드뉴스 형태의 자료도 포함되어 학습 효율을 높여 줍니다. 1) 한국교육학술정보원 운영, 교과학습, 교육정책자료, 수업 및 연구자료, 커뮤니티 제공 2) 주제별, 과목별 학습자료, 사회, 과학, 음악, 미술, 체육, 기술, 가정, 실과, 범교과학습주제로 분류하여 자료제공 ",
+    "url": "https://www.data.go.kr/data/15118987/fileData.do",
+    "keywords": "학습주제,사회과학,카드뉴스,교과학습,교육정책,수업자료,연구자료",
+    "license": "공공저작물_출처표시 + 상업적 이용금지 + 변경금지",
+    "dateCreated": "2023-08-17",
+    "dateModified": "2025-05-22",
+    "datePublished": "2023-08-17",
+    "creator": {
+        "name": "교육부",
+        "contactPoint": {
+            "contactType": "학교교수학습혁신과",
+            "telephone": "044-203-6725",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "교육 - 유아및초·중등교육",
+    "datasetTimeInterval": "수시 (자동 갱신)",
+    "encodingFormat": "PDF",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

@@ -1,0 +1,1252 @@
+{
+    "size": 10,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords"
+    ],
+    "query": {
+        "bool": {
+            "should": [
+                {
+                    "bool": {
+                        "must": [
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*약국*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*약국*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*약국*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*약국*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*약국*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*약제 점포*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*약제 점포*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*약제 점포*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*약제 점포*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*약제 점포*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*의약품 판매점*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*의약품 판매점*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*의약품 판매점*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*의약품 판매점*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*의약품 판매점*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*약업소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*약업소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*약업소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*약업소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*약업소*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*약국 시설*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*약국 시설*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*약국 시설*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*약국 시설*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*약국 시설*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*현황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*현황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*현황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*현황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*현황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*실태*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*실태*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*실태*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*실태*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*실태*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*상황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*상황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*상황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*상황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*상황*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*현실*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*현실*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*현실*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*현실*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*현실*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*통계*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*통계*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*통계*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*통계*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*통계*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            },
+                            {
+                                "bool": {
+                                    "should": [
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*정보*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*정보*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*정보*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*정보*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*정보*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*데이터*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*데이터*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*데이터*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*데이터*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*데이터*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*자료*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*자료*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*자료*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*자료*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*자료*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*인포메이션*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*인포메이션*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*인포메이션*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*인포메이션*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*인포메이션*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "name": {
+                                                    "value": "*사실*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "alternateName": {
+                                                    "value": "*사실*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "description": {
+                                                    "value": "*사실*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "keywords": {
+                                                    "value": "*사실*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "wildcard": {
+                                                "augmeta": {
+                                                    "value": "*사실*",
+                                                    "case_insensitive": true
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "minimum_should_match": 1
+                                }
+                            }
+                        ],
+                        "boost": 10.0
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*약국*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*약국*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*약국*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*약국*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*약국*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*약제 점포*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*약제 점포*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*약제 점포*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*약제 점포*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*약제 점포*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*의약품 판매점*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*의약품 판매점*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*의약품 판매점*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*의약품 판매점*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*의약품 판매점*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*약업소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*약업소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*약업소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*약업소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*약업소*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*약국 시설*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*약국 시설*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*약국 시설*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*약국 시설*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*약국 시설*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*현황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*현황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*현황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*현황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*현황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*실태*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*실태*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*실태*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*실태*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*실태*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*상황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*상황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*상황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*상황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*상황*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*현실*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*현실*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*현실*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*현실*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*현실*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*통계*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*통계*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*통계*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*통계*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*통계*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*정보*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*정보*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*정보*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*정보*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*정보*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*데이터*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*데이터*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*데이터*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*데이터*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*데이터*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*자료*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*자료*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*자료*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*자료*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*자료*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*인포메이션*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*인포메이션*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*인포메이션*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*인포메이션*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*인포메이션*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "name": {
+                                        "value": "*사실*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "alternateName": {
+                                        "value": "*사실*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "description": {
+                                        "value": "*사실*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "keywords": {
+                                        "value": "*사실*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            },
+                            {
+                                "wildcard": {
+                                    "augmeta": {
+                                        "value": "*사실*",
+                                        "case_insensitive": true
+                                    }
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1,
+                        "boost": 1.0
+                    }
+                }
+            ],
+            "minimum_should_match": 1
+        }
+    }
+}

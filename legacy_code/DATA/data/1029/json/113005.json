@@ -1,0 +1,28 @@
+{
+    "name": "충청남도 천안시_전자책정보",
+    "alternateName": "충청남도 천안시_전자책정보_20251128",
+    "description": "천안시 도서관에서 구입한 각종 전자도서 자료를 인터넷에 제공하며, 모바일 및 홈페이지에서 전차책을 대출 구독 가능합니다. 천안시 전자책정보 데이터는 지역 시민들에게 제공되는 전자도서 서비스의 구성 현황을 한눈에 파악할 수 있도록 정리된 자료입니다. 도서공급사, 출판사, 분철 여부, 도서 카테고리, 출판일자, 저자 정보를 포함하여 다양한 전자책의 출처와 세부 속성을 제공합니다. 본 데이터는 전자도서관 운영 전략 수립, 도서 수요 분석, 분야별 콘텐츠 확충 계획 등 행정 및 서비스 개선을 위한 기초자료로 활용될 수 있습니다.",
+    "url": "https://www.data.go.kr/data/15090702/fileData.do",
+    "keywords": "도서,전자책,인터넷,디지털도서,출판사분류,전자자료메타,도서출판,전자콘텐츠",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2021-09-29",
+    "dateModified": "2025-11-30",
+    "datePublished": "2021-09-29",
+    "creator": {
+        "name": "충청남도 천안시",
+        "contactPoint": {
+            "contactType": "스마트정보과",
+            "telephone": "041-521-5229",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "교육 - 평생·직업교육",
+    "datasetTimeInterval": "연간",
+    "encodingFormat": "CSV",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

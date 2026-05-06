@@ -1,0 +1,28 @@
+{
+    "name": "대구광역시 수성구_코로나 사망자 현황",
+    "alternateName": "대구광역시 수성구_코로나 사망자 현황_20220131",
+    "description": "본 데이터는 대구광역시 수성구에서 발생한 코로나19 사망자 현황을 연도 및 월 단위로 정리한 통계자료이다. 해당 자료는 감염병 확산에 따른 지역 내 피해 정도를 파악하고, 방역 및 대응 정책 수립에 기초자료로 활용하기 위해 수집되었다. 데이터에는 사망자가 발생한 연도와 월, 해당 월의 사망자 수, 그리고 누적 사망자 수가 포함되어 있으며, 시계열적 변화 추적이 가능하도록 구성되어 있다. 본 정보는 감염병 관련 행정 대응 평가, 보건의료 자원 배분, 유사 사태 대비 시뮬레이션 분석 등에 활용될 수 있다. 또한 공공기관과 연구기관에서의 감염병 분석, 지역 사회 안전성 평가, 정책 수립을 위한 참고자료로 제공된다. 데이터는 정기적으로 갱신되며, 정확성과 최신성을 유지하고 있다. ",
+    "url": "https://www.data.go.kr/data/15098864/fileData.do",
+    "keywords": "감염병,월별통계,누적현황,코로나바이러스,보건자원,사망자수,방역정책,연도별자료",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2022-02-08",
+    "dateModified": "2025-11-03",
+    "datePublished": "2022-02-08",
+    "creator": {
+        "name": "대구광역시 수성구",
+        "contactPoint": {
+            "contactType": "정보통신과",
+            "telephone": "053-666-2455",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "보건 - 보건의료",
+    "datasetTimeInterval": "수시 (1회성 데이터)",
+    "encodingFormat": "CSV",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}

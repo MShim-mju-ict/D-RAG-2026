@@ -1,0 +1,29 @@
+{
+    "name": "보건복지부 국립재활원_입원환자 상병별 장애유형별 진료비 재원일수",
+    "alternateName": "보건복지부 국립재활원_입원환자 상병별 장애유형별 진료비 재원일수_20221231",
+    "description": "우리 원 입원 환자를 대상으로 1년 동안 재원 환자의 환자 장애 유형 별, 재원 일수, 평균 재원 일수 제공하는 통계 데이터입니다. 퇴원환자수와 재원일수에 대한 데이터를 제공하고 있으며, 의료종별로 구분하여 데이터를 보여주고 있습니다. 의료종별에는 7개가 있으며 일반, 자동차보험, 국민건강보험, 공상, 산재, 의료보험1종, 의료보험2종으로 구분되어 있습니다. 의료종별 퇴원환자수와 재원일수에 대한 수치를 제공함으로써 1년 동안 재원환자의 통계 현황을 확인할 수 있습니다.(외래 환자는 제외하고 있습니다.)",
+    "url": "https://www.data.go.kr/data/3048393/fileData.do",
+    "keywords": "입원환자,입원환자 재원일수,통계정보,의료종별,일반보험,자동차보험,국민건강보험,산재",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2023-10-04",
+    "dateModified": "2025-07-10",
+    "datePublished": "2023-10-04",
+    "creator": {
+        "name": "보건복지부 국립재활원",
+        "contactPoint": {
+            "contactType": "총무과",
+            "telephone": "02-901-1525",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "보건 - 보건의료",
+    "datasetTimeInterval": "수시 (1회성 데이터)",
+    "encodingFormat": "CSV",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "augmeta": "입원환자, 장애유형, 진료비, 재원일수, 퇴원환자수, 통계, 의료종별, 일반보험, 자동차보험, 국민건강보험, 공상, 산재, 의료보험1종, 의료보험2종, 보건복지부, 국립재활원, 2022, 연도별, 유형별"
+}

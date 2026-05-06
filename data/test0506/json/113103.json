@@ -1,0 +1,28 @@
+{
+    "name": "서울특별시 강남구_전자책 보유 목록",
+    "alternateName": "서울특별시 강남구_전자책 보유 목록_20230313",
+    "description": "서울특별시 강남구의 전자책 보유 목록입니다. 기타 자세한 사항은 서울특별시 강남구 문화도시과(02-3423-5954)로 주시면 자세히 안내해 드리겠습니다. 전자책 자료들의 리스트로, 전자책에 대한 정보와 접근 경로를 한눈에 확인할 수 있도록 구성되어 있습니다. 우선, 제공되는 목록에는 도서관의 공식 홈페이지 주소가 포함되어 있어, 누구나 쉽게 해당 도서관의 웹사이트에 접속할 수 있습니다. 이를 통해 온라인으로 전자책 서비스나 추가 정보, 대출 방법 등에 대한 안내를 받을 수 있습니다. 또한, 각 전자책의 기본 정보인 도서명(책의 제목)과 저장명(도서관 시스템 상의 파일명 혹은 관리명칭), 그리고 국제표준도서번호(ISBN, International Standard Book Number)도 함께 제공됩니다. ISBN은 각 도서의 고유번호로, 특정 도서를 정확하게 식별할 때 사용되는 표준화된 번호입니다. 형식(전자책) 항목은, 해당 자료가 전자책 형식임을 명시하고 있어, 종이책이 아닌 디지털 파일 형태로 제공되는 자료임을 알 수 있습니다. 카테고리란에는 각 전자책이 속한 주제나 분야(예를 들어 소설, 경제, 자기계발 등)가 구분되어 있어, 관심 있는 분야의 자료를 쉽게 찾을 수 있도록 도와줍니다.",
+    "url": "https://www.data.go.kr/data/15112734/fileData.do",
+    "keywords": "전자책,보유,목록,도서명,카테고리",
+    "license": "이용허락범위 제한 없음",
+    "dateCreated": "2023-03-13",
+    "dateModified": "2025-11-11",
+    "datePublished": "2023-03-13",
+    "creator": {
+        "name": "서울특별시 강남구",
+        "contactPoint": {
+            "contactType": "디지털도시과",
+            "telephone": "02-3423-7942",
+            "@type": "ContactPoint"
+        },
+        "@type": "Organization"
+    },
+    "spatialCoverage": "",
+    "temporalCoverage": "",
+    "additionalType": "일반공공행정 - 일반행정",
+    "datasetTimeInterval": "수시 (1회성 데이터)",
+    "encodingFormat": "CSV",
+    "legislation": "",
+    "@context": "https://schema.org",
+    "@type": "Dataset"
+}
