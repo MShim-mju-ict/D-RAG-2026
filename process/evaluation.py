@@ -36,12 +36,14 @@ def run(config: RunConfig) -> None:
 
 
 def _write_prompts_used(save_dir, config: RunConfig) -> None:
-    snapshot = {
-        "config_str": config.config_str,
-        "metadata_prompt": config.metadata_prompt,
-        "query_prompt": config.query_prompt,
-        "rerank_prompt": config.rerank_prompt,
-    }
+    from config.run_config import BaselineMode
+    snapshot: dict = {"config_str": config.config_str}
+    if config.index != BaselineMode.NONE:
+        snapshot["metadata_prompt"] = config.metadata_prompt
+    if config.query != BaselineMode.NONE:
+        snapshot["query_prompt"] = config.query_prompt
+    if config.result != BaselineMode.NONE:
+        snapshot["rerank_prompt"] = config.rerank_prompt
     (save_dir / "prompts_used.json").write_text(
         json.dumps(snapshot, indent=2),
         encoding="utf-8",

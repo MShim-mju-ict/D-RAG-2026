@@ -32,10 +32,16 @@ class RunConfig:
 
     @property
     def config_str(self) -> str:
-        """Unique per-run identifier; baseline triple + query type + prompt versions.
+        """Unique per-run identifier: baseline triple + query type + prompt versions.
 
-        e.g. '112hybrid_m=v1_q=v1_r=v1'. Prompt versions are baked in so two
-        runs that differ only in prompts produce different output folders.
+        Prompt tags are only appended for the dimension that uses them (CACHED or
+        GENERATE). NONE dimensions carry no prompt tag because no LLM was involved
+        and no augmentation folder is keyed on a version.
+
+        Examples:
+          NONE/NONE/NONE  + exact   → '000exact'
+          GEN/GEN/NONE    + exact   → '220exact_m=v1_q=v1'
+          CACHED/NONE/GEN + hybrid  → '102hybrid_m=v1_r=v1'
         """
         base = (
             f"{self.index.value}"
@@ -43,4 +49,11 @@ class RunConfig:
             f"{self.result.value}"
             f"{self.query_type.value}"
         )
-        return f"{base}_m={self.metadata_prompt}_q={self.query_prompt}_r={self.rerank_prompt}"
+        parts = [base]
+        if self.index != BaselineMode.NONE:
+            parts.append(f"m={self.metadata_prompt}")
+        if self.query != BaselineMode.NONE:
+            parts.append(f"q={self.query_prompt}")
+        if self.result != BaselineMode.NONE:
+            parts.append(f"r={self.rerank_prompt}")
+        return "_".join(parts)

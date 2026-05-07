@@ -38,7 +38,6 @@ def run(config: RunConfig) -> None:
     if not query_folder.is_dir():
         raise FileNotFoundError(f"Input folder not found: {query_folder}")
 
-    aug_folder.mkdir(parents=True, exist_ok=True)
     out_folder.mkdir(parents=True, exist_ok=True)
 
     prompt = (
@@ -82,6 +81,7 @@ def _load_query_text(
         except AugmentationError as e:
             logger.warning("Augmentation skipped for %s; using original: %s", file_path.name, e)
             return original
+        aug_folder.mkdir(parents=True, exist_ok=True)
         (aug_folder / file_path.name).write_text(augmented, encoding="utf-8")
         return augmented
 

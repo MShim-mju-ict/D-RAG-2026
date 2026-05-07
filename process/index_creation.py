@@ -39,7 +39,6 @@ def run(config: RunConfig) -> None:
         raise FileNotFoundError(f"Input folder not found: {json_folder}")
 
     elastic_index.setup_index(index_name, recreate=True)
-    meta_aug_folder.mkdir(parents=True, exist_ok=True)
 
     prompt = (
         prompts.load_prompt("metadata", config.metadata_prompt)
@@ -79,6 +78,7 @@ def _load_doc_for_indexing(
             logger.warning("Augmentation skipped for %s; indexing original: %s", file_path.name, e)
             return data
         out_path = meta_aug_folder / file_path.name
+        out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(
             json.dumps(augmented, ensure_ascii=False, indent=4),
             encoding="utf-8",

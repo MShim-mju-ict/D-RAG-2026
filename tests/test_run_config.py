@@ -22,20 +22,32 @@ def test_baseline_and_type_in_config_str():
     assert cfg.config_str.startswith("112hybrid")
 
 
-def test_default_prompts_baked_in():
+def test_none_modes_omit_prompt_tags():
     cfg = _cfg()
-    assert cfg.config_str == "000hybrid_m=v1_q=v1_r=v1"
+    assert cfg.config_str == "000hybrid"
 
 
 def test_different_prompts_produce_different_config_str():
-    """The whole point: changing a prompt version must change the folder name."""
-    a = _cfg(metadata_prompt="v1")
-    b = _cfg(metadata_prompt="v2")
+    """Changing a prompt version must change the folder name when that dimension is active."""
+    a = _cfg(index=BaselineMode.GENERATE, metadata_prompt="v1")
+    b = _cfg(index=BaselineMode.GENERATE, metadata_prompt="v2")
     assert a.config_str != b.config_str
 
 
 def test_each_prompt_field_independent():
-    base = _cfg().config_str
-    assert _cfg(metadata_prompt="v2").config_str != base
-    assert _cfg(query_prompt="v2").config_str != base
-    assert _cfg(rerank_prompt="v2").config_str != base
+    base = _cfg(index=BaselineMode.GENERATE, query=BaselineMode.GENERATE,
+                result=BaselineMode.GENERATE).config_str
+    assert _cfg(index=BaselineMode.GENERATE, query=BaselineMode.GENERATE,
+                result=BaselineMode.GENERATE, metadata_prompt="v2").config_str != base
+    assert _cfg(index=BaselineMode.GENERATE, query=BaselineMode.GENERATE,
+                result=BaselineMode.GENERATE, query_prompt="v2").config_str != base
+    assert _cfg(index=BaselineMode.GENERATE, query=BaselineMode.GENERATE,
+                result=BaselineMode.GENERATE, rerank_prompt="v2").config_str != base
+
+
+def test_partial_none_only_includes_active_prompt_tags():
+    cfg = _cfg(index=BaselineMode.CACHED, query=BaselineMode.NONE, result=BaselineMode.GENERATE)
+    s = cfg.config_str
+    assert "m=" in s
+    assert "r=" in s
+    assert "q=" not in s
