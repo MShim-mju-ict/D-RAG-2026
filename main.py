@@ -16,8 +16,8 @@ Examples:
 Custom spec JSON format:
   [
     {"index": "GENERATE", "query": "GENERATE", "result": "NONE",
-     "query_type": "exact", "metadata_prompt": "v1",
-     "query_prompt": "v1", "rerank_prompt": "v1"},
+     "query_type": "exact", "metadata_prompt": "gpt_v1",
+     "query_prompt": "gpt_v1", "rerank_prompt": "gpt_v1"},
     {"index": "CACHED", "query": "NONE", "result": "GENERATE",
      "query_type": "hybrid"}
   ]
@@ -48,9 +48,9 @@ def _parse_spec(subpath: str, spec_path: Path) -> list[RunConfig]:
             result=BaselineMode[entry["result"]],
             query_type=QueryType(entry["query_type"]),
             subpath=subpath,
-            metadata_prompt=entry.get("metadata_prompt", "v1"),
-            query_prompt=entry.get("query_prompt", "v1"),
-            rerank_prompt=entry.get("rerank_prompt", "v1"),
+            metadata_prompt=entry.get("metadata_prompt", "gpt_v1"),
+            query_prompt=entry.get("query_prompt", "gpt_v1"),
+            rerank_prompt=entry.get("rerank_prompt", "gpt_v1"),
         ))
     return configs
 

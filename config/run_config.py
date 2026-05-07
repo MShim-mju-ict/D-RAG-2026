@@ -26,9 +26,9 @@ class RunConfig:
     result: BaselineMode
     query_type: QueryType
     subpath: str
-    metadata_prompt: str = "v1"
-    query_prompt: str = "v1"
-    rerank_prompt: str = "v1"
+    metadata_prompt: str = "gpt_v1"
+    query_prompt: str = "gpt_v1"
+    rerank_prompt: str = "gpt_v1"
 
     @property
     def config_str(self) -> str:
@@ -40,8 +40,8 @@ class RunConfig:
 
         Examples:
           NONE/NONE/NONE  + exact   → '000exact'
-          GEN/GEN/NONE    + exact   → '220exact_m=v1_q=v1'
-          CACHED/NONE/GEN + hybrid  → '102hybrid_m=v1_r=v1'
+          GEN/GEN/NONE    + exact   → '220exact_m=gpt_v1_q=gpt_v1'
+          CACHED/NONE/GEN + hybrid  → '102hybrid_m=gpt_v1_r=gpt_v1'
         """
         base = (
             f"{self.index.value}"

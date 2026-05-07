@@ -61,3 +61,7 @@ def evaluation_dir(workspace: Path) -> Path:
 
 def evaluation_run_dir(workspace: Path, config_str: str) -> Path:
     return workspace / "evaluation" / config_str
+
+
+def llm_log_dir(workspace: Path) -> Path:
+    return workspace / "logs" / "llm"

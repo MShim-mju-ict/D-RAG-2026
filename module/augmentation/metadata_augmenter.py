@@ -13,11 +13,9 @@ import logging
 import re
 from typing import Any
 
-import openai
-
 from config.prompts import PromptSpec
 from module.augmentation.exceptions import AugmentationError
-from module.connection.llm_client import chat_completion
+from module.connection.llm_client import LLMClientError, chat_completion
 
 logger = logging.getLogger(__name__)
 
@@ -43,7 +41,7 @@ def _augment_keywords(user_input: str, prompt: PromptSpec) -> str:
             ],
             **prompt.params,
         )
-    except openai.OpenAIError as e:
+    except LLMClientError as e:
         raise AugmentationError(f"LLM call failed: {e}") from e
 
     raw = response.choices[0].message.content or ""

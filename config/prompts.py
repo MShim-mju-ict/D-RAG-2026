@@ -33,19 +33,22 @@ def _params_path(task: PromptTask, version: str) -> Path:
 
 
 def load_prompt(task: PromptTask, version: str) -> PromptSpec:
-    text_path = _text_path(task, version)
     params_path = _params_path(task, version)
+    if not params_path.is_file():
+        raise FileNotFoundError(f"Prompt params not found: {params_path}")
+
+    params = json.loads(params_path.read_text(encoding="utf-8"))
+    text_version = params.pop("text_ref", version)
+    text_path = _text_path(task, text_version)
 
     if not text_path.is_file():
         raise FileNotFoundError(f"Prompt text not found: {text_path}")
-    if not params_path.is_file():
-        raise FileNotFoundError(f"Prompt params not found: {params_path}")
 
     return PromptSpec(
         task=task,
         version=version,
         system_prompt=text_path.read_text(encoding="utf-8"),
-        params=json.loads(params_path.read_text(encoding="utf-8")),
+        params=params,
     )
 
 

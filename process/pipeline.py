@@ -14,6 +14,7 @@ import pandas as pd
 
 from config import paths
 from config.run_config import BaselineMode, QueryType, RunConfig
+from module.connection.llm_client import configure_llm_logging
 from process import (
     evaluation,
     index_creation,
@@ -27,6 +28,8 @@ logger = logging.getLogger(__name__)
 
 def run_all(config: RunConfig) -> None:
     """Run all 5 pipeline steps for a single RunConfig. Aborts on the first failure."""
+    workspace = paths.workspace_dir(config.subpath)
+    configure_llm_logging(paths.llm_log_dir(workspace))
     logger.info(
         "=== Pipeline start: subpath=%s config=%s ===",
         config.subpath, config.config_str,
