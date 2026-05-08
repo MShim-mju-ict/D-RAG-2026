@@ -90,7 +90,7 @@ Provider is set in each prompt's `params.json`. No code changes needed.
 | Anthropic Claude | `"provider": "claude"` | `ANTHROPIC_API_KEY` |
 | Google Gemini | `"provider": "gemini"` | `GEMINI_API_KEY` |
 
-Existing prompt versions: `gpt_v1`, `son_v1`, `gem_v1` — available for all three tasks (`metadata`, `query`, `rerank`).
+Existing prompt versions: `gpt_v1`, `son_v1`, `gem_v1`, `gem_v2` — available for all three tasks (`metadata`, `query`, `rerank`).
 
 To add a new prompt version, see the full prompt system details in [INDEX.md](INDEX.md#prompt-system).
 

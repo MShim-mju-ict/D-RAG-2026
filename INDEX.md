@@ -131,8 +131,9 @@ Each version exists in all three task directories (`metadata/`, `query/`, `reran
 | Version | Provider | Model | Notes |
 |---|---|---|---|
 | `gpt_v1` | `openai` | `gpt-4.1` | Standalone `.txt`; OpenAI-specific params (`response_format`, `presence_penalty`) |
-| `son_v1` | `claude` | `claude-sonnet-4-5` | Uses `text_ref: "gpt_v1"` — same system prompt as gpt_v1 |
-| `gem_v1` | `gemini` | `gemini-2.5-flash` | Uses `text_ref: "gpt_v1"` — same system prompt as gpt_v1 |
+| `son_v1` | `claude` | `claude-sonnet-4-5` | Standalone `.txt`; uses `tool_schema` for structured JSON output |
+| `gem_v1` | `gemini` | `gemini-2.5-flash` | Standalone `.txt`; uses `response_schema` + `thinking_budget: 0` |
+| `gem_v2` | `gemini` | `gemini-2.5-flash-lite` | Identical prompts to `gem_v1`; lighter/faster model for comparison |
 
 ### Adding a new prompt version
 
@@ -165,8 +166,12 @@ Each version exists in all three task directories (`metadata/`, `query/`, `reran
 
 **Gemini**
 - Uses `google.genai.Client.models.generate_content(...)` with a `GenerateContentConfig`.
-- Defaults: `temperature=0.5`, `max_tokens=1000`, `response_mime_type="application/json"`.
-- No retry; raises `LLMClientError` directly on any exception.
+- Defaults: `temperature=0.5`, `max_tokens=1000`, `response_mime_type="application/json"`, `thinking_budget=0`.
+- `response_schema` (from params.json) is forwarded to `GenerateContentConfig` for SDK-level JSON schema enforcement — mirrors Claude's `tool_schema` approach.
+- `thinking_budget=0` disables internal reasoning tokens, which on `gemini-2.5-flash` are enabled by default and share the same `max_output_tokens` budget as output tokens. Setting it to `0` ensures the full budget is available for output. Override per-task via `"thinking_budget"` in params.json (`-1` = automatic, positive int = cap).
+- Automatic Function Calling (AFC) is explicitly disabled via `AutomaticFunctionCallingConfig(disable=True)`.
+- After each call, checks `candidates[0].finish_reason`: if `MAX_TOKENS`, raises `LLMClientError` with a descriptive message rather than passing truncated text to the JSON parser.
+- No retry; raises `LLMClientError` directly on any other exception.
 - Wraps response in `_Response` duck-type.
 
 ### `LLMClientError`
@@ -202,6 +207,8 @@ All augmenters call `chat_completion` with `**prompt.params` (which includes `pr
 5. Stores result as `data["augmeta"]` (a list of strings) and returns the modified `data` dict.
 
 The Korean user prompt is hardcoded in `_user_message()` and asks the LLM to analyze the raw metadata JSON and produce optimized search keywords.
+
+**Token budget note**: the metadata prompt instructs the model to generate exhaustively (5-10+ keywords per concept). Documents with many field names or rich descriptions can produce large outputs. Gemini `gem_v*` metadata params therefore use `max_tokens: 16384` — significantly higher than the query/rerank tasks — to prevent non-deterministic `MAX_TOKENS` truncation at lower values.
 
 ### Query augmenter (`module/augmentation/query_augmenter.py`)
 
@@ -381,6 +388,8 @@ All tests are unit-only — no Elasticsearch, no network, no LLM calls.
 
 Run with: `pytest` from the project root.
 
+**Diagnostic script** (`tests/diag_gemini_metadata.py`): not a pytest test — a standalone script that makes a real Gemini API call for a single document and prints `usage_metadata` (prompt/output/thoughts token counts) and `finish_reason`. Run with `python tests/diag_gemini_metadata.py` to investigate MAX_TOKENS issues without going through the full pipeline.
+
 ---
 
 ## Important Implementation Notes
@@ -393,4 +402,6 @@ Run with: `pytest` from the project root.
 
 - **Claude assistant prefill.** When calling Claude without a `tool_schema`, the dispatcher appends `{"role": "assistant", "content": "{"}` to force JSON output. The recovered response prepends `{` to `raw.content[0].text`. This is fragile for responses that do not open with `{` — `tool_schema` mode is more reliable.
 
-- **Gemini has no retry.** Unlike OpenAI and Claude which have 3-attempt exponential backoff, Gemini errors are caught and immediately re-raised as `LLMClientError`.
+- **Gemini has no retry.** Unlike OpenAI and Claude which have 3-attempt exponential backoff, Gemini errors are caught and immediately re-raised as `LLMClientError`. `finish_reason=MAX_TOKENS` is also treated as an error so truncated JSON never reaches the parser — increase `max_tokens` in the relevant `params.json` if hit.
+
+- **Gemini 2.5 Flash thinking tokens.** `gemini-2.5-flash` enables internal "thinking" by default, and those tokens count against the same `max_output_tokens` budget as visible output. All `gem_v*` params files explicitly set `"thinking_budget": 0` to prevent the model from silently consuming the output budget with reasoning steps on structured JSON tasks.

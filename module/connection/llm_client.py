@@ -224,6 +224,8 @@ def chat_completion(**kwargs: Any):
         temperature = kwargs.pop("temperature", 0.5)
         max_tokens = kwargs.pop("max_tokens", 1000)
         response_mime_type = kwargs.pop("response_mime_type", "application/json")
+        response_schema    = kwargs.pop("response_schema", None)
+        thinking_budget    = kwargs.pop("thinking_budget", 0)
         kwargs.pop("response_format", None)
         kwargs.pop("presence_penalty", None)
         log_params = {"temperature": temperature, "max_tokens": max_tokens,
@@ -235,6 +237,9 @@ def chat_completion(**kwargs: Any):
             temperature=temperature,
             max_output_tokens=max_tokens,
             response_mime_type=response_mime_type,
+            response_schema=response_schema,
+            automatic_function_calling=_gt.AutomaticFunctionCallingConfig(disable=True),
+            thinking_config=_gt.ThinkingConfig(thinking_budget=thinking_budget),
         )
         try:
             raw = get_gemini_client().models.generate_content(
@@ -242,6 +247,11 @@ def chat_completion(**kwargs: Any):
             )
         except Exception as e:
             raise LLMClientError(str(e)) from e
+        if raw.candidates and raw.candidates[0].finish_reason is not None:
+            if raw.candidates[0].finish_reason.name == "MAX_TOKENS":
+                raise LLMClientError(
+                    f"Gemini response truncated (MAX_TOKENS); increase max_tokens (current: {max_tokens})"
+                )
         raw_text = raw.text
         _write_llm_log(model, log_params, messages, raw_text)
         return _Response(raw_text)
