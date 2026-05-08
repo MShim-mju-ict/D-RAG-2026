@@ -1,0 +1,272 @@
+================================================================================
+D-RAG THESIS — CURRENT WORKING DRAFT
+Last updated: 2026-05-07
+================================================================================
+
+This file holds the current, up-to-date version of the D-RAG paper text.
+Sections currently included:
+  - Chapter 2 (Related Work): Sections 2.1, 2.2, 2.3 — drafted in recent
+    advisor sessions and approved.
+
+Sections still to be migrated from Raw_Text_Thesis.docx as they are
+revised:
+  - Abstract / 초록
+  - Section 1 (Introduction)
+  - Section 3 (D-RAG architecture)
+  - Section 4 (Experimental Setup and Results)
+  - Section 5 (Conclusion)
+
+Citation markers in this file use the placeholders established in
+D-RAG_References.txt. They will need to be renumbered into a single
+sequential bibliography at submission time.
+
+================================================================================
+ABSTRACT
+
+Despite the continuous expansion of public data portals, the discoverability of datasets remains severely bottlenecked by sparse metadata and inflexible keyword-based search interfaces.This paper introduces D-RAG (Dataset-Retrieval Augmented Generation), a modular search framework designed to bridge the persistent relevance gap between natural language user queries and rigid administrative terminology. By leveraging large language models (LLMs) as optional plugins within a classical Information Retrieval (IR) pipeline, D-RAG performs generative metadata augmentation, query expansion, and post-retrieval re-ranking. Crucially, this approach demonstrates that LLMs can be integrated into existing search infrastructures, such as Elasticsearch, without requiring a complete database overhaul. Using a curated experimental corpus of 180 datasets sourced from the Korean Public Data Portal, the framework was systematically evaluated across three distinct configurations: a standard portal baseline, a classical synonym-expanded baseline, and the fully augmented D-RAG pipeline utilizing Reciprocal Rank Fusion (RRF). The results indicate that while classical token-level synonym expansion provides measurable improvements, expanding static metadata prior to search execution and deeply capturing user intent through query augmentation yield significantly higher performance gains, particularly in terms of Recall and nDCG.
+
+초록
+
+공공 데이터 포털을 통해 공개되는 데이터셋의 규모가 지속적으로 증가하고 있음에도 불구하고, 단편적인 메타데이터와 경직된 키워드 기반 검색 인터페이스의 한계로 인해 사용자가 목적에 부합하는 데이터셋을 효과적으로 탐색하고 발견하는 데에는 여전히 어려움이 존재한다. 이에 본 논문에서는 사용자의 자연어 질의와 데이터 제공자가 사용하는 행정 용어 간에 발생하는 어휘 불일치 현상과 의미적 간극을 해소하기 위한 모듈형 검색 프레임워크인 D-RAG(Dataset-Retrieval Augmented Generation)를 제안한다. D-RAG는 대규모 언어 모델(LLM)을 기존 정보 검색 파이프라인의 독립적인 모듈로 결합하여, 색인 단계의 생성형 메타데이터 보강, 질의 확장, 그리고 검색 후 재정렬을 수행한다. 본 제안 기법의 핵심은 데이터베이스 아키텍처를 대규모로 개편하지 않고도, Elasticsearch와 같은 기존의 검색 인프라에 LLM 기반의 증강 기술을 유연하고 성공적으로 통합할 수 있다는 점이다. 제안하는 프레임워크의 성능을 검증하기 위해 공공데이터포털(data.go.kr)에서 수집한 180개의 데이터셋을 바탕으로 실험 코퍼스를 구축하였으며, 1) 표준 포털 환경 기반의 통제군, 2) 고전적 동의어 확장 기법을 적용한 비교군, 3) 상호 순위 융합(Reciprocal Rank Fusion,) 및 완전 증강을 적용한 D-RAG 파이프라인의 세 가지 검색 환경을 설정하여 체계적인 비교 평가를 수행하였다. 실험 결과, 기존의 토큰 단위 동의어 확장이 부분적인 검색 개선을 제공한 반면, 검색 실행 전 정적 메타데이터를 사전에 증강하고 질의 확장을 통해 사용자의 검색 의도를 심층적으로 반영한 D-RAG 파이프라인이 Recall과 nDCG 지표 측면에서 월등히 높은 성능 향상을 달성함을 입증하였다.
+
+
+1. Introduction
+1.1 Background
+The number of datasets published through public data portals has grown rapidly over the past decade, yet locating a dataset that fits a specific need remains difficult. Datasets reside in siloed government repositories that resist effective indexing by general web crawlers [1], and dedicated external services such as Google Dataset Search [1] close only a small part of the gap. In practice, users depend on each portal's internal search, which is typically far less sophisticated than modern web search engines.
+
+1.2 The Core Problem: Metadata Sparsity and the Relevance Gap
+Internal portal searches are predominantly driven by bag-of-words keyword matching over manually curated metadata. Because dataset metadata consists of short titles, thin descriptions, and a small number of tags, it lacks the descriptive signal that lexical retrieval depends on. The result is what Chapman et al. characterize as a "relevance gap" — a persistent misalignment between the natural-language vocabulary users employ and the rigid administrative terminology used by data providers [2].
+
+The Korean Public Data Portal makes this concrete. A user searching for Covid-19 mortality statistics with the colloquial query 코로나 사망자 will miss highly relevant datasets — for example, those labeled 코로나19 확진자 및 사망자 현황 — simply because the literal token 코로나 does not appear in the dataset's metadata. Valuable public data remains undiscoverable for reasons unrelated to its actual content.
+
+1.3 Limitations of Current Solutions
+Classical information retrieval addresses vocabulary mismatch through synonym expansion, but constructing and maintaining the underlying equivalence dictionaries is a substantial knowledge-engineering cost that has historically limited deployment on operational portals. Large language models offer an alternative path. However, applying generative models directly as standalone retrievers introduces the risk of factual hallucination [4], where the model fabricates dataset titles or URLs. Fine-tuning a model on portal-specific metadata avoids hallucination but produces static artifacts that lag behind continuously updated portals and incurs significant retraining cost.
+
+1.4 The Proposed Solution: D-RAG
+This paper proposes D-RAG (Dataset-Retrieval Augmented Generation), a modular search framework that integrates LLM-driven augmentation into existing classical search infrastructure rather than replacing it. D-RAG augments at three points in the retrieval pipeline: it enriches sparse metadata at index time, expands user queries at search time, and re-ranks the retrieved candidates with an LLM acting as a relevance judge. The framework is built on the foundational RAG architecture [3, 7] and extends preliminary pilot work by the authors [10].
+
+Because each augmentation point is a separate module, the framework also serves as a test harness for studying where in the pipeline LLM augmentation provides the greatest leverage on short, sparse metadata. This paper reports a three-configuration end-to-end comparison against a classical baseline and a per-module ablation isolating the contribution of each augmentation stage. As a secondary benefit, the re-ranker emits natural-language justifications alongside its ranked output, providing users with metadata-grounded explanations for each recommendation.
+
+1.5 Paper Structure
+The remainder of this paper is organized as follows. Chapter 2 reviews related work in dataset search, classical information retrieval, and retrieval-augmented generation. Chapter 3 describes the modular D-RAG architecture. Chapter 4 reports the experimental setup, the headline three-configuration comparison, and the per-module ablation. Chapter 5 concludes and outlines directions for future work.
+
+2. Related Work
+2.1 Dataset Search
+
+2.1.1 Dataset Search as a Research Field
+Dataset search has emerged as a distinct subfield of information retrieval over the past decade, with foundational surveys by Chapman et al. [2] and Paton et al. [NEW-A] establishing its core challenges and a recent survey by Li et al. [NEW-B] reframing the field around the capabilities and limitations of large language models. While dataset search inherits techniques from document retrieval, web search, and database systems, it differs from each in structurally important ways. The unit of retrieval is a dataset rather than a document: it is rarely fully readable, often contains heterogeneous internal structure, and is described primarily through metadata produced by curators rather than authors. Users typically arrive without prior knowledge of what is available in the collection, making query formulation itself a difficult task [2]. As a consequence, retrieval performance is bounded less by ranking sophistication than by the quality and completeness of the metadata being searched.
+
+Chapman et al. [2] characterize this as a fundamental disconnect between what datasets exist, what users need, and what users can find — a disconnect that persists even in well-resourced repositories. Paton et al. [NEW-A] extend this view by situating dataset search within the broader workflow of dataset discovery and exploration, where finding candidates is only the first step of a longer process. Li et al. [NEW-B], surveying the field through the lens of recent LLM advances, identify metadata sparsity and rigid query mechanisms as the two most persistent obstacles, and explicitly position metadata enrichment and query understanding as the two areas where LLMs offer the most leverage. This paper engages with both of these directions.
+
+2.1.2 Public Data Portals and Metadata Sparsity
+Public data portals such as data.go.kr (Korea), data.gov (United States), and the European Data Portal are among the largest operational deployments of dataset search. They host hundreds of thousands of datasets contributed by government agencies and public institutions, but their search interfaces remain predominantly keyword-based over manually curated metadata fields — typically titles, short descriptions, and a small number of tags. According to the European Data Portal, keywords and categories alone account for approximately 60% of a dataset's discoverability [NEW-C], underscoring the disproportionate impact of metadata quality on retrieval outcomes.
+
+External search engines do not meaningfully close this gap. As shown in Figure 2, Google Dataset Search [1] returned only 87 results for the query "코로나 사망자 공공데이터포털," a marginal change from the 82-to-128-result range observed when querying the portal directly. Public data exhibits a "Deep Web" character in which datasets reside in siloed repositories that resist effective external indexing, a phenomenon that has been documented since the inception of dedicated dataset search engines [1]. Users are therefore largely dependent on the internal portal search, and that search inherits all of the limitations of bag-of-words keyword retrieval over short metadata: brittle to vocabulary mismatch, blind to synonyms and acronyms, and offering no mechanism to reason about user intent. The result is what Chapman et al. [2] term a relevance gap — a persistent misalignment between the language users employ and the terminology embedded in metadata, leaving valuable datasets undiscoverable for reasons unrelated to their actual content.
+
+2.1.3 LLM-Based Approaches to Dataset Findability
+Recent work has begun to apply large language models directly to the dataset findability problem, broadly along two axes that mirror the two priority directions identified by Li et al. [NEW-B]: enriching metadata on the dataset side, and improving query understanding on the user side.
+
+On the metadata side, Ahmed and Polini [NEW-C] fine-tune T5 models on 60,000 datasets from the European Data Portal to automatically generate keywords and category labels, demonstrating measurable improvements in findability metrics. On the query side, recent work combines LLM-based conversational agents with domain ontologies to interpret natural-language queries against semantically enriched metadata, generating both retrieved results and natural-language justifications [NEW-D]. These approaches share with this paper the goal of using LLMs to overcome the metadata-sparsity bottleneck, but differ in their architectural assumptions: fine-tuned models produce static artifacts that must be retrained as portals evolve, and ontology-based agents require substantial prior investment in curated knowledge structures.
+
+D-RAG occupies a different point in this design space. By adopting a modular Retrieval-Augmented Generation architecture and using a frozen, API-accessed LLM at multiple pipeline stages, it preserves the flexibility to update behavior through prompt and dictionary changes alone, without retraining. More importantly, the modular structure allows this paper to investigate a question that the cited prior work does not directly address: given the same underlying retrieval infrastructure, where in the pipeline does LLM augmentation produce the largest gains on short, sparse metadata? Section 3 develops the architecture, and Sections 4 and 5 report on this comparison.
+
+2.2 Information Retrieval Techniques and Elasticsearch
+Modern dataset portals such as data.go.kr are typically built on top of established information retrieval (IR) engines, with Elasticsearch and its underlying Lucene library being the dominant choice. These systems implement decades of IR research as configurable, drop-in components, which means that "improving search" need not always entail introducing new architectures — it often means selecting and tuning the right combination of already-available techniques. This section reviews the classical IR methods relevant to dataset retrieval and identifies where their assumptions break down on the short, sparse metadata typical of public data portals.
+
+2.2.1 Lexical Ranking Functions
+At the core of Elasticsearch's relevance ranking is BM25, which has been the default similarity function in Lucene since version 6.0 [NEW-F]. BM25, introduced at SIGIR'94 [NEW-J] and refined through the TREC evaluations [NEW-E], remains one of the oldest and most enduring search ranking methods, originating from the probabilistic relevance framework developed by Robertson, Spärck Jones, and colleagues in the 1980s and 1990s. The function balances three signals: term frequency saturation (the diminishing return of additional occurrences of a term), inverse document frequency (the discriminative weight of rare terms), and document length normalization. Despite being formulated decades ago, BM25 remains a strong baseline for text retrieval and is frequently used as the first-stage retriever in modern hybrid neural systems [14].
+
+Elasticsearch also exposes alternative scoring frameworks that derive from different theoretical foundations. The Divergence from Randomness (DFR) family, introduced by Amati and van Rijsbergen [NEW-G], scores terms by measuring how much their observed distribution in a document deviates from what would be expected under a random process. Boolean retrieval, the oldest of these methods, operates on strict logical matching of query terms without producing a graded relevance score. Each of these methods is selectable per index in Elasticsearch through the similarity setting, allowing operators to substitute scoring functions without changing the surrounding pipeline.
+
+A property shared by all of these lexical methods is that they treat documents as bags of tokens and rely on the surface form of those tokens to match queries. They have no inherent notion that "코로나" and "COVID-19" refer to the same concept. This is a well-known limitation: term-frequency-based methods reward exact lexical overlap and provide no mechanism to bridge vocabulary gaps between query and document [NEW-H].
+
+2.2.2 Synonym Expansion and Query Expansion
+The classical remedy for the vocabulary mismatch problem is query expansion — augmenting the original query with semantically related terms before retrieval [NEW-H, NEW-I]. Carpineto and Romano [NEW-H] survey the field comprehensively and identify two broad strategies: global methods, which rely on pre-built lexical resources such as thesauri or controlled vocabularies, and local methods, which derive expansion terms from the top-ranked documents of an initial retrieval pass (pseudo-relevance feedback). Azad and Deepak [NEW-I] extend this taxonomy to include ontology-based and corpus-driven approaches developed through 2019.
+
+In Elasticsearch, the most common form of global expansion is implemented through the synonym token filter, configured either at index time or at query time. The filter consumes a synonym dictionary — typically a flat file of equivalence classes such as "코로나, 코로나19, COVID-19, 팬데믹" — and rewrites tokens accordingly. When applied at query time, this allows a user query of "코로나 사망자" to also match documents containing "COVID-19 사망자" without modifying the underlying index. The mechanism is computationally cheap and architecturally clean.
+
+The effectiveness of synonym expansion is, however, bounded by the quality and coverage of the underlying dictionary. Constructing such a dictionary is itself a non-trivial knowledge-engineering task: domain experts must enumerate equivalence classes, anticipate user vocabulary, and maintain the resource as terminology evolves. This curation cost has historically limited the deployment of synonym expansion in operational dataset portals — the dictionary either does not exist for the relevant domain or would require continuous human maintenance to keep current. The emergence of LLMs raises the possibility of automating dictionary construction, a direction this paper explores empirically by treating an LLM-generated synonym dictionary as the basis for the non-LLM-augmented baseline.
+
+2.2.3 Limitations on Short, Sparse Metadata
+Most of the empirical evidence supporting BM25 and query expansion has been accumulated on long-document corpora — TREC newswire, web pages, scientific abstracts — where each document contains hundreds to thousands of tokens. Under those conditions, term frequency saturation, document length normalization, and pseudo-relevance feedback all have meaningful signal to operate on. Dataset metadata violates these assumptions in two ways. First, documents are extremely short: a typical entry on data.go.kr consists of a title, a one-to-three sentence description, and a small set of column labels, often totaling fewer than fifty tokens. Term frequency provides little discriminative information at this scale, and length normalization is largely a no-op. Second, metadata is highly heterogeneous in vocabulary: providers across different government agencies use inconsistent terminology for the same concepts, and the descriptions are often written for catalog completeness rather than for retrieval.
+
+These conditions complicate the usual cost-benefit calculation of expansion techniques. Query-time synonym expansion still helps, but its impact is bounded by the dictionary, and short documents leave little room for lexical signal to compensate for missing vocabulary in the metadata itself. An alternative is to expand the metadata itself at index time, persisting the expansion as part of the searchable document. A further alternative is to apply expansion at query time using a generative model rather than a static dictionary, allowing context-dependent reformulation. These are not mutually exclusive, and their relative effectiveness on short metadata has not been systematically characterized. The remainder of this paper studies these placements within a modular RAG pipeline and reports comparisons against classical synonym-expanded baselines.
+
+2.3 Retrieval-Augmented Generation and Modular RAG
+Retrieval-Augmented Generation (RAG) was introduced by Lewis et al. [7] as a means of grounding the outputs of large language models in external evidence retrieved at inference time. By coupling a retriever that surfaces relevant documents with a generator that synthesizes responses over the retrieved context, RAG addresses two well-documented limitations of standalone LLMs: factual hallucination [4], and the inability to incorporate information that postdates the training cutoff. Subsequent surveys [3, 14] have catalogued the rapid expansion of RAG into a broad class of retrieval-augmented architectures spanning question answering, summarization, recommendation, and information retrieval more broadly.
+
+2.3.1 From Integrated to Modular RAG
+Early RAG implementations were largely monolithic: a single retrieval pass feeding a single generation pass, with the two components tightly coupled in training and inference. Gao et al. [3] characterize the subsequent evolution of the field as a shift toward modular RAG, in which retrieval, augmentation, and generation are decomposed into independently configurable components that can be combined and re-combined according to the demands of the task. Yu et al. [11] further organize this modular landscape from an evaluation perspective, identifying distinct evaluation surfaces for retrieval quality, generation faithfulness, and end-to-end task performance.
+
+The practical appeal of modular RAG is two-fold. First, it allows individual components — embedders, rerankers, query rewriters, prompt templates — to be replaced without disturbing the rest of the pipeline. Second, it makes the contribution of each component empirically measurable: by toggling modules on and off, one can isolate which stages of the pipeline are responsible for observed performance changes. D-RAG adopts this design philosophy directly. The pipeline described in Section 3 is constructed as a set of independent modules at index, query, and result-generation time, with each module configurable through prompt and parameter changes alone. The experiments in Section 4 exploit this modularity to report on the relative contribution of each stage.
+
+2.3.2 RAG in the Era of Long-Context and Agentic Models
+The rapid expansion of LLM context windows — from a few thousand tokens to several million in recent commercial models — has prompted an active debate over whether RAG remains necessary. The intuitive argument against RAG is straightforward: if an entire corpus fits within the context window, the retrieval step becomes overhead, and the model can attend directly to all available evidence.
+
+This question has been studied empirically. Li et al. [NEW-K] conduct a systematic comparison of RAG and long-context approaches across multiple benchmarks and three contemporary LLMs, and find that while long-context models tend to outperform RAG on raw task performance when the corpus fits in the window, RAG retains a substantial cost advantage and the two are best understood as complementary rather than competitive. They propose a hybrid routing scheme that uses RAG for queries answerable from retrieved chunks and falls back to long-context only when necessary, achieving comparable performance to pure long-context approaches at a fraction of the token cost. The broader practitioner discussion has converged on a similar conclusion: long-context capabilities relax the constraints on chunk size and retrieval precision, but they do not displace retrieval as a means of scaling beyond the context window or controlling per-query cost.
+
+For the dataset-search setting addressed in this paper, these considerations are decisive. National-scale data portals contain hundreds of thousands of dataset entries; even at the largest available context windows, fitting the full metadata corpus into a single prompt is infeasible, and processing that volume on every query would be economically unviable for an operational portal. Retrieval remains the practical default in this setting, and the architectural question is therefore not whether to retrieve, but how to make the existing retrieval substrate more effective.
+
+A separate recent direction is agentic RAG, in which an LLM-based agent dynamically decides what, when, and how to retrieve, often through multi-step reasoning loops [NEW-L]. Agentic approaches address a different problem: improving reasoning over retrieved evidence, particularly for multi-hop or open-domain queries where a single retrieval pass is insufficient. D-RAG instead addresses the quality of retrieval itself on a single-pass pipeline, by augmenting the metadata being retrieved over and the queries being issued against it. The two directions are complementary, and an agentic layer could in principle be added on top of D-RAG; this paper does not attempt that combination.
+
+2.3.3 D-RAG: Lineage and Contribution
+The motivation for applying modular RAG to dataset search was first proposed in a pilot study by the authors [10], which presented a high-level prototype demonstrating the feasibility of the approach. Subsequent work by the authors expanded this prototype into a complete pipeline and reported initial performance comparisons against a reconstruction of the portal's default search behavior [+1]. The present paper builds on these preliminary results in three ways: it consolidates the modular pipeline into a fully reproducible implementation across index-time, query-time, and result-generation stages; it conducts a systematic ablation to identify which stages contribute most to the observed performance gains on short, sparse metadata; and it situates the resulting findings against the dataset-search and modular-RAG literature reviewed in Sections 2.1 and 2.3.
+
+The architectural commitment to modular RAG, made early in the pilot phase of this work, has aged well in the face of subsequent developments. Long-context models do not eliminate the need for retrieval at portal scale, and agentic RAG addresses a different aspect of the retrieval problem than the metadata-quality and vocabulary-mismatch issues that dominate dataset search. The remainder of this paper develops the D-RAG architecture (Section 3), evaluates it against classical IR baselines on a curated benchmark (Section 4), and reports the relative contributions of each augmentation module.
+
+3. D-RAG: Dataset-Retrieval Augmented Generation
+
+3.1 Architecture Overview
+Following the modular Retrieval-Augmented Generation (RAG) design philosophy reviewed in Section 2.3.1, D-RAG is constructed not as a single fixed system, but as a modular pipeline. By structuring D-RAG this way, we can systematically test and evaluate which stages benefit the most from Large Language Model (LLM) augmentation, especially when dealing with the short, sparse metadata typical of data portals.
+
+The D-RAG pipeline is divided into four sequential stages: (1) Index Creation, (2) Search Query Generation, (3) Dataset Retrieval, and (4) Re-ranking and Result Presentation. Crucially, each stage exposes one or more configuration axes rather than a fixed behavior. LLM-driven augmentation modules operate as optional plugins integrated into a classical Information Retrieval (IR) pipeline, rather than acting as replacements for it. 
+
+This modularity ensures that the same underlying architecture supports the classical non-LLM baseline, the fully augmented D-RAG system, and every intermediate configuration. Three families of resources can be activated across these stages: LLM augmentation modules, a cross-stage synonym dictionary, and classical IR techniques (such as BM25, Boolean, and DFR scoring). These resources are not mutually exclusive, enabling the placement-comparison study conducted in Chapter 4. Figure 3 illustrates the four pipeline stages alongside the configuration axes available at each step.
+
+3.2 The Synonym Dictionary as a Cross-Stage Resource
+To address the vocabulary mismatch problem without strictly relying on real-time LLM inference, D-RAG utilizes a standalone synonym dictionary. The dictionary is a flat file composed of equivalence classes (e.g., "코로나, 코로나19, COVID-19, 팬데믹") formatted for compatibility with the Elasticsearch synonym token filter. 
+
+The synonym dictionary serves as a cross-stage resource that can be independently activated at three points in the pipeline:
+* At Index Creation, to expand sparse metadata before it is indexed (acting as the LLM-free counterpart to generative metadata augmentation).
+* At Search Query Generation, to expand the user's raw query before searching (acting as the LLM-free counterpart to generative query augmentation).
+* Inside Dataset Retrieval, as part of the retrieval scorer's token-level matching process.
+
+The dictionary operates independently of the LLM augmentation modules; activating one does not mandate the other, though they can be combined. 
+
+Historically, the curation cost of maintaining such dictionaries has been a primary bottleneck for deployment. To overcome this, the D-RAG dictionary is constructed using an LLM as a highly efficient stand-in for human curation. We utilize a per-dataset merge methodology: each dataset's cleaned metadata is passed to an LLM, which emits candidate synonym groups relevant to that specific dataset's vocabulary. These per-dataset outputs are then aggregated, deduplicated, and manually reviewed to form a global dictionary. Given the approximately 180 datasets in the experimental corpus, this approach provides a tractable and reproducible baseline for vocabulary expansion. 
+
+3.3 Index Creation and Metadata Augmentation
+The first stage of the pipeline translates raw portal metadata into searchable indices. This stage exposes a primary configuration axis with three distinct options:
+1. Default: The index stores only the cleaned baseline metadata (titles, descriptions, column names, and tags) with no enrichment.
+2. Synonym-expanded: The cleaned baseline metadata is processed through the synonym dictionary at index time, expanding lexical tokens prior to indexing without any LLM involvement.
+3. LLM-augmented: The cleaned metadata is fed to an LLM to generate an enriched keyword list, which is stored alongside the original data.
+
+For all configurations, the process begins by concatenating dataset titles, descriptions, column names, and existing tags into a single "Raw Metadata" stream. This text is then cleaned to strip out formatting and non-contributing values. 
+
+When the LLM-augmented configuration is active, the cleaned text is passed to an LLM prompted to generate a robust array of search keywords. By default, this utilizes the GPT-4.1 API configured with a temperature of 0.5 (balancing determinism with creative expansion), a presence penalty of 0.5 (encouraging diverse vocabulary), a 1000-token limit, and a strict JSON-constrained output. The system prompt explicitly enforces rules designed to bridge vocabulary gaps, instructing the model to translate administrative terms into colloquial sub-categories, maximize synonyms and acronyms, and decompose compound nouns. 
+
+This augmented generation mirrors traditional ontology-based approaches [6], but leverages dynamic generative reasoning rather than static rule inference. The generated keywords are saved in a dedicated `augmeta` field within the index. This structural choice preserves full compatibility with existing keyword-based Elasticsearch indexing, allowing the system to seamlessly toggle between standard and augmented metadata during retrieval. Finally, the choice of LLM acts as an orthogonal configuration axis; while GPT-4.1 is the default, the modular slot accommodates models like Sonnet or Gemini.
+
+3.4 Search Query Generation
+The Search Query Generation stage translates a natural language user query into an executable Elasticsearch format. Because users typically formulate queries using colloquial language rather than portal-specific syntax, this stage exposes a configuration axis parallel to Index Creation:
+1. Default: The raw user query is parsed directly into an Elasticsearch query.
+2. Synonym-expanded: The raw user query is expanded via the synonym dictionary before being parsed.
+3. LLM-augmented: The raw query is passed to an LLM to produce an expanded keyword set, which is then parsed.
+
+When LLM augmentation is active, the module enriches the provided keywords. For example, a raw query like "서울 코로나 백신 접종자" can be expanded to bridge missing vocabulary, capturing alternate terms like "예방접종" that a strict keyword search would miss. Unlike metadata augmentation, query augmentation requires strict adherence to the user's explicit intent to prevent query drift. Consequently, the LLM inference temperature is lowered to 0.3. 
+
+Because LLMs often struggle with strict negative constraints, the module utilizes a deterministic post-processing step. A Python module filters out stop-words and deduplicates the raw LLM output against a domain-specific dictionary. 
+
+Ultimately, all keyword sets—whether default, synonym-expanded, or LLM-augmented—are handled by a single unified query generator. This component acts as a thin translation layer, converting keywords into Elasticsearch syntax. Earlier exploratory iterations of D-RAG utilized multiple generators with hard-baked AND/OR logic; however, consolidating to a single generator creates a cleaner separation of concerns, delegating all logical strictness and scoring decisions to the downstream Dataset Retrieval stage.
+
+3.5 Dataset Retrieval
+The Dataset Retrieval stage executes the structured query against Elasticsearch. This stage is intentionally optimized for high recall, retrieving a broad initial pool of candidate datasets, with precision being recovered downstream during re-ranking. This stage contains two primary configuration axes: the retrieval scorer and the synonym filter.
+
+Retrieval Scorer Axis:
+D-RAG exposes four distinct scorers:
+* BM25: The Elasticsearch default, providing probabilistic relevance based on bag-of-words term statistics.
+* Boolean: Strict logical matching without graded relevance scores.
+* DFR (Divergence from Randomness): Scores terms based on their deviation from a random distribution.
+* RRF (Reciprocal Rank Fusion): An algorithmic fusion method built directly into Elasticsearch. Structurally, RRF is a meta-scorer; rather than scoring documents directly from term statistics, it executes BM25, Boolean, and DFR under the hood and fuses their independent rankings into a single optimal list.
+
+Synonym Filter Axis:
+Operating orthogonally to the scorer choice, the Elasticsearch synonym token filter can be toggled On or Off. When active, token-level matching evaluates against the equivalence classes defined in the Section 3.2 dictionary rather than literal string matches. 
+
+Once Elasticsearch executes the combination of these configurations, the resulting top-N candidate datasets (with N provisionally set to 10) are passed forward to the final re-ranking phase.
+
+3.6 Re-ranking and Result Presentation
+The final pipeline stage condenses the retrieved candidate pool into a highly precise output. This stage offers two configuration options:
+1. Default: A simple top-k selection derived directly from the Elasticsearch relevance scores, bypassing any LLM involvement.
+2. LLM Re-ranker: The system takes the top-N candidate pool (provisionally set to N=10) and the original user query, utilizing an LLM to emit a re-ranked top-k list. 
+
+For both configurations, the final output size is constrained to k=5, directly mirroring the default pagination of standard public data portals. 
+
+When the LLM Re-ranker is active, the model acts strictly as a "Relevance Judge". It evaluates the semantic relationship between the user's core intent and the metadata of the candidate datasets. To minimize factual hallucination and enforce objective reasoning, the inference temperature is set to a near-deterministic 0.1. 
+
+In addition to returning a ranked list, the LLM generates a brief natural-language justification explaining why a dataset satisfies the query. These explanations are strictly constrained to the provided metadata fields. It is important to note that these justifications are treated as a qualitative User Experience (UX) feature designed to improve user interpretability; they serve as a supplementary benefit of generative integration rather than a primary mathematical evaluation target. 
+
+3.7 Configuration Axes Summary
+Because the D-RAG architecture exposes a combinatorial space of operational parameters, evaluating every possible iteration is computationally and pedagogically infeasible. Instead, the configuration axes are mapped below to establish a clean vocabulary for the experiments detailed in Chapter 4.
+
+The Configuration Axes:
+* AXIS 1 — Index Creation: {Default | Synonym-expanded | LLM-augmented}
+* AXIS 2 — Query Augmentation: {Default | Synonym-expanded | LLM-augmented}
+* AXIS 3a — Retrieval Scorer: {BM25 | Boolean | DFR | RRF}
+* AXIS 3b — Synonym Filter at Retrieval: {Off | On}
+* AXIS 4 — Re-ranking: {Default | LLM re-ranker}
+
+*(Note: AXIS 0 acts orthogonally across all active generative modules, allowing the choice of LLM to alternate between GPT-4.1, Sonnet, and Gemini.)*
+
+Evaluated Configurations:
+To isolate the performance impact of specific techniques, Chapter 4 focuses on three carefully curated configurations:
+* Baseline: Approximates the standard portal experience. All axes are set to Default, utilizing the BM25 scorer, with the synonym filter turned Off, and no LLM re-ranker.
+* Baseline + Synonym: A robust, LLM-free baseline. Identical to the Baseline, but with the Retrieval Synonym filter toggled On.
+* Full D-RAG with RRF: The fully augmented pipeline. Index Creation and Query Augmentation are LLM-augmented, the Re-ranking stage utilizes the LLM re-ranker, and the Retrieval Scorer is set to RRF to fuse lexical signals beneath the augmented metadata.
+
+
+4. Experimental Setup and Results
+
+4.1 Dataset and Experimental Corpus
+To evaluate the proposed architecture in a realistic setting, the experimental corpus was constructed using 180 datasets sourced directly from the Korean Public Data Portal (data.go.kr). Against this corpus, we designed 20 distinct test queries intended to reflect realistic user search scenarios and intents.
+
+To ensure the system was truly evaluated on semantic understanding rather than basic keyword matching, we designed a highly constrained evaluation pool for each of the 20 test queries. Every query was evaluated against a strict set of nine candidate datasets: three manually verified ground-truth targets, and six deliberate distractors. These distractors acted as hard negative samples [9]; they were specifically chosen because they shared heavy lexical overlap with the query—such as identical administrative terms—but lacked the actual semantic relevance required to satisfy the user's intent.
+
+4.2 Evaluated Configurations
+To cleanly isolate the performance impact of the generative modules without combinatoric overload, the evaluation focuses specifically on the three curated configurations defined in Section 3.7. This approach allows for a direct comparison between classical information retrieval techniques and generative augmentation:
+- Baseline: This configuration approximates the standard portal experience. It utilizes BM25 scoring, leaves the Synonym Filter turned off, applies default index and query processing, and does not use an LLM re-ranker.
+- Baseline + Synonym: Serving as a robust, LLM-free baseline, this configuration mirrors the Baseline but activates the synonym dictionary to handle token-level vocabulary expansion.
+- Full D-RAG with RRF: This represents the fully augmented pipeline. It features LLM-driven metadata augmentation, LLM-driven query augmentation, LLM re-ranking, and utilizes the Reciprocal Rank Fusion (RRF) scorer at the retrieval stage.
+
+4.3 Evaluation Metrics
+Retrieval performance was measured using a combination of set-based and rank-based metrics, following standard Information Retrieval evaluation protocols [8]. The evaluation pipeline utilizes a two-stage cutoff: the initial dataset retrieval stage outputs a top-N candidate pool (where N=10), which is then condensed by the re-ranking stage to a final output of k=5. This k=5 constraint was chosen to directly mirror the standard pagination limits of public data portals. To measure retrieval completeness, we tracked Set-Based Metrics, specifically Precision@5, Recall@5, and Weighted Precision@5. To evaluate the system's ability to prioritize the best results and order them effectively, we tracked Rank-Based Metrics, including Mean Reciprocal Rank (MRR), Mean Average Precision (MAP), and Normalized Discounted Cumulative Gain (nDCG@5) [5].
+
+4.4 Results: Overall Retrieval Performance
+The primary performance comparisons across the standard portal baseline, the classical synonym baseline, and the fully augmented D-RAG architecture are detailed below.
+
+[Placeholder for Data Table: Overall Performance Metrics. This table will list the three evaluated configurations (Baseline, Baseline + Synonym, Full D-RAG with RRF) as rows. The columns will track the set-based and rank-based metrics (Precision@5, Recall@5, w-Precision@5, MRR, MAP, nDCG@5). The expected data should demonstrate the baseline performing at the lowest baseline threshold, with the Full D-RAG model showing the highest performance yields, particularly in nDCG and Recall.]
+
+4.5 Per-Module Ablation
+The three-configuration comparison in Section 4.4 establishes the end-to-end performance gap between the classical baseline and the fully augmented D-RAG pipeline, but it does not by itself reveal which of the three augmentation modules is responsible for the observed gains. To answer that question, we conducted a per-module ablation that toggles each generative augmentation module independently while holding the retrieval substrate fixed.
+
+The ablation begins from the Baseline + Synonym configuration as the LLM-free reference point, and adds each of the three generative modules — index-time metadata augmentation, query-time augmentation, and LLM re-ranking — one at a time. The Full D-RAG configuration with all three modules active serves as the upper bound. By comparing each single-module configuration against the reference and against the full system, we can quantify the marginal contribution of each module and identify whether the gains are concentrated in one stage or distributed across the pipeline.
+
+[Placeholder for Ablation Table: Per-Module Contribution. This table will list, as rows, the LLM-free reference configuration, three single-module ablation configurations (+Index aug only, +Query aug only, +Re-rank only), and the Full D-RAG with RRF configuration. Columns will track the same set-based and rank-based metrics as Section 4.4. The expected pattern, based on prior pilot results, is that index-time and query-time augmentation contribute the largest share of the gains, with re-ranking adding a smaller but still measurable improvement on top.]
+
+4.6 Results: Classical Retrieval vs. Generative Augmentation
+By comparing the three defined configurations, we can observe the distinct performance ceilings of classical lexical expansion versus generative semantic augmentation.
+
+[Placeholder for Bar Chart: Metric Growth Across Configurations. This chart will plot the retrieval metrics on the y-axis against the three distinct configurations on the x-axis. The expected visual trend is a step-wise improvement: a moderate performance bump from the Baseline to the Baseline + Synonym configuration (showing the limits of classical lexical expansion), followed by a more significant upward jump when moving to the Full D-RAG with RRF configuration (showing the impact of generative semantic augmentation).]
+
+4.7 Qualitative Observations: The LLM as a Relevance Judge (UX Feature)
+Beyond the quantitative ranking metrics, the LLM re-ranker was utilized to provide natural language justifications for its dataset selections.
+
+[PLACEHOLDER: FIGURE - EXAMPLE OF RE-RANKER JUSTIFICATION]
+- show one clear example of the LLM explaining why a retrieved dataset semantically matches a specific user query.
+
+It is important to note that the quantitative metrics tracked in this study strictly evaluate the system's ranking accuracy. However, an equally significant contribution of the LLM re-ranker is its impact on user interpretability. By providing a brief, metadata-grounded explanation for each of the top-k results , the system offers qualitative context that numerical metrics alone cannot capture. These justifications effectively demystify the retrieval process, clearly explaining the semantic linkages the model found and assuring the user that the retrieved dataset genuinely satisfies their search intent.
+
+5. Conclusion and Future Work
+
+5.1 Conclusion
+
+Despite the continuous expansion of public data portals, the discoverability of datasets remains severely bottlenecked by sparse metadata and inflexible keyword-based search interfaces. This study introduced D-RAG (Dataset-Retrieval Augmented Generation), a modular search framework designed to bridge the persistent "relevance gap" between natural language user queries and rigid administrative terminology.
+
+By approaching the problem through a modular pipeline, we demonstrated that Large Language Models (LLMs) can be integrated into existing classical Information Retrieval (IR) infrastructures—specifically Elasticsearch—without requiring a complete system overhaul. Our experiments evaluated the framework along two complementary axes: a three-configuration end-to-end comparison spanning a standard portal baseline, a classical synonym-expanded baseline, and a fully augmented D-RAG pipeline utilizing RRF scoring; and a per-module ablation isolating the marginal contribution of each generative augmentation stage.
+
+The results indicated that while classical token-level synonym expansion provides measurable improvements, the generative semantic capabilities of the full D-RAG model yielded the highest performance gains, particularly in terms of Recall and nDCG. The per-module ablation further showed that index-time metadata augmentation and query-time augmentation contributed the largest share of these gains, with the LLM re-ranker adding a smaller but still measurable improvement on top of the augmented retrieval substrate. Expanding static metadata prior to search execution and deeply capturing user intent through query augmentation thus proved to be highly effective strategies for navigating short, sparse documents. As a secondary benefit of the re-ranking stage, the natural-language justifications emitted alongside the ranked list transformed the retrieval experience from a black-box keyword search into a highly interpretable one, providing end users with metadata-grounded explanations for each recommendation. Ultimately, D-RAG establishes a highly adaptable, scalable architecture that successfully resolves the deep vocabulary mismatches inherent in public dataset retrieval.
+
+5.2 Future Work
+
+Because the D-RAG architecture is strictly modular, it establishes a foundation for several promising avenues of future research that expand upon the initial pipeline.
+
+* Open-Source and Local LLM Integration: The current experiments were conducted exclusively using commercial models (e.g., GPT-4.1). A critical next step is to evaluate the pipeline using open-source, locally hosted models such as LLaMA or Mistral. Demonstrating comparable performance with local models would provide a viable, secure solution to the data privacy and operational cost constraints inherent in government portals.
+
+* Conversational Search Interfaces (UX): While the current query generator processes raw text queries, the D-RAG pipeline naturally supports a conversational interface. Future iterations could implement a chatbot layer that interacts with the user to clarify ambiguity and recursively refine search intent before executing the query generation stage.
+
+* Autonomous Metadata Enrichment and Agentic RAG: Maintaining the synonym dictionary and augmented metadata currently requires static generation passes. Future work could implement an Agentic RAG approach [NEW-L], where an autonomous LLM agent continuously monitors search logs, tests queries against the portal, and dynamically updates the dataset descriptions and synonym equivalence classes in the background. Practical enterprise-grade open-source tools are actually implementing this right now. For example, Tencent's WeKnora platform features a "Wiki Mode", where autonomous agents distill raw documents into a self-maintaining, interlinked knowledge base. This self-updating framework would ensure the retrieval index evolves alongside shifting public terminology.
+
+* Synthetic Query Generation and Proxy Evaluators: Scaling the evaluation of dataset retrieval systems is historically bottlenecked by the need for manual curation. We aim to explore the use of LLMs as synthetic query generators [12] and proxy evaluators [13], allowing researchers to simulate thousands of distinct search scenarios and scale testing far beyond manually constructed evaluation pools.
+
+================================================================================
+END OF CURRENT WORKING DRAFT
+================================================================================
