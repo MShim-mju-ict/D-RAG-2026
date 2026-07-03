@@ -1,4 +1,4 @@
-# D-RAG
+# D-RAG 2026
 
 Korean dataset retrieval pipeline: Elasticsearch indexing + LLM-driven augmentation + reranking + IR-metric evaluation.
 
