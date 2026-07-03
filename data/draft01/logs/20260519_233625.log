@@ -1,0 +1,1217 @@
+23:36:25 | config.logging_setup | INFO | Logging to /Users/moonshim/PycharmProjects/PythonProject/data/0519/logs/20260519_233625.log
+23:36:25 | process.pipeline | INFO | === Custom batch: 3 run(s) on subpath=0519 ===
+23:36:25 | process.preflight | INFO | Injected ghost dependency: 10100(ms=gpt_v1)(qs=gpt_v1)(sc=bm25)(nori=t)  (required by RRF 10100(ms=gpt_v1)(qs=gpt_v1)(sc=rrf)(nori=t))
+23:36:25 | process.preflight | INFO | Injected ghost dependency: 10100(ms=gpt_v1)(qs=gpt_v1)(sc=bool)(nori=t)  (required by RRF 10100(ms=gpt_v1)(qs=gpt_v1)(sc=rrf)(nori=t))
+23:36:25 | process.preflight | INFO | Injected ghost dependency: 10100(ms=gpt_v1)(qs=gpt_v1)(sc=dfr)(nori=t)  (required by RRF 10100(ms=gpt_v1)(qs=gpt_v1)(sc=rrf)(nori=t))
+23:36:25 | process.preflight | INFO | Injected ghost dependency: 10100(ms=son_v1)(qs=son_v1)(sc=bm25)(nori=t)  (required by RRF 10100(ms=son_v1)(qs=son_v1)(sc=rrf)(nori=t))
+23:36:25 | process.preflight | INFO | Injected ghost dependency: 10100(ms=son_v1)(qs=son_v1)(sc=bool)(nori=t)  (required by RRF 10100(ms=son_v1)(qs=son_v1)(sc=rrf)(nori=t))
+23:36:25 | process.preflight | INFO | Injected ghost dependency: 10100(ms=son_v1)(qs=son_v1)(sc=dfr)(nori=t)  (required by RRF 10100(ms=son_v1)(qs=son_v1)(sc=rrf)(nori=t))
+23:36:25 | process.preflight | INFO | Injected ghost dependency: 10100(ms=gem_v1)(qs=gem_v1)(sc=bm25)(nori=t)  (required by RRF 10100(ms=gem_v1)(qs=gem_v1)(sc=rrf)(nori=t))
+23:36:25 | process.preflight | INFO | Injected ghost dependency: 10100(ms=gem_v1)(qs=gem_v1)(sc=bool)(nori=t)  (required by RRF 10100(ms=gem_v1)(qs=gem_v1)(sc=rrf)(nori=t))
+23:36:25 | process.preflight | INFO | Injected ghost dependency: 10100(ms=gem_v1)(qs=gem_v1)(sc=dfr)(nori=t)  (required by RRF 10100(ms=gem_v1)(qs=gem_v1)(sc=rrf)(nori=t))
+23:36:25 | process.pipeline | INFO | Batch optimized into 3 index groups.
+23:36:25 | process.pipeline | INFO | --- Processing Group 1/3 (index: test02_b1ff634d, runs: 4) ---
+23:36:25 | process.index_creation | INFO | Index creation (Group): index_name=test02_b1ff634d workspace=0519 syn=CACHED llm=NONE (effective: syn=CACHED llm=NONE) runs=4
+23:36:25 | elastic_transport.transport | INFO | HEAD http://localhost:9200/ [status:200 duration:0.034s]
+23:36:25 | elastic_transport.transport | INFO | HEAD http://localhost:9200/test02_b1ff634d [status:200 duration:0.059s]
+23:36:26 | elastic_transport.transport | INFO | DELETE http://localhost:9200/test02_b1ff634d [status:200 duration:0.760s]
+23:36:28 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d [status:200 duration:2.443s]
+23:36:28 | module.index.elastic_index | INFO | Created Super Index test02_b1ff634d with custom mappings for 4 runs
+23:36:29 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/101001 [status:201 duration:1.380s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/101002 [status:201 duration:0.220s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/101003 [status:201 duration:0.019s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/101004 [status:201 duration:0.015s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/101005 [status:201 duration:0.023s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/101006 [status:201 duration:0.027s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/101101 [status:201 duration:0.018s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/101102 [status:201 duration:0.010s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/101103 [status:201 duration:0.012s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/102001 [status:201 duration:0.028s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/102002 [status:201 duration:0.024s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/102003 [status:201 duration:0.024s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/102004 [status:201 duration:0.016s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/102005 [status:201 duration:0.015s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/102006 [status:201 duration:0.023s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/102101 [status:201 duration:0.013s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/102102 [status:201 duration:0.012s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/102103 [status:201 duration:0.024s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/103001 [status:201 duration:0.016s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/103002 [status:201 duration:0.009s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/103003 [status:201 duration:0.010s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/103004 [status:201 duration:0.025s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/103005 [status:201 duration:0.012s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/103006 [status:201 duration:0.013s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/103101 [status:201 duration:0.008s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/103102 [status:201 duration:0.021s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/103103 [status:201 duration:0.076s]
+23:36:30 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/104001 [status:201 duration:0.353s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/104002 [status:201 duration:0.327s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/104003 [status:201 duration:0.064s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/104004 [status:201 duration:0.023s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/104005 [status:201 duration:0.027s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/104006 [status:201 duration:0.018s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/104101 [status:201 duration:0.018s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/104102 [status:201 duration:0.019s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/104103 [status:201 duration:0.040s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/105001 [status:201 duration:0.017s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/105002 [status:201 duration:0.021s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/105003 [status:201 duration:0.021s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/105004 [status:201 duration:0.014s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/105005 [status:201 duration:0.029s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/105006 [status:201 duration:0.013s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/105101 [status:201 duration:0.016s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/105102 [status:201 duration:0.013s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/105103 [status:201 duration:0.011s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/106001 [status:201 duration:0.020s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/106002 [status:201 duration:0.020s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/106003 [status:201 duration:0.021s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/106004 [status:201 duration:0.023s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/106005 [status:201 duration:0.019s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/106006 [status:201 duration:0.019s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/106101 [status:201 duration:0.034s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/106102 [status:201 duration:0.012s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/106103 [status:201 duration:0.019s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/107001 [status:201 duration:0.053s]
+23:36:31 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/107002 [status:201 duration:0.030s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/107003 [status:201 duration:0.041s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/107004 [status:201 duration:0.070s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/107005 [status:201 duration:0.045s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/107006 [status:201 duration:0.135s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/107101 [status:201 duration:0.191s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/107102 [status:201 duration:0.050s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/107103 [status:201 duration:0.073s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/108001 [status:201 duration:0.041s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/108002 [status:201 duration:0.036s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/108003 [status:201 duration:0.023s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/108004 [status:201 duration:0.017s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/108005 [status:201 duration:0.013s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/108006 [status:201 duration:0.018s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/108101 [status:201 duration:0.018s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/108102 [status:201 duration:0.018s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/108103 [status:201 duration:0.018s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/109001 [status:201 duration:0.011s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/109002 [status:201 duration:0.015s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/109003 [status:201 duration:0.013s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/109004 [status:201 duration:0.008s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/109005 [status:201 duration:0.019s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/109006 [status:201 duration:0.009s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/109101 [status:201 duration:0.014s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/109102 [status:201 duration:0.007s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/109103 [status:201 duration:0.009s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/110001 [status:201 duration:0.014s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/110002 [status:201 duration:0.013s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/110003 [status:201 duration:0.015s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/110004 [status:201 duration:0.014s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/110005 [status:201 duration:0.019s]
+23:36:32 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/110006 [status:201 duration:0.007s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/110101 [status:201 duration:0.008s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/110102 [status:201 duration:0.014s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/110103 [status:201 duration:0.009s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/111001 [status:201 duration:0.017s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/111002 [status:201 duration:0.021s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/111003 [status:201 duration:0.008s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/111004 [status:201 duration:0.007s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/111005 [status:201 duration:0.012s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/111006 [status:201 duration:0.014s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/111101 [status:201 duration:0.005s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/111102 [status:201 duration:0.006s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/111103 [status:201 duration:0.007s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/112001 [status:201 duration:0.018s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/112002 [status:201 duration:0.014s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/112003 [status:201 duration:0.015s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/112004 [status:201 duration:0.020s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/112005 [status:201 duration:0.015s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/112006 [status:201 duration:0.017s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/112101 [status:201 duration:0.010s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/112102 [status:201 duration:0.012s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/112103 [status:201 duration:0.010s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/113001 [status:201 duration:0.013s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/113002 [status:201 duration:0.006s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/113003 [status:201 duration:0.012s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/113004 [status:201 duration:0.012s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/113005 [status:201 duration:0.012s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/113006 [status:201 duration:0.009s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/113101 [status:201 duration:0.011s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/113102 [status:201 duration:0.012s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/113103 [status:201 duration:0.012s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/114001 [status:201 duration:0.022s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/114002 [status:201 duration:0.019s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/114003 [status:201 duration:0.009s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/114004 [status:201 duration:0.010s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/114005 [status:201 duration:0.009s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/114006 [status:201 duration:0.008s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/114101 [status:201 duration:0.019s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/114102 [status:201 duration:0.011s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/114103 [status:201 duration:0.012s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/115001 [status:201 duration:0.017s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/115002 [status:201 duration:0.009s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/115003 [status:201 duration:0.012s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/115004 [status:201 duration:0.014s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/115005 [status:201 duration:0.008s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/115006 [status:201 duration:0.015s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/115101 [status:201 duration:0.013s]
+23:36:33 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/115102 [status:201 duration:0.132s]
+23:36:34 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/115103 [status:201 duration:0.442s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/116001 [status:201 duration:2.395s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/116002 [status:201 duration:0.071s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/116003 [status:201 duration:0.023s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/116004 [status:201 duration:0.029s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/116005 [status:201 duration:0.017s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/116006 [status:201 duration:0.016s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/116101 [status:201 duration:0.043s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/116102 [status:201 duration:0.013s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/116103 [status:201 duration:0.012s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/117001 [status:201 duration:0.016s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/117002 [status:201 duration:0.012s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/117003 [status:201 duration:0.010s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/117004 [status:201 duration:0.009s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/117005 [status:201 duration:0.018s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/117006 [status:201 duration:0.012s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/117101 [status:201 duration:0.009s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/117102 [status:201 duration:0.014s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/117103 [status:201 duration:0.011s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/118001 [status:201 duration:0.011s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/118002 [status:201 duration:0.008s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/118003 [status:201 duration:0.014s]
+23:36:36 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/118004 [status:201 duration:0.012s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/118005 [status:201 duration:0.018s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/118006 [status:201 duration:0.013s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/118101 [status:201 duration:0.024s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/118102 [status:201 duration:0.013s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/118103 [status:201 duration:0.010s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/119001 [status:201 duration:0.017s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/119002 [status:201 duration:0.009s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/119003 [status:201 duration:0.011s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/119004 [status:201 duration:0.014s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/119005 [status:201 duration:0.034s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/119006 [status:201 duration:0.012s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/119101 [status:201 duration:0.019s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/119102 [status:201 duration:0.010s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/119103 [status:201 duration:0.012s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/120001 [status:201 duration:0.023s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/120002 [status:201 duration:0.012s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/120003 [status:201 duration:0.023s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/120004 [status:201 duration:0.026s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/120005 [status:201 duration:0.200s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/120006 [status:201 duration:0.265s]
+23:36:37 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/120101 [status:201 duration:0.212s]
+23:36:38 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/120102 [status:201 duration:0.093s]
+23:36:38 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b1ff634d/_doc/120103 [status:201 duration:0.034s]
+23:36:38 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_refresh [status:200 duration:0.315s]
+23:36:38 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=bm25)(nori=t) ===
+23:36:38 | process.pipeline | INFO | >>> Query creation
+23:36:38 | process.query_creation | INFO | Query creation: workspace=0519 query_syn=CACHED scorer=bm25
+23:36:38 | process.query_creation | INFO | Query I/O: source=gpt_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gpt_v1)(qs=gpt_v1)(sc=bm25)(nori=t)
+23:36:38 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gpt_v1)(qs=gpt_v1)(sc=bm25)(nori=t)
+23:36:38 | process.pipeline | INFO | >>> Result generation
+23:36:38 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_b1ff634d
+23:36:38 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.410s]
+23:36:39 | module.search.search_executor | INFO | Saved 3 hits for Q1
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.234s]
+23:36:39 | module.search.search_executor | INFO | Saved 8 hits for Q2
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.047s]
+23:36:39 | module.search.search_executor | INFO | Saved 8 hits for Q3
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.061s]
+23:36:39 | module.search.search_executor | INFO | Saved 18 hits for Q4
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.016s]
+23:36:39 | module.search.search_executor | INFO | Saved 4 hits for Q5
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.029s]
+23:36:39 | module.search.search_executor | INFO | Saved 29 hits for Q6
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.048s]
+23:36:39 | module.search.search_executor | INFO | Saved 43 hits for Q7
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.057s]
+23:36:39 | module.search.search_executor | INFO | Saved 132 hits for Q8
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.032s]
+23:36:39 | module.search.search_executor | INFO | Saved 10 hits for Q9
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.027s]
+23:36:39 | module.search.search_executor | INFO | Saved 61 hits for Q10
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.034s]
+23:36:39 | module.search.search_executor | INFO | Saved 56 hits for Q11
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.019s]
+23:36:39 | module.search.search_executor | INFO | Saved 5 hits for Q12
+23:36:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.047s]
+23:36:39 | module.search.search_executor | INFO | Saved 32 hits for Q13
+23:36:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.046s]
+23:36:40 | module.search.search_executor | INFO | Saved 17 hits for Q14
+23:36:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.017s]
+23:36:40 | module.search.search_executor | INFO | Saved 35 hits for Q15
+23:36:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.048s]
+23:36:40 | module.search.search_executor | INFO | Saved 130 hits for Q16
+23:36:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.032s]
+23:36:40 | module.search.search_executor | INFO | Saved 7 hits for Q17
+23:36:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.033s]
+23:36:40 | module.search.search_executor | INFO | Saved 14 hits for Q18
+23:36:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.024s]
+23:36:40 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:36:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.039s]
+23:36:40 | module.search.search_executor | INFO | Saved 89 hits for Q20
+23:36:40 | process.pipeline | INFO | >>> Evaluation
+23:36:40 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=bm25)(nori=t)
+23:36:40 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gpt_v1)(qs=gpt_v1)(sc=bm25)(nori=t)/graded.xlsx
+23:36:40 | process.pipeline | INFO | >>> Metrics
+23:36:40 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=bm25)(nori=t)
+23:36:41 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gpt_v1)(qs=gpt_v1)(sc=bm25)(nori=t)/calculated_metrics.xlsx
+23:36:41 | process.pipeline | INFO | === Pipeline complete: 10100(ms=gpt_v1)(qs=gpt_v1)(sc=bm25)(nori=t) ===
+23:36:41 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=bool)(nori=t) ===
+23:36:41 | process.pipeline | INFO | >>> Query creation
+23:36:41 | process.query_creation | INFO | Query creation: workspace=0519 query_syn=CACHED scorer=bool
+23:36:41 | process.query_creation | INFO | Query I/O: source=gpt_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gpt_v1)(qs=gpt_v1)(sc=bool)(nori=t)
+23:36:41 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gpt_v1)(qs=gpt_v1)(sc=bool)(nori=t)
+23:36:41 | process.pipeline | INFO | >>> Result generation
+23:36:41 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_b1ff634d
+23:36:41 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.606s]
+23:36:41 | module.search.search_executor | INFO | Saved 3 hits for Q1
+23:36:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.415s]
+23:36:42 | module.search.search_executor | INFO | Saved 8 hits for Q2
+23:36:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.343s]
+23:36:42 | module.search.search_executor | INFO | Saved 8 hits for Q3
+23:36:43 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.781s]
+23:36:43 | module.search.search_executor | INFO | Saved 18 hits for Q4
+23:36:45 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:2.421s]
+23:36:45 | module.search.search_executor | INFO | Saved 4 hits for Q5
+23:36:46 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.312s]
+23:36:46 | module.search.search_executor | INFO | Saved 29 hits for Q6
+23:36:46 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.301s]
+23:36:46 | module.search.search_executor | INFO | Saved 43 hits for Q7
+23:36:46 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.463s]
+23:36:46 | module.search.search_executor | INFO | Saved 132 hits for Q8
+23:36:47 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.228s]
+23:36:47 | module.search.search_executor | INFO | Saved 10 hits for Q9
+23:36:47 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.057s]
+23:36:47 | module.search.search_executor | INFO | Saved 61 hits for Q10
+23:36:47 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.288s]
+23:36:47 | module.search.search_executor | INFO | Saved 56 hits for Q11
+23:36:47 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.099s]
+23:36:47 | module.search.search_executor | INFO | Saved 5 hits for Q12
+23:36:47 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.090s]
+23:36:47 | module.search.search_executor | INFO | Saved 32 hits for Q13
+23:36:47 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.121s]
+23:36:47 | module.search.search_executor | INFO | Saved 17 hits for Q14
+23:36:47 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.039s]
+23:36:47 | module.search.search_executor | INFO | Saved 35 hits for Q15
+23:36:48 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.203s]
+23:36:48 | module.search.search_executor | INFO | Saved 130 hits for Q16
+23:36:48 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.145s]
+23:36:48 | module.search.search_executor | INFO | Saved 7 hits for Q17
+23:36:48 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.073s]
+23:36:48 | module.search.search_executor | INFO | Saved 14 hits for Q18
+23:36:48 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.031s]
+23:36:48 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:36:48 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.051s]
+23:36:48 | module.search.search_executor | INFO | Saved 89 hits for Q20
+23:36:48 | process.pipeline | INFO | >>> Evaluation
+23:36:48 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=bool)(nori=t)
+23:36:49 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gpt_v1)(qs=gpt_v1)(sc=bool)(nori=t)/graded.xlsx
+23:36:49 | process.pipeline | INFO | >>> Metrics
+23:36:49 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=bool)(nori=t)
+23:36:49 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gpt_v1)(qs=gpt_v1)(sc=bool)(nori=t)/calculated_metrics.xlsx
+23:36:49 | process.pipeline | INFO | === Pipeline complete: 10100(ms=gpt_v1)(qs=gpt_v1)(sc=bool)(nori=t) ===
+23:36:49 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=dfr)(nori=t) ===
+23:36:49 | process.pipeline | INFO | >>> Query creation
+23:36:49 | process.query_creation | INFO | Query creation: workspace=0519 query_syn=CACHED scorer=dfr
+23:36:49 | process.query_creation | INFO | Query I/O: source=gpt_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gpt_v1)(qs=gpt_v1)(sc=dfr)(nori=t)
+23:36:49 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gpt_v1)(qs=gpt_v1)(sc=dfr)(nori=t)
+23:36:49 | process.pipeline | INFO | >>> Result generation
+23:36:49 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_b1ff634d
+23:36:49 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.325s]
+23:36:49 | module.search.search_executor | INFO | Saved 3 hits for Q1
+23:36:49 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.262s]
+23:36:49 | module.search.search_executor | INFO | Saved 8 hits for Q2
+23:36:49 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.009s]
+23:36:49 | module.search.search_executor | INFO | Saved 8 hits for Q3
+23:36:49 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.053s]
+23:36:49 | module.search.search_executor | INFO | Saved 18 hits for Q4
+23:36:49 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.015s]
+23:36:49 | module.search.search_executor | INFO | Saved 4 hits for Q5
+23:36:49 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.020s]
+23:36:49 | module.search.search_executor | INFO | Saved 29 hits for Q6
+23:36:49 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.035s]
+23:36:50 | module.search.search_executor | INFO | Saved 43 hits for Q7
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.043s]
+23:36:50 | module.search.search_executor | INFO | Saved 132 hits for Q8
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.017s]
+23:36:50 | module.search.search_executor | INFO | Saved 10 hits for Q9
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.020s]
+23:36:50 | module.search.search_executor | INFO | Saved 61 hits for Q10
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.022s]
+23:36:50 | module.search.search_executor | INFO | Saved 56 hits for Q11
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.017s]
+23:36:50 | module.search.search_executor | INFO | Saved 5 hits for Q12
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.048s]
+23:36:50 | module.search.search_executor | INFO | Saved 32 hits for Q13
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.038s]
+23:36:50 | module.search.search_executor | INFO | Saved 17 hits for Q14
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.021s]
+23:36:50 | module.search.search_executor | INFO | Saved 35 hits for Q15
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.051s]
+23:36:50 | module.search.search_executor | INFO | Saved 130 hits for Q16
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.044s]
+23:36:50 | module.search.search_executor | INFO | Saved 7 hits for Q17
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.028s]
+23:36:50 | module.search.search_executor | INFO | Saved 14 hits for Q18
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.015s]
+23:36:50 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:36:50 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b1ff634d/_search [status:200 duration:0.039s]
+23:36:50 | module.search.search_executor | INFO | Saved 89 hits for Q20
+23:36:50 | process.pipeline | INFO | >>> Evaluation
+23:36:50 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=dfr)(nori=t)
+23:36:51 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gpt_v1)(qs=gpt_v1)(sc=dfr)(nori=t)/graded.xlsx
+23:36:51 | process.pipeline | INFO | >>> Metrics
+23:36:51 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=dfr)(nori=t)
+23:36:51 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gpt_v1)(qs=gpt_v1)(sc=dfr)(nori=t)/calculated_metrics.xlsx
+23:36:51 | process.pipeline | INFO | === Pipeline complete: 10100(ms=gpt_v1)(qs=gpt_v1)(sc=dfr)(nori=t) ===
+23:36:51 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=rrf)(nori=t) ===
+23:36:51 | process.pipeline | INFO | >>> Query creation
+23:36:51 | process.query_creation | INFO | Query creation: skipped for RRF — sub-scorer query JSONs are written by the ghost dependency runs (BM25/BOOLEAN/DFR) that precede this run.
+23:36:51 | process.pipeline | INFO | >>> Result generation
+23:36:51 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_b1ff634d
+23:36:51 | module.search.search_executor | INFO | Saved 3 hits for Q1
+23:36:51 | process.result_generation | INFO | RRF fused 3 bm25 3 bool 3 dfr documents into 3 unique documents for query Q1
+23:36:51 | module.search.search_executor | INFO | Saved 8 hits for Q2
+23:36:51 | process.result_generation | INFO | RRF fused 8 bm25 8 bool 8 dfr documents into 8 unique documents for query Q2
+23:36:51 | module.search.search_executor | INFO | Saved 8 hits for Q3
+23:36:51 | process.result_generation | INFO | RRF fused 8 bm25 8 bool 8 dfr documents into 8 unique documents for query Q3
+23:36:51 | module.search.search_executor | INFO | Saved 18 hits for Q4
+23:36:51 | process.result_generation | INFO | RRF fused 18 bm25 18 bool 18 dfr documents into 18 unique documents for query Q4
+23:36:51 | module.search.search_executor | INFO | Saved 4 hits for Q5
+23:36:51 | process.result_generation | INFO | RRF fused 4 bm25 4 bool 4 dfr documents into 4 unique documents for query Q5
+23:36:51 | module.search.search_executor | INFO | Saved 29 hits for Q6
+23:36:51 | process.result_generation | INFO | RRF fused 29 bm25 29 bool 29 dfr documents into 29 unique documents for query Q6
+23:36:51 | module.search.search_executor | INFO | Saved 43 hits for Q7
+23:36:51 | process.result_generation | INFO | RRF fused 43 bm25 43 bool 43 dfr documents into 43 unique documents for query Q7
+23:36:51 | module.search.search_executor | INFO | Saved 132 hits for Q8
+23:36:51 | process.result_generation | INFO | RRF fused 132 bm25 132 bool 132 dfr documents into 132 unique documents for query Q8
+23:36:51 | module.search.search_executor | INFO | Saved 10 hits for Q9
+23:36:51 | process.result_generation | INFO | RRF fused 10 bm25 10 bool 10 dfr documents into 10 unique documents for query Q9
+23:36:51 | module.search.search_executor | INFO | Saved 61 hits for Q10
+23:36:51 | process.result_generation | INFO | RRF fused 61 bm25 61 bool 61 dfr documents into 61 unique documents for query Q10
+23:36:51 | module.search.search_executor | INFO | Saved 56 hits for Q11
+23:36:51 | process.result_generation | INFO | RRF fused 56 bm25 56 bool 56 dfr documents into 56 unique documents for query Q11
+23:36:51 | module.search.search_executor | INFO | Saved 5 hits for Q12
+23:36:51 | process.result_generation | INFO | RRF fused 5 bm25 5 bool 5 dfr documents into 5 unique documents for query Q12
+23:36:51 | module.search.search_executor | INFO | Saved 32 hits for Q13
+23:36:51 | process.result_generation | INFO | RRF fused 32 bm25 32 bool 32 dfr documents into 32 unique documents for query Q13
+23:36:51 | module.search.search_executor | INFO | Saved 17 hits for Q14
+23:36:51 | process.result_generation | INFO | RRF fused 17 bm25 17 bool 17 dfr documents into 17 unique documents for query Q14
+23:36:52 | module.search.search_executor | INFO | Saved 35 hits for Q15
+23:36:52 | process.result_generation | INFO | RRF fused 35 bm25 35 bool 35 dfr documents into 35 unique documents for query Q15
+23:36:52 | module.search.search_executor | INFO | Saved 130 hits for Q16
+23:36:52 | process.result_generation | INFO | RRF fused 130 bm25 130 bool 130 dfr documents into 130 unique documents for query Q16
+23:36:52 | module.search.search_executor | INFO | Saved 7 hits for Q17
+23:36:52 | process.result_generation | INFO | RRF fused 7 bm25 7 bool 7 dfr documents into 7 unique documents for query Q17
+23:36:52 | module.search.search_executor | INFO | Saved 14 hits for Q18
+23:36:52 | process.result_generation | INFO | RRF fused 14 bm25 14 bool 14 dfr documents into 14 unique documents for query Q18
+23:36:52 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:36:52 | process.result_generation | INFO | RRF fused 3 bm25 3 bool 3 dfr documents into 3 unique documents for query Q19
+23:36:52 | module.search.search_executor | INFO | Saved 89 hits for Q20
+23:36:52 | process.result_generation | INFO | RRF fused 89 bm25 89 bool 89 dfr documents into 89 unique documents for query Q20
+23:36:52 | process.pipeline | INFO | >>> Evaluation
+23:36:52 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=rrf)(nori=t)
+23:36:52 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gpt_v1)(qs=gpt_v1)(sc=rrf)(nori=t)/graded.xlsx
+23:36:52 | process.pipeline | INFO | >>> Metrics
+23:36:52 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=gpt_v1)(qs=gpt_v1)(sc=rrf)(nori=t)
+23:36:53 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gpt_v1)(qs=gpt_v1)(sc=rrf)(nori=t)/calculated_metrics.xlsx
+23:36:53 | process.pipeline | INFO | === Pipeline complete: 10100(ms=gpt_v1)(qs=gpt_v1)(sc=rrf)(nori=t) ===
+23:36:53 | process.pipeline | INFO | --- Processing Group 2/3 (index: test02_0cc29fc7, runs: 4) ---
+23:36:53 | process.index_creation | INFO | Index creation (Group): index_name=test02_0cc29fc7 workspace=0519 syn=CACHED llm=NONE (effective: syn=CACHED llm=NONE) runs=4
+23:36:53 | elastic_transport.transport | INFO | HEAD http://localhost:9200/test02_0cc29fc7 [status:200 duration:0.054s]
+23:36:53 | elastic_transport.transport | INFO | DELETE http://localhost:9200/test02_0cc29fc7 [status:200 duration:0.878s]
+23:36:56 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7 [status:200 duration:2.388s]
+23:36:56 | module.index.elastic_index | INFO | Created Super Index test02_0cc29fc7 with custom mappings for 4 runs
+23:36:57 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/101001 [status:201 duration:1.532s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/101002 [status:201 duration:0.161s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/101003 [status:201 duration:0.027s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/101004 [status:201 duration:0.012s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/101005 [status:201 duration:0.022s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/101006 [status:201 duration:0.019s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/101101 [status:201 duration:0.020s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/101102 [status:201 duration:0.011s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/101103 [status:201 duration:0.011s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/102001 [status:201 duration:0.021s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/102002 [status:201 duration:0.022s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/102003 [status:201 duration:0.021s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/102004 [status:201 duration:0.017s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/102005 [status:201 duration:0.014s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/102006 [status:201 duration:0.019s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/102101 [status:201 duration:0.011s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/102102 [status:201 duration:0.011s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/102103 [status:201 duration:0.018s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/103001 [status:201 duration:0.013s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/103002 [status:201 duration:0.006s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/103003 [status:201 duration:0.008s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/103004 [status:201 duration:0.017s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/103005 [status:201 duration:0.010s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/103006 [status:201 duration:0.023s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/103101 [status:201 duration:0.011s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/103102 [status:201 duration:0.047s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/103103 [status:201 duration:0.123s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/104001 [status:201 duration:0.100s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/104002 [status:201 duration:0.079s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/104003 [status:201 duration:0.032s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/104004 [status:201 duration:0.033s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/104005 [status:201 duration:0.040s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/104006 [status:201 duration:0.018s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/104101 [status:201 duration:0.022s]
+23:36:58 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/104102 [status:201 duration:0.024s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/104103 [status:201 duration:0.021s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/105001 [status:201 duration:0.018s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/105002 [status:201 duration:0.016s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/105003 [status:201 duration:0.019s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/105004 [status:201 duration:0.019s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/105005 [status:201 duration:0.024s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/105006 [status:201 duration:0.012s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/105101 [status:201 duration:0.012s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/105102 [status:201 duration:0.013s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/105103 [status:201 duration:0.011s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/106001 [status:201 duration:0.013s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/106002 [status:201 duration:0.017s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/106003 [status:201 duration:0.015s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/106004 [status:201 duration:0.021s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/106005 [status:201 duration:0.017s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/106006 [status:201 duration:0.016s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/106101 [status:201 duration:0.020s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/106102 [status:201 duration:0.009s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/106103 [status:201 duration:0.011s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/107001 [status:201 duration:0.014s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/107002 [status:201 duration:0.010s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/107003 [status:201 duration:0.019s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/107004 [status:201 duration:0.029s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/107005 [status:201 duration:0.015s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/107006 [status:201 duration:0.015s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/107101 [status:201 duration:0.012s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/107102 [status:201 duration:0.008s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/107103 [status:201 duration:0.011s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/108001 [status:201 duration:0.027s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/108002 [status:201 duration:0.020s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/108003 [status:201 duration:0.019s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/108004 [status:201 duration:0.021s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/108005 [status:201 duration:0.020s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/108006 [status:201 duration:0.017s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/108101 [status:201 duration:0.019s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/108102 [status:201 duration:0.019s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/108103 [status:201 duration:0.019s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/109001 [status:201 duration:0.014s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/109002 [status:201 duration:0.016s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/109003 [status:201 duration:0.015s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/109004 [status:201 duration:0.009s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/109005 [status:201 duration:0.021s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/109006 [status:201 duration:0.008s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/109101 [status:201 duration:0.013s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/109102 [status:201 duration:0.007s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/109103 [status:201 duration:0.009s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/110001 [status:201 duration:0.011s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/110002 [status:201 duration:0.012s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/110003 [status:201 duration:0.010s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/110004 [status:201 duration:0.012s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/110005 [status:201 duration:0.016s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/110006 [status:201 duration:0.008s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/110101 [status:201 duration:0.014s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/110102 [status:201 duration:0.006s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/110103 [status:201 duration:0.011s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/111001 [status:201 duration:0.019s]
+23:36:59 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/111002 [status:201 duration:0.094s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/111003 [status:201 duration:0.049s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/111004 [status:201 duration:0.045s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/111005 [status:201 duration:0.038s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/111006 [status:201 duration:0.044s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/111101 [status:201 duration:0.036s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/111102 [status:201 duration:0.020s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/111103 [status:201 duration:0.017s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/112001 [status:201 duration:0.068s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/112002 [status:201 duration:0.039s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/112003 [status:201 duration:0.020s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/112004 [status:201 duration:0.033s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/112005 [status:201 duration:0.026s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/112006 [status:201 duration:0.016s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/112101 [status:201 duration:0.015s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/112102 [status:201 duration:0.013s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/112103 [status:201 duration:0.008s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/113001 [status:201 duration:0.016s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/113002 [status:201 duration:0.008s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/113003 [status:201 duration:0.016s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/113004 [status:201 duration:0.013s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/113005 [status:201 duration:0.012s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/113006 [status:201 duration:0.011s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/113101 [status:201 duration:0.013s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/113102 [status:201 duration:0.015s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/113103 [status:201 duration:0.013s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/114001 [status:201 duration:0.017s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/114002 [status:201 duration:0.010s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/114003 [status:201 duration:0.010s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/114004 [status:201 duration:0.009s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/114005 [status:201 duration:0.019s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/114006 [status:201 duration:0.008s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/114101 [status:201 duration:0.017s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/114102 [status:201 duration:0.011s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/114103 [status:201 duration:0.016s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/115001 [status:201 duration:0.020s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/115002 [status:201 duration:0.013s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/115003 [status:201 duration:0.010s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/115004 [status:201 duration:0.013s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/115005 [status:201 duration:0.008s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/115006 [status:201 duration:0.013s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/115101 [status:201 duration:0.021s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/115102 [status:201 duration:0.008s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/115103 [status:201 duration:0.009s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/116001 [status:201 duration:0.017s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/116002 [status:201 duration:0.010s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/116003 [status:201 duration:0.021s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/116004 [status:201 duration:0.017s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/116005 [status:201 duration:0.011s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/116006 [status:201 duration:0.011s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/116101 [status:201 duration:0.029s]
+23:37:00 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/116102 [status:201 duration:0.010s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/116103 [status:201 duration:0.010s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/117001 [status:201 duration:0.015s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/117002 [status:201 duration:0.013s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/117003 [status:201 duration:0.010s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/117004 [status:201 duration:0.007s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/117005 [status:201 duration:0.013s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/117006 [status:201 duration:0.011s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/117101 [status:201 duration:0.017s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/117102 [status:201 duration:0.019s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/117103 [status:201 duration:0.011s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/118001 [status:201 duration:0.020s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/118002 [status:201 duration:0.010s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/118003 [status:201 duration:0.018s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/118004 [status:201 duration:0.016s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/118005 [status:201 duration:0.023s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/118006 [status:201 duration:0.013s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/118101 [status:201 duration:0.015s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/118102 [status:201 duration:0.011s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/118103 [status:201 duration:0.015s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/119001 [status:201 duration:0.022s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/119002 [status:201 duration:0.052s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/119003 [status:201 duration:0.036s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/119004 [status:201 duration:0.057s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/119005 [status:201 duration:0.101s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/119006 [status:201 duration:0.108s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/119101 [status:201 duration:0.077s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/119102 [status:201 duration:0.029s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/119103 [status:201 duration:0.016s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/120001 [status:201 duration:0.046s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/120002 [status:201 duration:0.020s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/120003 [status:201 duration:0.010s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/120004 [status:201 duration:0.033s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/120005 [status:201 duration:0.016s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/120006 [status:201 duration:0.015s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/120101 [status:201 duration:0.014s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/120102 [status:201 duration:0.010s]
+23:37:01 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0cc29fc7/_doc/120103 [status:201 duration:0.013s]
+23:37:02 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_refresh [status:200 duration:0.341s]
+23:37:02 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=bm25)(nori=t) ===
+23:37:02 | process.pipeline | INFO | >>> Query creation
+23:37:02 | process.query_creation | INFO | Query creation: workspace=0519 query_syn=CACHED scorer=bm25
+23:37:02 | process.query_creation | INFO | Query I/O: source=son_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=son_v1)(qs=son_v1)(sc=bm25)(nori=t)
+23:37:02 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=son_v1)(qs=son_v1)(sc=bm25)(nori=t)
+23:37:02 | process.pipeline | INFO | >>> Result generation
+23:37:02 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_0cc29fc7
+23:37:02 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.452s]
+23:37:02 | module.search.search_executor | INFO | Saved 4 hits for Q1
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.219s]
+23:37:03 | module.search.search_executor | INFO | Saved 6 hits for Q2
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.020s]
+23:37:03 | module.search.search_executor | INFO | Saved 8 hits for Q3
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.043s]
+23:37:03 | module.search.search_executor | INFO | Saved 15 hits for Q4
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.016s]
+23:37:03 | module.search.search_executor | INFO | Saved 5 hits for Q5
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.019s]
+23:37:03 | module.search.search_executor | INFO | Saved 28 hits for Q6
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.103s]
+23:37:03 | module.search.search_executor | INFO | Saved 22 hits for Q7
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.102s]
+23:37:03 | module.search.search_executor | INFO | Saved 138 hits for Q8
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.059s]
+23:37:03 | module.search.search_executor | INFO | Saved 10 hits for Q9
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.022s]
+23:37:03 | module.search.search_executor | INFO | Saved 50 hits for Q10
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.022s]
+23:37:03 | module.search.search_executor | INFO | Saved 57 hits for Q11
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.024s]
+23:37:03 | module.search.search_executor | INFO | Saved 5 hits for Q12
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.032s]
+23:37:03 | module.search.search_executor | INFO | Saved 13 hits for Q13
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.032s]
+23:37:03 | module.search.search_executor | INFO | Saved 8 hits for Q14
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.024s]
+23:37:03 | module.search.search_executor | INFO | Saved 23 hits for Q15
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.022s]
+23:37:03 | module.search.search_executor | INFO | Saved 46 hits for Q16
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.025s]
+23:37:03 | module.search.search_executor | INFO | Saved 7 hits for Q17
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.027s]
+23:37:03 | module.search.search_executor | INFO | Saved 14 hits for Q18
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.026s]
+23:37:03 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:37:03 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.038s]
+23:37:03 | module.search.search_executor | INFO | Saved 50 hits for Q20
+23:37:03 | process.pipeline | INFO | >>> Evaluation
+23:37:03 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=bm25)(nori=t)
+23:37:04 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=son_v1)(qs=son_v1)(sc=bm25)(nori=t)/graded.xlsx
+23:37:04 | process.pipeline | INFO | >>> Metrics
+23:37:04 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=bm25)(nori=t)
+23:37:04 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=son_v1)(qs=son_v1)(sc=bm25)(nori=t)/calculated_metrics.xlsx
+23:37:04 | process.pipeline | INFO | === Pipeline complete: 10100(ms=son_v1)(qs=son_v1)(sc=bm25)(nori=t) ===
+23:37:04 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=bool)(nori=t) ===
+23:37:04 | process.pipeline | INFO | >>> Query creation
+23:37:04 | process.query_creation | INFO | Query creation: workspace=0519 query_syn=CACHED scorer=bool
+23:37:04 | process.query_creation | INFO | Query I/O: source=son_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=son_v1)(qs=son_v1)(sc=bool)(nori=t)
+23:37:04 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=son_v1)(qs=son_v1)(sc=bool)(nori=t)
+23:37:04 | process.pipeline | INFO | >>> Result generation
+23:37:04 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_0cc29fc7
+23:37:04 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.120s]
+23:37:04 | module.search.search_executor | INFO | Saved 4 hits for Q1
+23:37:04 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.043s]
+23:37:04 | module.search.search_executor | INFO | Saved 6 hits for Q2
+23:37:04 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.015s]
+23:37:04 | module.search.search_executor | INFO | Saved 8 hits for Q3
+23:37:04 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.036s]
+23:37:04 | module.search.search_executor | INFO | Saved 15 hits for Q4
+23:37:04 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.015s]
+23:37:04 | module.search.search_executor | INFO | Saved 5 hits for Q5
+23:37:05 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.022s]
+23:37:05 | module.search.search_executor | INFO | Saved 28 hits for Q6
+23:37:05 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.053s]
+23:37:05 | module.search.search_executor | INFO | Saved 22 hits for Q7
+23:37:05 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.119s]
+23:37:05 | module.search.search_executor | INFO | Saved 138 hits for Q8
+23:37:05 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.212s]
+23:37:05 | module.search.search_executor | INFO | Saved 10 hits for Q9
+23:37:05 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.088s]
+23:37:05 | module.search.search_executor | INFO | Saved 50 hits for Q10
+23:37:05 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.037s]
+23:37:05 | module.search.search_executor | INFO | Saved 57 hits for Q11
+23:37:05 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.025s]
+23:37:05 | module.search.search_executor | INFO | Saved 5 hits for Q12
+23:37:05 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.061s]
+23:37:05 | module.search.search_executor | INFO | Saved 13 hits for Q13
+23:37:06 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.715s]
+23:37:06 | module.search.search_executor | INFO | Saved 8 hits for Q14
+23:37:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:2.863s]
+23:37:09 | module.search.search_executor | INFO | Saved 23 hits for Q15
+23:37:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.236s]
+23:37:09 | module.search.search_executor | INFO | Saved 46 hits for Q16
+23:37:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.049s]
+23:37:09 | module.search.search_executor | INFO | Saved 7 hits for Q17
+23:37:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.024s]
+23:37:09 | module.search.search_executor | INFO | Saved 14 hits for Q18
+23:37:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.029s]
+23:37:09 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:37:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.044s]
+23:37:09 | module.search.search_executor | INFO | Saved 50 hits for Q20
+23:37:09 | process.pipeline | INFO | >>> Evaluation
+23:37:09 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=bool)(nori=t)
+23:37:10 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=son_v1)(qs=son_v1)(sc=bool)(nori=t)/graded.xlsx
+23:37:10 | process.pipeline | INFO | >>> Metrics
+23:37:10 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=bool)(nori=t)
+23:37:10 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=son_v1)(qs=son_v1)(sc=bool)(nori=t)/calculated_metrics.xlsx
+23:37:10 | process.pipeline | INFO | === Pipeline complete: 10100(ms=son_v1)(qs=son_v1)(sc=bool)(nori=t) ===
+23:37:10 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=dfr)(nori=t) ===
+23:37:10 | process.pipeline | INFO | >>> Query creation
+23:37:10 | process.query_creation | INFO | Query creation: workspace=0519 query_syn=CACHED scorer=dfr
+23:37:10 | process.query_creation | INFO | Query I/O: source=son_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=son_v1)(qs=son_v1)(sc=dfr)(nori=t)
+23:37:10 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=son_v1)(qs=son_v1)(sc=dfr)(nori=t)
+23:37:10 | process.pipeline | INFO | >>> Result generation
+23:37:10 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_0cc29fc7
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.052s]
+23:37:10 | module.search.search_executor | INFO | Saved 4 hits for Q1
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.027s]
+23:37:10 | module.search.search_executor | INFO | Saved 6 hits for Q2
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.014s]
+23:37:10 | module.search.search_executor | INFO | Saved 8 hits for Q3
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.037s]
+23:37:10 | module.search.search_executor | INFO | Saved 15 hits for Q4
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.013s]
+23:37:10 | module.search.search_executor | INFO | Saved 5 hits for Q5
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.016s]
+23:37:10 | module.search.search_executor | INFO | Saved 28 hits for Q6
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.036s]
+23:37:10 | module.search.search_executor | INFO | Saved 22 hits for Q7
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.043s]
+23:37:10 | module.search.search_executor | INFO | Saved 138 hits for Q8
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.017s]
+23:37:10 | module.search.search_executor | INFO | Saved 10 hits for Q9
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.020s]
+23:37:10 | module.search.search_executor | INFO | Saved 50 hits for Q10
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.027s]
+23:37:10 | module.search.search_executor | INFO | Saved 57 hits for Q11
+23:37:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.019s]
+23:37:10 | module.search.search_executor | INFO | Saved 5 hits for Q12
+23:37:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.035s]
+23:37:11 | module.search.search_executor | INFO | Saved 13 hits for Q13
+23:37:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.026s]
+23:37:11 | module.search.search_executor | INFO | Saved 8 hits for Q14
+23:37:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.029s]
+23:37:11 | module.search.search_executor | INFO | Saved 23 hits for Q15
+23:37:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.026s]
+23:37:11 | module.search.search_executor | INFO | Saved 46 hits for Q16
+23:37:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.023s]
+23:37:11 | module.search.search_executor | INFO | Saved 7 hits for Q17
+23:37:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.017s]
+23:37:11 | module.search.search_executor | INFO | Saved 14 hits for Q18
+23:37:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.016s]
+23:37:11 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:37:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0cc29fc7/_search [status:200 duration:0.034s]
+23:37:11 | module.search.search_executor | INFO | Saved 50 hits for Q20
+23:37:11 | process.pipeline | INFO | >>> Evaluation
+23:37:11 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=dfr)(nori=t)
+23:37:11 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=son_v1)(qs=son_v1)(sc=dfr)(nori=t)/graded.xlsx
+23:37:11 | process.pipeline | INFO | >>> Metrics
+23:37:11 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=dfr)(nori=t)
+23:37:11 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=son_v1)(qs=son_v1)(sc=dfr)(nori=t)/calculated_metrics.xlsx
+23:37:11 | process.pipeline | INFO | === Pipeline complete: 10100(ms=son_v1)(qs=son_v1)(sc=dfr)(nori=t) ===
+23:37:11 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=rrf)(nori=t) ===
+23:37:11 | process.pipeline | INFO | >>> Query creation
+23:37:11 | process.query_creation | INFO | Query creation: skipped for RRF — sub-scorer query JSONs are written by the ghost dependency runs (BM25/BOOLEAN/DFR) that precede this run.
+23:37:11 | process.pipeline | INFO | >>> Result generation
+23:37:11 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_0cc29fc7
+23:37:12 | module.search.search_executor | INFO | Saved 4 hits for Q1
+23:37:12 | process.result_generation | INFO | RRF fused 4 bm25 4 bool 4 dfr documents into 4 unique documents for query Q1
+23:37:12 | module.search.search_executor | INFO | Saved 6 hits for Q2
+23:37:12 | process.result_generation | INFO | RRF fused 6 bm25 6 bool 6 dfr documents into 6 unique documents for query Q2
+23:37:12 | module.search.search_executor | INFO | Saved 8 hits for Q3
+23:37:12 | process.result_generation | INFO | RRF fused 8 bm25 8 bool 8 dfr documents into 8 unique documents for query Q3
+23:37:12 | module.search.search_executor | INFO | Saved 15 hits for Q4
+23:37:12 | process.result_generation | INFO | RRF fused 15 bm25 15 bool 15 dfr documents into 15 unique documents for query Q4
+23:37:12 | module.search.search_executor | INFO | Saved 5 hits for Q5
+23:37:12 | process.result_generation | INFO | RRF fused 5 bm25 5 bool 5 dfr documents into 5 unique documents for query Q5
+23:37:12 | module.search.search_executor | INFO | Saved 28 hits for Q6
+23:37:12 | process.result_generation | INFO | RRF fused 28 bm25 28 bool 28 dfr documents into 28 unique documents for query Q6
+23:37:12 | module.search.search_executor | INFO | Saved 22 hits for Q7
+23:37:12 | process.result_generation | INFO | RRF fused 22 bm25 22 bool 22 dfr documents into 22 unique documents for query Q7
+23:37:12 | module.search.search_executor | INFO | Saved 138 hits for Q8
+23:37:12 | process.result_generation | INFO | RRF fused 138 bm25 138 bool 138 dfr documents into 138 unique documents for query Q8
+23:37:12 | module.search.search_executor | INFO | Saved 10 hits for Q9
+23:37:12 | process.result_generation | INFO | RRF fused 10 bm25 10 bool 10 dfr documents into 10 unique documents for query Q9
+23:37:12 | module.search.search_executor | INFO | Saved 50 hits for Q10
+23:37:12 | process.result_generation | INFO | RRF fused 50 bm25 50 bool 50 dfr documents into 50 unique documents for query Q10
+23:37:12 | module.search.search_executor | INFO | Saved 57 hits for Q11
+23:37:12 | process.result_generation | INFO | RRF fused 57 bm25 57 bool 57 dfr documents into 57 unique documents for query Q11
+23:37:12 | module.search.search_executor | INFO | Saved 5 hits for Q12
+23:37:12 | process.result_generation | INFO | RRF fused 5 bm25 5 bool 5 dfr documents into 5 unique documents for query Q12
+23:37:12 | module.search.search_executor | INFO | Saved 13 hits for Q13
+23:37:12 | process.result_generation | INFO | RRF fused 13 bm25 13 bool 13 dfr documents into 13 unique documents for query Q13
+23:37:12 | module.search.search_executor | INFO | Saved 8 hits for Q14
+23:37:12 | process.result_generation | INFO | RRF fused 8 bm25 8 bool 8 dfr documents into 8 unique documents for query Q14
+23:37:12 | module.search.search_executor | INFO | Saved 23 hits for Q15
+23:37:12 | process.result_generation | INFO | RRF fused 23 bm25 23 bool 23 dfr documents into 23 unique documents for query Q15
+23:37:12 | module.search.search_executor | INFO | Saved 46 hits for Q16
+23:37:12 | process.result_generation | INFO | RRF fused 46 bm25 46 bool 46 dfr documents into 46 unique documents for query Q16
+23:37:12 | module.search.search_executor | INFO | Saved 7 hits for Q17
+23:37:12 | process.result_generation | INFO | RRF fused 7 bm25 7 bool 7 dfr documents into 7 unique documents for query Q17
+23:37:12 | module.search.search_executor | INFO | Saved 14 hits for Q18
+23:37:12 | process.result_generation | INFO | RRF fused 14 bm25 14 bool 14 dfr documents into 14 unique documents for query Q18
+23:37:12 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:37:12 | process.result_generation | INFO | RRF fused 3 bm25 3 bool 3 dfr documents into 3 unique documents for query Q19
+23:37:12 | module.search.search_executor | INFO | Saved 50 hits for Q20
+23:37:12 | process.result_generation | INFO | RRF fused 50 bm25 50 bool 50 dfr documents into 50 unique documents for query Q20
+23:37:12 | process.pipeline | INFO | >>> Evaluation
+23:37:12 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=rrf)(nori=t)
+23:37:13 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=son_v1)(qs=son_v1)(sc=rrf)(nori=t)/graded.xlsx
+23:37:13 | process.pipeline | INFO | >>> Metrics
+23:37:13 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=son_v1)(qs=son_v1)(sc=rrf)(nori=t)
+23:37:13 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=son_v1)(qs=son_v1)(sc=rrf)(nori=t)/calculated_metrics.xlsx
+23:37:13 | process.pipeline | INFO | === Pipeline complete: 10100(ms=son_v1)(qs=son_v1)(sc=rrf)(nori=t) ===
+23:37:13 | process.pipeline | INFO | --- Processing Group 3/3 (index: test02_0f26a385, runs: 4) ---
+23:37:13 | process.index_creation | INFO | Index creation (Group): index_name=test02_0f26a385 workspace=0519 syn=CACHED llm=NONE (effective: syn=CACHED llm=NONE) runs=4
+23:37:13 | elastic_transport.transport | INFO | HEAD http://localhost:9200/test02_0f26a385 [status:200 duration:0.035s]
+23:37:14 | elastic_transport.transport | INFO | DELETE http://localhost:9200/test02_0f26a385 [status:200 duration:1.121s]
+23:37:18 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385 [status:200 duration:3.661s]
+23:37:18 | module.index.elastic_index | INFO | Created Super Index test02_0f26a385 with custom mappings for 4 runs
+23:37:19 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/101001 [status:201 duration:1.442s]
+23:37:19 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/101002 [status:201 duration:0.145s]
+23:37:19 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/101003 [status:201 duration:0.023s]
+23:37:19 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/101004 [status:201 duration:0.012s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/101005 [status:201 duration:0.023s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/101006 [status:201 duration:0.020s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/101101 [status:201 duration:0.014s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/101102 [status:201 duration:0.012s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/101103 [status:201 duration:0.011s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/102001 [status:201 duration:0.021s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/102002 [status:201 duration:0.022s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/102003 [status:201 duration:0.017s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/102004 [status:201 duration:0.010s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/102005 [status:201 duration:0.011s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/102006 [status:201 duration:0.016s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/102101 [status:201 duration:0.012s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/102102 [status:201 duration:0.009s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/102103 [status:201 duration:0.013s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/103001 [status:201 duration:0.013s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/103002 [status:201 duration:0.016s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/103003 [status:201 duration:0.007s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/103004 [status:201 duration:0.016s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/103005 [status:201 duration:0.007s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/103006 [status:201 duration:0.018s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/103101 [status:201 duration:0.010s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/103102 [status:201 duration:0.021s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/103103 [status:201 duration:0.033s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/104001 [status:201 duration:0.019s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/104002 [status:201 duration:0.076s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/104003 [status:201 duration:0.028s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/104004 [status:201 duration:0.028s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/104005 [status:201 duration:0.036s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/104006 [status:201 duration:0.035s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/104101 [status:201 duration:0.038s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/104102 [status:201 duration:0.040s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/104103 [status:201 duration:0.037s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/105001 [status:201 duration:0.049s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/105002 [status:201 duration:0.032s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/105003 [status:201 duration:0.044s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/105004 [status:201 duration:0.017s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/105005 [status:201 duration:0.033s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/105006 [status:201 duration:0.016s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/105101 [status:201 duration:0.023s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/105102 [status:201 duration:0.013s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/105103 [status:201 duration:0.012s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/106001 [status:201 duration:0.024s]
+23:37:20 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/106002 [status:201 duration:0.020s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/106003 [status:201 duration:0.014s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/106004 [status:201 duration:0.018s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/106005 [status:201 duration:0.011s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/106006 [status:201 duration:0.012s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/106101 [status:201 duration:0.012s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/106102 [status:201 duration:0.008s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/106103 [status:201 duration:0.007s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/107001 [status:201 duration:0.011s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/107002 [status:201 duration:0.010s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/107003 [status:201 duration:0.008s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/107004 [status:201 duration:0.014s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/107005 [status:201 duration:0.020s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/107006 [status:201 duration:0.011s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/107101 [status:201 duration:0.009s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/107102 [status:201 duration:0.006s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/107103 [status:201 duration:0.008s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/108001 [status:201 duration:0.014s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/108002 [status:201 duration:0.012s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/108003 [status:201 duration:0.009s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/108004 [status:201 duration:0.009s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/108005 [status:201 duration:0.011s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/108006 [status:201 duration:0.013s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/108101 [status:201 duration:0.011s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/108102 [status:201 duration:0.011s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/108103 [status:201 duration:0.010s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/109001 [status:201 duration:0.009s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/109002 [status:201 duration:0.012s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/109003 [status:201 duration:0.012s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/109004 [status:201 duration:0.008s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/109005 [status:201 duration:0.030s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/109006 [status:201 duration:0.009s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/109101 [status:201 duration:0.017s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/109102 [status:201 duration:0.009s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/109103 [status:201 duration:0.009s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/110001 [status:201 duration:0.022s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/110002 [status:201 duration:0.022s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/110003 [status:201 duration:0.025s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/110004 [status:201 duration:0.025s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/110005 [status:201 duration:0.028s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/110006 [status:201 duration:0.016s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/110101 [status:201 duration:0.009s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/110102 [status:201 duration:0.013s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/110103 [status:201 duration:0.026s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/111001 [status:201 duration:0.022s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/111002 [status:201 duration:0.027s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/111003 [status:201 duration:0.011s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/111004 [status:201 duration:0.015s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/111005 [status:201 duration:0.018s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/111006 [status:201 duration:0.012s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/111101 [status:201 duration:0.008s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/111102 [status:201 duration:0.010s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/111103 [status:201 duration:0.007s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/112001 [status:201 duration:0.022s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/112002 [status:201 duration:0.021s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/112003 [status:201 duration:0.058s]
+23:37:21 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/112004 [status:201 duration:0.090s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/112005 [status:201 duration:0.494s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/112006 [status:201 duration:0.201s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/112101 [status:201 duration:0.064s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/112102 [status:201 duration:0.023s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/112103 [status:201 duration:0.016s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/113001 [status:201 duration:0.028s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/113002 [status:201 duration:0.012s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/113003 [status:201 duration:0.020s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/113004 [status:201 duration:0.038s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/113005 [status:201 duration:0.014s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/113006 [status:201 duration:0.016s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/113101 [status:201 duration:0.022s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/113102 [status:201 duration:0.020s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/113103 [status:201 duration:0.025s]
+23:37:22 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/114001 [status:201 duration:0.039s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/114002 [status:201 duration:0.015s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/114003 [status:201 duration:0.014s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/114004 [status:201 duration:0.014s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/114005 [status:201 duration:0.011s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/114006 [status:201 duration:0.028s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/114101 [status:201 duration:0.018s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/114102 [status:201 duration:0.014s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/114103 [status:201 duration:0.020s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/115001 [status:201 duration:0.019s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/115002 [status:201 duration:0.012s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/115003 [status:201 duration:0.011s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/115004 [status:201 duration:0.016s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/115005 [status:201 duration:0.014s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/115006 [status:201 duration:0.013s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/115101 [status:201 duration:0.008s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/115102 [status:201 duration:0.011s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/115103 [status:201 duration:0.019s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/116001 [status:201 duration:0.015s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/116002 [status:201 duration:0.007s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/116003 [status:201 duration:0.015s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/116004 [status:201 duration:0.015s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/116005 [status:201 duration:0.009s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/116006 [status:201 duration:0.010s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/116101 [status:201 duration:0.025s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/116102 [status:201 duration:0.010s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/116103 [status:201 duration:0.010s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/117001 [status:201 duration:0.015s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/117002 [status:201 duration:0.013s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/117003 [status:201 duration:0.010s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/117004 [status:201 duration:0.005s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/117005 [status:201 duration:0.016s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/117006 [status:201 duration:0.010s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/117101 [status:201 duration:0.007s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/117102 [status:201 duration:0.013s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/117103 [status:201 duration:0.009s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/118001 [status:201 duration:0.011s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/118002 [status:201 duration:0.007s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/118003 [status:201 duration:0.012s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/118004 [status:201 duration:0.013s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/118005 [status:201 duration:0.015s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/118006 [status:201 duration:0.010s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/118101 [status:201 duration:0.034s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/118102 [status:201 duration:0.014s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/118103 [status:201 duration:0.010s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/119001 [status:201 duration:0.069s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/119002 [status:201 duration:0.022s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/119003 [status:201 duration:0.034s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/119004 [status:201 duration:0.045s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/119005 [status:201 duration:0.072s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/119006 [status:201 duration:0.037s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/119101 [status:201 duration:0.031s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/119102 [status:201 duration:0.024s]
+23:37:23 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/119103 [status:201 duration:0.018s]
+23:37:24 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/120001 [status:201 duration:0.047s]
+23:37:24 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/120002 [status:201 duration:0.023s]
+23:37:24 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/120003 [status:201 duration:0.013s]
+23:37:24 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/120004 [status:201 duration:0.034s]
+23:37:24 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/120005 [status:201 duration:0.024s]
+23:37:24 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/120006 [status:201 duration:0.035s]
+23:37:24 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/120101 [status:201 duration:0.032s]
+23:37:24 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/120102 [status:201 duration:0.039s]
+23:37:24 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_0f26a385/_doc/120103 [status:201 duration:0.037s]
+23:37:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_refresh [status:200 duration:0.272s]
+23:37:24 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=bm25)(nori=t) ===
+23:37:24 | process.pipeline | INFO | >>> Query creation
+23:37:24 | process.query_creation | INFO | Query creation: workspace=0519 query_syn=CACHED scorer=bm25
+23:37:24 | process.query_creation | INFO | Query I/O: source=gem_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gem_v1)(qs=gem_v1)(sc=bm25)(nori=t)
+23:37:24 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gem_v1)(qs=gem_v1)(sc=bm25)(nori=t)
+23:37:24 | process.pipeline | INFO | >>> Result generation
+23:37:24 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_0f26a385
+23:37:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.311s]
+23:37:24 | module.search.search_executor | INFO | Saved 3 hits for Q1
+23:37:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.105s]
+23:37:25 | module.search.search_executor | INFO | Saved 6 hits for Q2
+23:37:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.292s]
+23:37:25 | module.search.search_executor | INFO | Saved 12 hits for Q3
+23:37:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.273s]
+23:37:25 | module.search.search_executor | INFO | Saved 14 hits for Q4
+23:37:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.146s]
+23:37:25 | module.search.search_executor | INFO | Saved 4 hits for Q5
+23:37:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.035s]
+23:37:25 | module.search.search_executor | INFO | Saved 29 hits for Q6
+23:37:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.030s]
+23:37:25 | module.search.search_executor | INFO | Saved 5 hits for Q7
+23:37:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.039s]
+23:37:25 | module.search.search_executor | INFO | Saved 131 hits for Q8
+23:37:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.030s]
+23:37:25 | module.search.search_executor | INFO | Saved 12 hits for Q9
+23:37:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.021s]
+23:37:26 | module.search.search_executor | INFO | Saved 60 hits for Q10
+23:37:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.027s]
+23:37:26 | module.search.search_executor | INFO | Saved 71 hits for Q11
+23:37:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.012s]
+23:37:26 | module.search.search_executor | INFO | Saved 4 hits for Q12
+23:37:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.052s]
+23:37:26 | module.search.search_executor | INFO | Saved 16 hits for Q13
+23:37:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.064s]
+23:37:26 | module.search.search_executor | INFO | Saved 64 hits for Q14
+23:37:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.025s]
+23:37:26 | module.search.search_executor | INFO | Saved 49 hits for Q15
+23:37:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.026s]
+23:37:26 | module.search.search_executor | INFO | Saved 57 hits for Q16
+23:37:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.018s]
+23:37:26 | module.search.search_executor | INFO | Saved 6 hits for Q17
+23:37:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.024s]
+23:37:26 | module.search.search_executor | INFO | Saved 17 hits for Q18
+23:37:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.013s]
+23:37:26 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:37:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.047s]
+23:37:26 | module.search.search_executor | INFO | Saved 94 hits for Q20
+23:37:26 | process.pipeline | INFO | >>> Evaluation
+23:37:26 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=bm25)(nori=t)
+23:37:27 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gem_v1)(qs=gem_v1)(sc=bm25)(nori=t)/graded.xlsx
+23:37:27 | process.pipeline | INFO | >>> Metrics
+23:37:27 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=bm25)(nori=t)
+23:37:27 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gem_v1)(qs=gem_v1)(sc=bm25)(nori=t)/calculated_metrics.xlsx
+23:37:27 | process.pipeline | INFO | === Pipeline complete: 10100(ms=gem_v1)(qs=gem_v1)(sc=bm25)(nori=t) ===
+23:37:27 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=bool)(nori=t) ===
+23:37:27 | process.pipeline | INFO | >>> Query creation
+23:37:27 | process.query_creation | INFO | Query creation: workspace=0519 query_syn=CACHED scorer=bool
+23:37:27 | process.query_creation | INFO | Query I/O: source=gem_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gem_v1)(qs=gem_v1)(sc=bool)(nori=t)
+23:37:27 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gem_v1)(qs=gem_v1)(sc=bool)(nori=t)
+23:37:27 | process.pipeline | INFO | >>> Result generation
+23:37:27 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_0f26a385
+23:37:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.198s]
+23:37:27 | module.search.search_executor | INFO | Saved 3 hits for Q1
+23:37:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.029s]
+23:37:27 | module.search.search_executor | INFO | Saved 6 hits for Q2
+23:37:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.021s]
+23:37:27 | module.search.search_executor | INFO | Saved 12 hits for Q3
+23:37:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.051s]
+23:37:27 | module.search.search_executor | INFO | Saved 14 hits for Q4
+23:37:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.017s]
+23:37:27 | module.search.search_executor | INFO | Saved 4 hits for Q5
+23:37:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.019s]
+23:37:27 | module.search.search_executor | INFO | Saved 29 hits for Q6
+23:37:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.044s]
+23:37:27 | module.search.search_executor | INFO | Saved 5 hits for Q7
+23:37:30 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:2.387s]
+23:37:30 | module.search.search_executor | INFO | Saved 131 hits for Q8
+23:37:32 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:2.605s]
+23:37:32 | module.search.search_executor | INFO | Saved 12 hits for Q9
+23:37:33 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.375s]
+23:37:33 | module.search.search_executor | INFO | Saved 60 hits for Q10
+23:37:33 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.393s]
+23:37:33 | module.search.search_executor | INFO | Saved 71 hits for Q11
+23:37:33 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.197s]
+23:37:33 | module.search.search_executor | INFO | Saved 4 hits for Q12
+23:37:33 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.248s]
+23:37:34 | module.search.search_executor | INFO | Saved 16 hits for Q13
+23:37:39 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:5.418s]
+23:37:39 | module.search.search_executor | INFO | Saved 64 hits for Q14
+23:37:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.564s]
+23:37:40 | module.search.search_executor | INFO | Saved 49 hits for Q15
+23:37:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.401s]
+23:37:40 | module.search.search_executor | INFO | Saved 57 hits for Q16
+23:37:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.280s]
+23:37:40 | module.search.search_executor | INFO | Saved 6 hits for Q17
+23:37:40 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.220s]
+23:37:40 | module.search.search_executor | INFO | Saved 17 hits for Q18
+23:37:41 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.036s]
+23:37:41 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:37:41 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.240s]
+23:37:41 | module.search.search_executor | INFO | Saved 94 hits for Q20
+23:37:41 | process.pipeline | INFO | >>> Evaluation
+23:37:41 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=bool)(nori=t)
+23:37:41 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gem_v1)(qs=gem_v1)(sc=bool)(nori=t)/graded.xlsx
+23:37:41 | process.pipeline | INFO | >>> Metrics
+23:37:41 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=bool)(nori=t)
+23:37:41 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gem_v1)(qs=gem_v1)(sc=bool)(nori=t)/calculated_metrics.xlsx
+23:37:41 | process.pipeline | INFO | === Pipeline complete: 10100(ms=gem_v1)(qs=gem_v1)(sc=bool)(nori=t) ===
+23:37:41 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=dfr)(nori=t) ===
+23:37:41 | process.pipeline | INFO | >>> Query creation
+23:37:41 | process.query_creation | INFO | Query creation: workspace=0519 query_syn=CACHED scorer=dfr
+23:37:41 | process.query_creation | INFO | Query I/O: source=gem_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gem_v1)(qs=gem_v1)(sc=dfr)(nori=t)
+23:37:41 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/10100(ms=gem_v1)(qs=gem_v1)(sc=dfr)(nori=t)
+23:37:41 | process.pipeline | INFO | >>> Result generation
+23:37:41 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_0f26a385
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.271s]
+23:37:42 | module.search.search_executor | INFO | Saved 3 hits for Q1
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.043s]
+23:37:42 | module.search.search_executor | INFO | Saved 6 hits for Q2
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.012s]
+23:37:42 | module.search.search_executor | INFO | Saved 12 hits for Q3
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.042s]
+23:37:42 | module.search.search_executor | INFO | Saved 14 hits for Q4
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.009s]
+23:37:42 | module.search.search_executor | INFO | Saved 4 hits for Q5
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.018s]
+23:37:42 | module.search.search_executor | INFO | Saved 29 hits for Q6
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.020s]
+23:37:42 | module.search.search_executor | INFO | Saved 5 hits for Q7
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.044s]
+23:37:42 | module.search.search_executor | INFO | Saved 131 hits for Q8
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.020s]
+23:37:42 | module.search.search_executor | INFO | Saved 12 hits for Q9
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.022s]
+23:37:42 | module.search.search_executor | INFO | Saved 60 hits for Q10
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.024s]
+23:37:42 | module.search.search_executor | INFO | Saved 71 hits for Q11
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.013s]
+23:37:42 | module.search.search_executor | INFO | Saved 4 hits for Q12
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.033s]
+23:37:42 | module.search.search_executor | INFO | Saved 16 hits for Q13
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.047s]
+23:37:42 | module.search.search_executor | INFO | Saved 64 hits for Q14
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.022s]
+23:37:42 | module.search.search_executor | INFO | Saved 49 hits for Q15
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.020s]
+23:37:42 | module.search.search_executor | INFO | Saved 57 hits for Q16
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.025s]
+23:37:42 | module.search.search_executor | INFO | Saved 6 hits for Q17
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.022s]
+23:37:42 | module.search.search_executor | INFO | Saved 17 hits for Q18
+23:37:42 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.013s]
+23:37:42 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:37:43 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_0f26a385/_search [status:200 duration:0.031s]
+23:37:43 | module.search.search_executor | INFO | Saved 94 hits for Q20
+23:37:43 | process.pipeline | INFO | >>> Evaluation
+23:37:43 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=dfr)(nori=t)
+23:37:43 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gem_v1)(qs=gem_v1)(sc=dfr)(nori=t)/graded.xlsx
+23:37:43 | process.pipeline | INFO | >>> Metrics
+23:37:43 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=dfr)(nori=t)
+23:37:43 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gem_v1)(qs=gem_v1)(sc=dfr)(nori=t)/calculated_metrics.xlsx
+23:37:43 | process.pipeline | INFO | === Pipeline complete: 10100(ms=gem_v1)(qs=gem_v1)(sc=dfr)(nori=t) ===
+23:37:43 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=rrf)(nori=t) ===
+23:37:43 | process.pipeline | INFO | >>> Query creation
+23:37:43 | process.query_creation | INFO | Query creation: skipped for RRF — sub-scorer query JSONs are written by the ghost dependency runs (BM25/BOOLEAN/DFR) that precede this run.
+23:37:43 | process.pipeline | INFO | >>> Result generation
+23:37:43 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_0f26a385
+23:37:43 | module.search.search_executor | INFO | Saved 3 hits for Q1
+23:37:43 | process.result_generation | INFO | RRF fused 3 bm25 3 bool 3 dfr documents into 3 unique documents for query Q1
+23:37:43 | module.search.search_executor | INFO | Saved 6 hits for Q2
+23:37:43 | process.result_generation | INFO | RRF fused 6 bm25 6 bool 6 dfr documents into 6 unique documents for query Q2
+23:37:43 | module.search.search_executor | INFO | Saved 12 hits for Q3
+23:37:43 | process.result_generation | INFO | RRF fused 12 bm25 12 bool 12 dfr documents into 12 unique documents for query Q3
+23:37:43 | module.search.search_executor | INFO | Saved 14 hits for Q4
+23:37:43 | process.result_generation | INFO | RRF fused 14 bm25 14 bool 14 dfr documents into 14 unique documents for query Q4
+23:37:43 | module.search.search_executor | INFO | Saved 4 hits for Q5
+23:37:43 | process.result_generation | INFO | RRF fused 4 bm25 4 bool 4 dfr documents into 4 unique documents for query Q5
+23:37:43 | module.search.search_executor | INFO | Saved 29 hits for Q6
+23:37:43 | process.result_generation | INFO | RRF fused 29 bm25 29 bool 29 dfr documents into 29 unique documents for query Q6
+23:37:44 | module.search.search_executor | INFO | Saved 5 hits for Q7
+23:37:44 | process.result_generation | INFO | RRF fused 5 bm25 5 bool 5 dfr documents into 5 unique documents for query Q7
+23:37:44 | module.search.search_executor | INFO | Saved 131 hits for Q8
+23:37:44 | process.result_generation | INFO | RRF fused 131 bm25 131 bool 131 dfr documents into 131 unique documents for query Q8
+23:37:44 | module.search.search_executor | INFO | Saved 12 hits for Q9
+23:37:44 | process.result_generation | INFO | RRF fused 12 bm25 12 bool 12 dfr documents into 12 unique documents for query Q9
+23:37:44 | module.search.search_executor | INFO | Saved 60 hits for Q10
+23:37:44 | process.result_generation | INFO | RRF fused 60 bm25 60 bool 60 dfr documents into 60 unique documents for query Q10
+23:37:44 | module.search.search_executor | INFO | Saved 71 hits for Q11
+23:37:44 | process.result_generation | INFO | RRF fused 71 bm25 71 bool 71 dfr documents into 71 unique documents for query Q11
+23:37:44 | module.search.search_executor | INFO | Saved 4 hits for Q12
+23:37:44 | process.result_generation | INFO | RRF fused 4 bm25 4 bool 4 dfr documents into 4 unique documents for query Q12
+23:37:44 | module.search.search_executor | INFO | Saved 16 hits for Q13
+23:37:44 | process.result_generation | INFO | RRF fused 16 bm25 16 bool 16 dfr documents into 16 unique documents for query Q13
+23:37:44 | module.search.search_executor | INFO | Saved 64 hits for Q14
+23:37:44 | process.result_generation | INFO | RRF fused 64 bm25 64 bool 64 dfr documents into 64 unique documents for query Q14
+23:37:44 | module.search.search_executor | INFO | Saved 49 hits for Q15
+23:37:44 | process.result_generation | INFO | RRF fused 49 bm25 49 bool 49 dfr documents into 49 unique documents for query Q15
+23:37:44 | module.search.search_executor | INFO | Saved 57 hits for Q16
+23:37:44 | process.result_generation | INFO | RRF fused 57 bm25 57 bool 57 dfr documents into 57 unique documents for query Q16
+23:37:44 | module.search.search_executor | INFO | Saved 6 hits for Q17
+23:37:44 | process.result_generation | INFO | RRF fused 6 bm25 6 bool 6 dfr documents into 6 unique documents for query Q17
+23:37:44 | module.search.search_executor | INFO | Saved 17 hits for Q18
+23:37:44 | process.result_generation | INFO | RRF fused 17 bm25 17 bool 17 dfr documents into 17 unique documents for query Q18
+23:37:44 | module.search.search_executor | INFO | Saved 3 hits for Q19
+23:37:44 | process.result_generation | INFO | RRF fused 3 bm25 3 bool 3 dfr documents into 3 unique documents for query Q19
+23:37:44 | module.search.search_executor | INFO | Saved 94 hits for Q20
+23:37:44 | process.result_generation | INFO | RRF fused 94 bm25 94 bool 94 dfr documents into 94 unique documents for query Q20
+23:37:44 | process.pipeline | INFO | >>> Evaluation
+23:37:44 | process.evaluation | INFO | Evaluation: workspace=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=rrf)(nori=t)
+23:37:45 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gem_v1)(qs=gem_v1)(sc=rrf)(nori=t)/graded.xlsx
+23:37:45 | process.pipeline | INFO | >>> Metrics
+23:37:45 | process.metrics | INFO | Metrics: workspace=0519 config=10100(ms=gem_v1)(qs=gem_v1)(sc=rrf)(nori=t)
+23:37:45 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/10100(ms=gem_v1)(qs=gem_v1)(sc=rrf)(nori=t)/calculated_metrics.xlsx
+23:37:45 | process.pipeline | INFO | === Pipeline complete: 10100(ms=gem_v1)(qs=gem_v1)(sc=rrf)(nori=t) ===
+23:37:45 | process.pipeline | INFO | Saved compounded results: /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/compounded_results.xlsx

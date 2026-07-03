@@ -1,0 +1,79 @@
+[
+  {
+    "index_syn": "NONE",
+    "index_llm": "NONE",
+    "query_syn": "NONE",
+    "query_llm": "NONE",
+    "result": "NONE",
+    "scorer": "bm25",
+    "nori_index": true,
+    "synonym_filter": false
+  },
+  {
+    "index_syn": "NONE",
+    "index_llm": "NONE",
+    "query_syn": "NONE",
+    "query_llm": "NONE",
+    "result": "NONE",
+    "scorer": "bm25",
+    "nori_index": false,
+    "synonym_filter": true,
+
+    "synonym_prompt": "gpt_v1"
+  },
+  {
+    "index_syn": "NONE",
+    "index_llm": "NONE",
+    "query_syn": "NONE",
+    "query_llm": "NONE",
+    "result": "NONE",
+    "scorer": "bm25",
+    "nori_index": true,
+    "synonym_filter": true,
+
+    "synonym_prompt": "gpt_v1"
+  },
+  {
+    "index_syn": "NONE",
+    "index_llm": "CACHED",
+    "query_syn": "NONE",
+    "query_llm": "CACHED",
+    "result": "GENERATE",
+    "scorer": "rrf",
+    "nori_index": false,
+    "synonym_filter": false,
+
+    "metadata_llm_prompt": "gpt_v1",
+    "query_llm_prompt": "gpt_v1",
+    "rerank_prompt": "gpt_v1"
+  },
+  {
+    "index_syn": "NONE",
+    "index_llm": "CACHED",
+    "query_syn": "NONE",
+    "query_llm": "CACHED",
+    "result": "GENERATE",
+    "scorer": "rrf",
+    "nori_index": true,
+    "synonym_filter": false,
+
+    "metadata_llm_prompt": "gpt_v1",
+    "query_llm_prompt": "gpt_v1",
+    "rerank_prompt": "gpt_v1"
+  },
+  {
+    "index_syn": "NONE",
+    "index_llm": "CACHED",
+    "query_syn": "NONE",
+    "query_llm": "CACHED",
+    "result": "GENERATE",
+    "scorer": "rrf",
+    "nori_index": false,
+    "synonym_filter": true,
+
+    "metadata_llm_prompt": "gpt_v1",
+    "query_llm_prompt": "gpt_v1",
+    "rerank_prompt": "gpt_v1",
+    "synonym_prompt": "gpt_v1"
+  }
+]

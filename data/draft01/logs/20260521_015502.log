@@ -1,0 +1,1042 @@
+01:55:02 | config.logging_setup | INFO | Logging to /Users/moonshim/PycharmProjects/PythonProject/data/0519/logs/20260521_015502.log
+01:55:02 | process.pipeline | INFO | === Custom batch: 1 run(s) on subpath=0519 ===
+01:55:02 | process.preflight | INFO | Injected ghost dependency: 01010(ml=gpt_v1)(ql=gpt_v1)(sc=bm25)(nori=t)(syn=gpt)  (required by RRF 01012(ml=gpt_v1)(ql=gpt_v1)(rr=gpt_v1)(sc=rrf)(nori=t)(syn=gpt))
+01:55:02 | process.preflight | INFO | Injected ghost dependency: 01010(ml=gpt_v1)(ql=gpt_v1)(sc=bool)(nori=t)(syn=gpt)  (required by RRF 01012(ml=gpt_v1)(ql=gpt_v1)(rr=gpt_v1)(sc=rrf)(nori=t)(syn=gpt))
+01:55:02 | process.preflight | INFO | Injected ghost dependency: 01010(ml=gpt_v1)(ql=gpt_v1)(sc=dfr)(nori=t)(syn=gpt)  (required by RRF 01012(ml=gpt_v1)(ql=gpt_v1)(rr=gpt_v1)(sc=rrf)(nori=t)(syn=gpt))
+01:55:02 | process.pipeline | INFO | Batch optimized into 1 index groups.
+01:55:02 | process.pipeline | INFO | --- Processing Group 1/1 (index: test02_b4d4ea21, runs: 4) ---
+01:55:02 | process.index_creation | INFO | Index creation (Group): index_name=test02_b4d4ea21 workspace=0519 syn=NONE llm=CACHED (effective: syn=NONE llm=CACHED) runs=4
+01:55:02 | elastic_transport.transport | INFO | HEAD http://localhost:9200/ [status:200 duration:0.009s]
+01:55:02 | elastic_transport.transport | INFO | HEAD http://localhost:9200/test02_b4d4ea21 [status:200 duration:0.003s]
+01:55:03 | elastic_transport.transport | INFO | DELETE http://localhost:9200/test02_b4d4ea21 [status:200 duration:0.052s]
+01:55:03 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21 [status:200 duration:0.674s]
+01:55:03 | module.index.elastic_index | INFO | Created Super Index test02_b4d4ea21 with custom mappings for 4 runs
+01:55:03 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/101001 [status:201 duration:0.226s]
+01:55:03 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/101002 [status:201 duration:0.011s]
+01:55:03 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/101003 [status:201 duration:0.013s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/101004 [status:201 duration:0.015s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/101005 [status:201 duration:0.013s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/101006 [status:201 duration:0.012s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/101101 [status:201 duration:0.017s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/101102 [status:201 duration:0.010s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/101103 [status:201 duration:0.013s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/102001 [status:201 duration:0.016s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/102002 [status:201 duration:0.018s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/102003 [status:201 duration:0.018s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/102004 [status:201 duration:0.015s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/102005 [status:201 duration:0.014s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/102006 [status:201 duration:0.017s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/102101 [status:201 duration:0.017s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/102102 [status:201 duration:0.013s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/102103 [status:201 duration:0.019s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/103001 [status:201 duration:0.021s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/103002 [status:201 duration:0.017s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/103003 [status:201 duration:0.016s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/103004 [status:201 duration:0.019s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/103005 [status:201 duration:0.018s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/103006 [status:201 duration:0.016s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/103101 [status:201 duration:0.013s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/103102 [status:201 duration:0.023s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/103103 [status:201 duration:0.022s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/104001 [status:201 duration:0.015s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/104002 [status:201 duration:0.016s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/104003 [status:201 duration:0.018s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/104004 [status:201 duration:0.020s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/104005 [status:201 duration:0.019s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/104006 [status:201 duration:0.018s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/104101 [status:201 duration:0.019s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/104102 [status:201 duration:0.015s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/104103 [status:201 duration:0.016s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/105001 [status:201 duration:0.017s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/105002 [status:201 duration:0.015s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/105003 [status:201 duration:0.019s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/105004 [status:201 duration:0.015s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/105005 [status:201 duration:0.023s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/105006 [status:201 duration:0.016s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/105101 [status:201 duration:0.018s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/105102 [status:201 duration:0.014s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/105103 [status:201 duration:0.016s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/106001 [status:201 duration:0.019s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/106002 [status:201 duration:0.022s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/106003 [status:201 duration:0.015s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/106004 [status:201 duration:0.020s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/106005 [status:201 duration:0.018s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/106006 [status:201 duration:0.019s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/106101 [status:201 duration:0.017s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/106102 [status:201 duration:0.015s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/106103 [status:201 duration:0.017s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/107001 [status:201 duration:0.016s]
+01:55:04 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/107002 [status:201 duration:0.018s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/107003 [status:201 duration:0.015s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/107004 [status:201 duration:0.014s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/107005 [status:201 duration:0.022s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/107006 [status:201 duration:0.019s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/107101 [status:201 duration:0.018s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/107102 [status:201 duration:0.013s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/107103 [status:201 duration:0.020s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/108001 [status:201 duration:0.019s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/108002 [status:201 duration:0.016s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/108003 [status:201 duration:0.016s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/108004 [status:201 duration:0.019s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/108005 [status:201 duration:0.016s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/108006 [status:201 duration:0.016s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/108101 [status:201 duration:0.018s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/108102 [status:201 duration:0.017s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/108103 [status:201 duration:0.017s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/109001 [status:201 duration:0.016s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/109002 [status:201 duration:0.015s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/109003 [status:201 duration:0.018s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/109004 [status:201 duration:0.021s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/109005 [status:201 duration:0.023s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/109006 [status:201 duration:0.025s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/109101 [status:201 duration:0.048s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/109102 [status:201 duration:0.036s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/109103 [status:201 duration:0.018s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/110001 [status:201 duration:0.022s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/110002 [status:201 duration:0.031s]
+01:55:05 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/110003 [status:201 duration:0.050s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/110004 [status:201 duration:1.388s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/110005 [status:201 duration:0.039s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/110006 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/110101 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/110102 [status:201 duration:0.018s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/110103 [status:201 duration:0.016s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/111001 [status:201 duration:0.018s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/111002 [status:201 duration:0.027s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/111003 [status:201 duration:0.016s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/111004 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/111005 [status:201 duration:0.016s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/111006 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/111101 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/111102 [status:201 duration:0.014s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/111103 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/112001 [status:201 duration:0.018s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/112002 [status:201 duration:0.019s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/112003 [status:201 duration:0.021s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/112004 [status:201 duration:0.023s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/112005 [status:201 duration:0.024s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/112006 [status:201 duration:0.018s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/112101 [status:201 duration:0.023s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/112102 [status:201 duration:0.018s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/112103 [status:201 duration:0.014s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/113001 [status:201 duration:0.014s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/113002 [status:201 duration:0.012s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/113003 [status:201 duration:0.017s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/113004 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/113005 [status:201 duration:0.018s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/113006 [status:201 duration:0.019s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/113101 [status:201 duration:0.017s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/113102 [status:201 duration:0.017s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/113103 [status:201 duration:0.020s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/114001 [status:201 duration:0.030s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/114002 [status:201 duration:0.017s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/114003 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/114004 [status:201 duration:0.023s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/114005 [status:201 duration:0.013s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/114006 [status:201 duration:0.013s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/114101 [status:201 duration:0.013s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/114102 [status:201 duration:0.016s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/114103 [status:201 duration:0.017s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/115001 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/115002 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/115003 [status:201 duration:0.016s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/115004 [status:201 duration:0.016s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/115005 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/115006 [status:201 duration:0.015s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/115101 [status:201 duration:0.013s]
+01:55:07 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/115102 [status:201 duration:0.014s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/115103 [status:201 duration:0.014s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/116001 [status:201 duration:0.019s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/116002 [status:201 duration:0.016s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/116003 [status:201 duration:0.017s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/116004 [status:201 duration:0.016s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/116005 [status:201 duration:0.019s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/116006 [status:201 duration:0.015s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/116101 [status:201 duration:0.024s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/116102 [status:201 duration:0.021s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/116103 [status:201 duration:0.024s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/117001 [status:201 duration:0.015s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/117002 [status:201 duration:0.017s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/117003 [status:201 duration:0.013s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/117004 [status:201 duration:0.011s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/117005 [status:201 duration:0.018s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/117006 [status:201 duration:0.012s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/117101 [status:201 duration:0.016s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/117102 [status:201 duration:0.017s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/117103 [status:201 duration:0.015s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/118001 [status:201 duration:0.014s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/118002 [status:201 duration:0.010s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/118003 [status:201 duration:0.014s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/118004 [status:201 duration:0.017s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/118005 [status:201 duration:0.020s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/118006 [status:201 duration:0.013s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/118101 [status:201 duration:0.016s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/118102 [status:201 duration:0.019s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/118103 [status:201 duration:0.015s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/119001 [status:201 duration:0.015s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/119002 [status:201 duration:0.012s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/119003 [status:201 duration:0.019s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/119004 [status:201 duration:0.016s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/119005 [status:201 duration:0.023s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/119006 [status:201 duration:0.014s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/119101 [status:201 duration:0.016s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/119102 [status:201 duration:0.016s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/119103 [status:201 duration:0.015s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/120001 [status:201 duration:0.020s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/120002 [status:201 duration:0.017s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/120003 [status:201 duration:0.013s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/120004 [status:201 duration:0.015s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/120005 [status:201 duration:0.017s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/120006 [status:201 duration:0.014s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/120101 [status:201 duration:0.015s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/120102 [status:201 duration:0.014s]
+01:55:08 | elastic_transport.transport | INFO | PUT http://localhost:9200/test02_b4d4ea21/_doc/120103 [status:201 duration:0.015s]
+01:55:08 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_refresh [status:200 duration:0.101s]
+01:55:08 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=01010(ml=gpt_v1)(ql=gpt_v1)(sc=bm25)(nori=t)(syn=gpt) ===
+01:55:08 | process.pipeline | INFO | >>> Query creation
+01:55:08 | process.query_creation | INFO | Query creation: workspace=0519 query_llm=CACHED scorer=bm25
+01:55:08 | process.query_creation | INFO | Query I/O: source=gpt_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/01010(ml=gpt_v1)(ql=gpt_v1)(sc=bm25)(nori=t)(syn=gpt)
+01:55:08 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/01010(ml=gpt_v1)(ql=gpt_v1)(sc=bm25)(nori=t)(syn=gpt)
+01:55:08 | process.pipeline | INFO | >>> Result generation
+01:55:08 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_b4d4ea21
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.055s]
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.037s]
+01:55:09 | module.search.search_executor | WARNING | Still too many clauses for Q1 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.038s]
+01:55:09 | module.search.search_executor | WARNING | Still too many clauses for Q1 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.019s]
+01:55:09 | module.search.search_executor | WARNING | Still too many clauses for Q1 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.076s]
+01:55:09 | module.search.search_executor | INFO | Saved 25 hits for Q1
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.049s]
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.055s]
+01:55:09 | module.search.search_executor | WARNING | Still too many clauses for Q2 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.057s]
+01:55:09 | module.search.search_executor | WARNING | Still too many clauses for Q2 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.024s]
+01:55:09 | module.search.search_executor | WARNING | Still too many clauses for Q2 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.050s]
+01:55:09 | module.search.search_executor | INFO | Saved 11 hits for Q2
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.015s]
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q3 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.019s]
+01:55:09 | module.search.search_executor | WARNING | Still too many clauses for Q3 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q3 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.020s]
+01:55:09 | module.search.search_executor | WARNING | Still too many clauses for Q3 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q3 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.067s]
+01:55:09 | module.search.search_executor | INFO | Saved 110 hits for Q3
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.036s]
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:09 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.034s]
+01:55:09 | module.search.search_executor | WARNING | Still too many clauses for Q4 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:09 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.035s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q4 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.020s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q4 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.040s]
+01:55:10 | module.search.search_executor | INFO | Saved 22 hits for Q4
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.034s]
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.030s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q5 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.033s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q5 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.017s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q5 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.059s]
+01:55:10 | module.search.search_executor | INFO | Saved 96 hits for Q5
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.031s]
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.034s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q6 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.033s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q6 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.018s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q6 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.053s]
+01:55:10 | module.search.search_executor | INFO | Saved 79 hits for Q6
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.033s]
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.030s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q7 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.033s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q7 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.016s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q7 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.041s]
+01:55:10 | module.search.search_executor | INFO | Saved 35 hits for Q7
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.029s]
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.028s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q8 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.027s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q8 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:10 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.016s]
+01:55:10 | module.search.search_executor | WARNING | Still too many clauses for Q8 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:10 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.778s]
+01:55:11 | module.search.search_executor | INFO | Saved 127 hits for Q8
+01:55:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.023s]
+01:55:11 | module.search.search_executor | WARNING | Too many clauses for Q9 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.024s]
+01:55:11 | module.search.search_executor | WARNING | Still too many clauses for Q9 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:11 | module.search.search_executor | WARNING | Too many clauses for Q9 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.018s]
+01:55:11 | module.search.search_executor | WARNING | Still too many clauses for Q9 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:11 | module.search.search_executor | WARNING | Too many clauses for Q9 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.040s]
+01:55:11 | module.search.search_executor | INFO | Saved 65 hits for Q9
+01:55:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.022s]
+01:55:11 | module.search.search_executor | WARNING | Too many clauses for Q10 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.020s]
+01:55:11 | module.search.search_executor | WARNING | Still too many clauses for Q10 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:11 | module.search.search_executor | WARNING | Too many clauses for Q10 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:11 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.020s]
+01:55:11 | module.search.search_executor | WARNING | Still too many clauses for Q10 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:11 | module.search.search_executor | WARNING | Too many clauses for Q10 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.052s]
+01:55:12 | module.search.search_executor | INFO | Saved 118 hits for Q10
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.058s]
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.049s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q11 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.040s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q11 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.025s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q11 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.066s]
+01:55:12 | module.search.search_executor | INFO | Saved 135 hits for Q11
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.050s]
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.042s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.042s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.022s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.013s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=1 max_syn=0 max_rows=1
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=1 max_syn=0 max_rows=1
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.036s]
+01:55:12 | module.search.search_executor | INFO | Saved 10 hits for Q12
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.057s]
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.048s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q13 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.043s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q13 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.017s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q13 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.045s]
+01:55:12 | module.search.search_executor | INFO | Saved 33 hits for Q13
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.042s]
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.053s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:12 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.043s]
+01:55:12 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:12 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.023s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.014s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=1 max_syn=0 max_rows=1
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=1 max_syn=0 max_rows=1
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.026s]
+01:55:13 | module.search.search_executor | INFO | Saved 17 hits for Q14
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.048s]
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.043s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q15 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.044s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q15 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.021s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q15 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.056s]
+01:55:13 | module.search.search_executor | INFO | Saved 92 hits for Q15
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.037s]
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.037s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q16 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.035s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q16 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.034s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q16 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.053s]
+01:55:13 | module.search.search_executor | INFO | Saved 138 hits for Q16
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.025s]
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.029s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q17 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.026s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q17 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.022s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q17 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.038s]
+01:55:13 | module.search.search_executor | INFO | Saved 24 hits for Q17
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.039s]
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.037s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q18 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.037s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q18 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.019s]
+01:55:13 | module.search.search_executor | WARNING | Still too many clauses for Q18 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:13 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:13 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.040s]
+01:55:13 | module.search.search_executor | INFO | Saved 34 hits for Q18
+01:55:14 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.050s]
+01:55:14 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:14 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.053s]
+01:55:14 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:14 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:14 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.045s]
+01:55:14 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:14 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:14 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.028s]
+01:55:14 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:14 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:14 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.018s]
+01:55:14 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=1 max_syn=0 max_rows=1
+01:55:14 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=1 max_syn=0 max_rows=1
+01:55:14 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.038s]
+01:55:14 | module.search.search_executor | INFO | Saved 16 hits for Q19
+01:55:14 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.027s]
+01:55:14 | module.search.search_executor | WARNING | Too many clauses for Q20 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:14 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.028s]
+01:55:14 | module.search.search_executor | WARNING | Still too many clauses for Q20 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:14 | module.search.search_executor | WARNING | Too many clauses for Q20 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:14 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.027s]
+01:55:14 | module.search.search_executor | WARNING | Still too many clauses for Q20 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:14 | module.search.search_executor | WARNING | Too many clauses for Q20 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:14 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.059s]
+01:55:14 | module.search.search_executor | INFO | Saved 112 hits for Q20
+01:55:14 | process.pipeline | INFO | >>> Evaluation
+01:55:14 | process.evaluation | INFO | Evaluation: workspace=0519 config=01010(ml=gpt_v1)(ql=gpt_v1)(sc=bm25)(nori=t)(syn=gpt)
+01:55:15 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/01010(ml=gpt_v1)(ql=gpt_v1)(sc=bm25)(nori=t)(syn=gpt)/graded.xlsx
+01:55:15 | process.pipeline | INFO | >>> Metrics
+01:55:15 | process.metrics | INFO | Metrics: workspace=0519 config=01010(ml=gpt_v1)(ql=gpt_v1)(sc=bm25)(nori=t)(syn=gpt)
+01:55:15 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/01010(ml=gpt_v1)(ql=gpt_v1)(sc=bm25)(nori=t)(syn=gpt)/calculated_metrics.xlsx
+01:55:15 | process.pipeline | INFO | === Pipeline complete: 01010(ml=gpt_v1)(ql=gpt_v1)(sc=bm25)(nori=t)(syn=gpt) ===
+01:55:15 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=01010(ml=gpt_v1)(ql=gpt_v1)(sc=bool)(nori=t)(syn=gpt) ===
+01:55:15 | process.pipeline | INFO | >>> Query creation
+01:55:15 | process.query_creation | INFO | Query creation: workspace=0519 query_llm=CACHED scorer=bool
+01:55:15 | process.query_creation | INFO | Query I/O: source=gpt_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/01010(ml=gpt_v1)(ql=gpt_v1)(sc=bool)(nori=t)(syn=gpt)
+01:55:15 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/01010(ml=gpt_v1)(ql=gpt_v1)(sc=bool)(nori=t)(syn=gpt)
+01:55:15 | process.pipeline | INFO | >>> Result generation
+01:55:15 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_b4d4ea21
+01:55:15 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.072s]
+01:55:15 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:15 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.060s]
+01:55:15 | module.search.search_executor | WARNING | Still too many clauses for Q1 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:15 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.070s]
+01:55:16 | module.search.search_executor | WARNING | Still too many clauses for Q1 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.043s]
+01:55:16 | module.search.search_executor | WARNING | Still too many clauses for Q1 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.051s]
+01:55:16 | module.search.search_executor | INFO | Saved 26 hits for Q1
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.080s]
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.073s]
+01:55:16 | module.search.search_executor | WARNING | Still too many clauses for Q2 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.077s]
+01:55:16 | module.search.search_executor | WARNING | Still too many clauses for Q2 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.046s]
+01:55:16 | module.search.search_executor | WARNING | Still too many clauses for Q2 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.036s]
+01:55:16 | module.search.search_executor | INFO | Saved 41 hits for Q2
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.028s]
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q3 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.028s]
+01:55:16 | module.search.search_executor | WARNING | Still too many clauses for Q3 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q3 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.028s]
+01:55:16 | module.search.search_executor | WARNING | Still too many clauses for Q3 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q3 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.125s]
+01:55:16 | module.search.search_executor | INFO | Saved 110 hits for Q3
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.059s]
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.056s]
+01:55:16 | module.search.search_executor | WARNING | Still too many clauses for Q4 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.056s]
+01:55:16 | module.search.search_executor | WARNING | Still too many clauses for Q4 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:16 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.046s]
+01:55:16 | module.search.search_executor | WARNING | Still too many clauses for Q4 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:16 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.073s]
+01:55:17 | module.search.search_executor | INFO | Saved 22 hits for Q4
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.067s]
+01:55:17 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.058s]
+01:55:17 | module.search.search_executor | WARNING | Still too many clauses for Q5 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:17 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.059s]
+01:55:17 | module.search.search_executor | WARNING | Still too many clauses for Q5 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:17 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.047s]
+01:55:17 | module.search.search_executor | WARNING | Still too many clauses for Q5 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:17 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.102s]
+01:55:17 | module.search.search_executor | INFO | Saved 96 hits for Q5
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.058s]
+01:55:17 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.060s]
+01:55:17 | module.search.search_executor | WARNING | Still too many clauses for Q6 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:17 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.068s]
+01:55:17 | module.search.search_executor | WARNING | Still too many clauses for Q6 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:17 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.043s]
+01:55:17 | module.search.search_executor | WARNING | Still too many clauses for Q6 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:17 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.071s]
+01:55:17 | module.search.search_executor | INFO | Saved 79 hits for Q6
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.063s]
+01:55:17 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:17 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.064s]
+01:55:17 | module.search.search_executor | WARNING | Still too many clauses for Q7 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:17 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.059s]
+01:55:18 | module.search.search_executor | WARNING | Still too many clauses for Q7 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.035s]
+01:55:18 | module.search.search_executor | WARNING | Still too many clauses for Q7 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.051s]
+01:55:18 | module.search.search_executor | INFO | Saved 53 hits for Q7
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.052s]
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.047s]
+01:55:18 | module.search.search_executor | WARNING | Still too many clauses for Q8 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.048s]
+01:55:18 | module.search.search_executor | WARNING | Still too many clauses for Q8 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.037s]
+01:55:18 | module.search.search_executor | WARNING | Still too many clauses for Q8 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.069s]
+01:55:18 | module.search.search_executor | INFO | Saved 127 hits for Q8
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.048s]
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q9 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.042s]
+01:55:18 | module.search.search_executor | WARNING | Still too many clauses for Q9 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q9 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.039s]
+01:55:18 | module.search.search_executor | WARNING | Still too many clauses for Q9 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q9 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.117s]
+01:55:18 | module.search.search_executor | INFO | Saved 65 hits for Q9
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.033s]
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q10 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.031s]
+01:55:18 | module.search.search_executor | WARNING | Still too many clauses for Q10 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q10 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.033s]
+01:55:18 | module.search.search_executor | WARNING | Still too many clauses for Q10 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:18 | module.search.search_executor | WARNING | Too many clauses for Q10 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:18 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.123s]
+01:55:19 | module.search.search_executor | INFO | Saved 118 hits for Q10
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.101s]
+01:55:19 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.094s]
+01:55:19 | module.search.search_executor | WARNING | Still too many clauses for Q11 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:19 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.086s]
+01:55:19 | module.search.search_executor | WARNING | Still too many clauses for Q11 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:19 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.049s]
+01:55:19 | module.search.search_executor | WARNING | Still too many clauses for Q11 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:19 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.087s]
+01:55:19 | module.search.search_executor | INFO | Saved 144 hits for Q11
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.075s]
+01:55:19 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.074s]
+01:55:19 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:19 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.075s]
+01:55:19 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:19 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.051s]
+01:55:19 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:19 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.019s]
+01:55:19 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=1 max_syn=0 max_rows=1
+01:55:19 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=1 max_syn=0 max_rows=1
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.013s]
+01:55:19 | module.search.search_executor | INFO | Saved 63 hits for Q12
+01:55:19 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.080s]
+01:55:19 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.079s]
+01:55:20 | module.search.search_executor | WARNING | Still too many clauses for Q13 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.079s]
+01:55:20 | module.search.search_executor | WARNING | Still too many clauses for Q13 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.045s]
+01:55:20 | module.search.search_executor | WARNING | Still too many clauses for Q13 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.064s]
+01:55:20 | module.search.search_executor | INFO | Saved 94 hits for Q13
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.080s]
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.075s]
+01:55:20 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.077s]
+01:55:20 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.051s]
+01:55:20 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.057s]
+01:55:20 | module.search.search_executor | INFO | Saved 35 hits for Q14
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.083s]
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.083s]
+01:55:20 | module.search.search_executor | WARNING | Still too many clauses for Q15 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.079s]
+01:55:20 | module.search.search_executor | WARNING | Still too many clauses for Q15 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:20 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.053s]
+01:55:20 | module.search.search_executor | WARNING | Still too many clauses for Q15 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:20 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.074s]
+01:55:21 | module.search.search_executor | INFO | Saved 99 hits for Q15
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.067s]
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.066s]
+01:55:21 | module.search.search_executor | WARNING | Still too many clauses for Q16 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.069s]
+01:55:21 | module.search.search_executor | WARNING | Still too many clauses for Q16 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.050s]
+01:55:21 | module.search.search_executor | WARNING | Still too many clauses for Q16 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.083s]
+01:55:21 | module.search.search_executor | INFO | Saved 145 hits for Q16
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.044s]
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.044s]
+01:55:21 | module.search.search_executor | WARNING | Still too many clauses for Q17 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.045s]
+01:55:21 | module.search.search_executor | WARNING | Still too many clauses for Q17 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.043s]
+01:55:21 | module.search.search_executor | WARNING | Still too many clauses for Q17 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.056s]
+01:55:21 | module.search.search_executor | INFO | Saved 38 hits for Q17
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.078s]
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.065s]
+01:55:21 | module.search.search_executor | WARNING | Still too many clauses for Q18 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:21 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.066s]
+01:55:21 | module.search.search_executor | WARNING | Still too many clauses for Q18 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:21 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.043s]
+01:55:22 | module.search.search_executor | WARNING | Still too many clauses for Q18 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:22 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.066s]
+01:55:22 | module.search.search_executor | INFO | Saved 90 hits for Q18
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.086s]
+01:55:22 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.086s]
+01:55:22 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:22 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.080s]
+01:55:22 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:22 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.064s]
+01:55:22 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:22 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.019s]
+01:55:22 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=1 max_syn=0 max_rows=1
+01:55:22 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=1 max_syn=0 max_rows=1
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.027s]
+01:55:22 | module.search.search_executor | INFO | Saved 134 hits for Q19
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.049s]
+01:55:22 | module.search.search_executor | WARNING | Too many clauses for Q20 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.046s]
+01:55:22 | module.search.search_executor | WARNING | Still too many clauses for Q20 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:22 | module.search.search_executor | WARNING | Too many clauses for Q20 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.047s]
+01:55:22 | module.search.search_executor | WARNING | Still too many clauses for Q20 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:22 | module.search.search_executor | WARNING | Too many clauses for Q20 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:22 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.151s]
+01:55:22 | module.search.search_executor | INFO | Saved 112 hits for Q20
+01:55:22 | process.pipeline | INFO | >>> Evaluation
+01:55:22 | process.evaluation | INFO | Evaluation: workspace=0519 config=01010(ml=gpt_v1)(ql=gpt_v1)(sc=bool)(nori=t)(syn=gpt)
+01:55:24 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/01010(ml=gpt_v1)(ql=gpt_v1)(sc=bool)(nori=t)(syn=gpt)/graded.xlsx
+01:55:24 | process.pipeline | INFO | >>> Metrics
+01:55:24 | process.metrics | INFO | Metrics: workspace=0519 config=01010(ml=gpt_v1)(ql=gpt_v1)(sc=bool)(nori=t)(syn=gpt)
+01:55:24 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/01010(ml=gpt_v1)(ql=gpt_v1)(sc=bool)(nori=t)(syn=gpt)/calculated_metrics.xlsx
+01:55:24 | process.pipeline | INFO | === Pipeline complete: 01010(ml=gpt_v1)(ql=gpt_v1)(sc=bool)(nori=t)(syn=gpt) ===
+01:55:24 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=01010(ml=gpt_v1)(ql=gpt_v1)(sc=dfr)(nori=t)(syn=gpt) ===
+01:55:24 | process.pipeline | INFO | >>> Query creation
+01:55:24 | process.query_creation | INFO | Query creation: workspace=0519 query_llm=CACHED scorer=dfr
+01:55:24 | process.query_creation | INFO | Query I/O: source=gpt_v1 → out=/Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/01010(ml=gpt_v1)(ql=gpt_v1)(sc=dfr)(nori=t)(syn=gpt)
+01:55:24 | process.query_creation | INFO | Query creation complete: 20/20 files → /Users/moonshim/PycharmProjects/PythonProject/data/0519/search-query/01010(ml=gpt_v1)(ql=gpt_v1)(sc=dfr)(nori=t)(syn=gpt)
+01:55:24 | process.pipeline | INFO | >>> Result generation
+01:55:24 | process.result_generation | INFO | Result generation: workspace=0519 baseline=NONE prompt=None index_name=test02_b4d4ea21
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.041s]
+01:55:24 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.042s]
+01:55:24 | module.search.search_executor | WARNING | Still too many clauses for Q1 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:24 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.041s]
+01:55:24 | module.search.search_executor | WARNING | Still too many clauses for Q1 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:24 | module.search.search_executor | WARNING | Too many clauses for Q1 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.061s]
+01:55:24 | module.search.search_executor | INFO | Saved 49 hits for Q1
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.056s]
+01:55:24 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.050s]
+01:55:24 | module.search.search_executor | WARNING | Still too many clauses for Q2 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:24 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.055s]
+01:55:24 | module.search.search_executor | WARNING | Still too many clauses for Q2 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:24 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.032s]
+01:55:24 | module.search.search_executor | WARNING | Still too many clauses for Q2 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:24 | module.search.search_executor | WARNING | Too many clauses for Q2 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.037s]
+01:55:24 | module.search.search_executor | INFO | Saved 11 hits for Q2
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.018s]
+01:55:24 | module.search.search_executor | WARNING | Too many clauses for Q3 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.021s]
+01:55:24 | module.search.search_executor | WARNING | Still too many clauses for Q3 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:24 | module.search.search_executor | WARNING | Too many clauses for Q3 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.020s]
+01:55:24 | module.search.search_executor | WARNING | Still too many clauses for Q3 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:24 | module.search.search_executor | WARNING | Too many clauses for Q3 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:24 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.057s]
+01:55:24 | module.search.search_executor | INFO | Saved 110 hits for Q3
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.036s]
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.042s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q4 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.042s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q4 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q4 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.054s]
+01:55:25 | module.search.search_executor | INFO | Saved 74 hits for Q4
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.040s]
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.047s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q5 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.038s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q5 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q5 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.052s]
+01:55:25 | module.search.search_executor | INFO | Saved 117 hits for Q5
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.038s]
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.041s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q6 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.038s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q6 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.021s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q6 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q6 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.037s]
+01:55:25 | module.search.search_executor | INFO | Saved 79 hits for Q6
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.042s]
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.037s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q7 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.035s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q7 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q7 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.058s]
+01:55:25 | module.search.search_executor | INFO | Saved 98 hits for Q7
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.038s]
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.031s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q8 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:25 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.032s]
+01:55:25 | module.search.search_executor | WARNING | Still too many clauses for Q8 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:25 | module.search.search_executor | WARNING | Too many clauses for Q8 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.061s]
+01:55:26 | module.search.search_executor | INFO | Saved 169 hits for Q8
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.028s]
+01:55:26 | module.search.search_executor | WARNING | Too many clauses for Q9 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.024s]
+01:55:26 | module.search.search_executor | WARNING | Still too many clauses for Q9 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:26 | module.search.search_executor | WARNING | Too many clauses for Q9 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.024s]
+01:55:26 | module.search.search_executor | WARNING | Still too many clauses for Q9 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:26 | module.search.search_executor | WARNING | Too many clauses for Q9 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.042s]
+01:55:26 | module.search.search_executor | INFO | Saved 65 hits for Q9
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.067s]
+01:55:26 | module.search.search_executor | INFO | Saved 145 hits for Q10
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.062s]
+01:55:26 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.049s]
+01:55:26 | module.search.search_executor | WARNING | Still too many clauses for Q11 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:26 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.059s]
+01:55:26 | module.search.search_executor | WARNING | Still too many clauses for Q11 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:26 | module.search.search_executor | WARNING | Too many clauses for Q11 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.076s]
+01:55:26 | module.search.search_executor | INFO | Saved 154 hits for Q11
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.042s]
+01:55:26 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.040s]
+01:55:26 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:26 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.043s]
+01:55:26 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:26 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.028s]
+01:55:26 | module.search.search_executor | WARNING | Still too many clauses for Q12 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:26 | module.search.search_executor | WARNING | Too many clauses for Q12 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:26 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.047s]
+01:55:26 | module.search.search_executor | INFO | Saved 42 hits for Q12
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.056s]
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.053s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q13 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.055s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q13 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q13 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.059s]
+01:55:27 | module.search.search_executor | INFO | Saved 89 hits for Q13
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.063s]
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.054s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.059s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.033s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.018s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q14 — halving to max_terms=1 max_syn=0 max_rows=1
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q14 — retrying with max_terms=1 max_syn=0 max_rows=1
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.032s]
+01:55:27 | module.search.search_executor | INFO | Saved 17 hits for Q14
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.054s]
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.051s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q15 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.051s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q15 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.023s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q15 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q15 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.060s]
+01:55:27 | module.search.search_executor | INFO | Saved 92 hits for Q15
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.046s]
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.046s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q16 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:27 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.044s]
+01:55:27 | module.search.search_executor | WARNING | Still too many clauses for Q16 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:27 | module.search.search_executor | WARNING | Too many clauses for Q16 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.063s]
+01:55:28 | module.search.search_executor | INFO | Saved 161 hits for Q16
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.027s]
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.030s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q17 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.036s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q17 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.024s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q17 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q17 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.037s]
+01:55:28 | module.search.search_executor | INFO | Saved 24 hits for Q17
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.044s]
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.043s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q18 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.044s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q18 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.019s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q18 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q18 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.034s]
+01:55:28 | module.search.search_executor | INFO | Saved 34 hits for Q18
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.054s]
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.050s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.048s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.035s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=2 max_syn=1 max_rows=2
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=2 max_syn=1 max_rows=2
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.020s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q19 — halving to max_terms=1 max_syn=0 max_rows=1
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q19 — retrying with max_terms=1 max_syn=0 max_rows=1
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.032s]
+01:55:28 | module.search.search_executor | INFO | Saved 16 hits for Q19
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.037s]
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q20 — retrying with max_terms=16 max_syn=8 max_rows=20
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.033s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q20 — halving to max_terms=8 max_syn=4 max_rows=10
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q20 — retrying with max_terms=8 max_syn=4 max_rows=10
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:400 duration:0.030s]
+01:55:28 | module.search.search_executor | WARNING | Still too many clauses for Q20 — halving to max_terms=4 max_syn=2 max_rows=5
+01:55:28 | module.search.search_executor | WARNING | Too many clauses for Q20 — retrying with max_terms=4 max_syn=2 max_rows=5
+01:55:28 | elastic_transport.transport | INFO | POST http://localhost:9200/test02_b4d4ea21/_search [status:200 duration:0.055s]
+01:55:28 | module.search.search_executor | INFO | Saved 112 hits for Q20
+01:55:28 | process.pipeline | INFO | >>> Evaluation
+01:55:28 | process.evaluation | INFO | Evaluation: workspace=0519 config=01010(ml=gpt_v1)(ql=gpt_v1)(sc=dfr)(nori=t)(syn=gpt)
+01:55:30 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/01010(ml=gpt_v1)(ql=gpt_v1)(sc=dfr)(nori=t)(syn=gpt)/graded.xlsx
+01:55:30 | process.pipeline | INFO | >>> Metrics
+01:55:30 | process.metrics | INFO | Metrics: workspace=0519 config=01010(ml=gpt_v1)(ql=gpt_v1)(sc=dfr)(nori=t)(syn=gpt)
+01:55:30 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/01010(ml=gpt_v1)(ql=gpt_v1)(sc=dfr)(nori=t)(syn=gpt)/calculated_metrics.xlsx
+01:55:30 | process.pipeline | INFO | === Pipeline complete: 01010(ml=gpt_v1)(ql=gpt_v1)(sc=dfr)(nori=t)(syn=gpt) ===
+01:55:30 | process.pipeline | INFO | === Pipeline start: subpath=0519 config=01012(ml=gpt_v1)(ql=gpt_v1)(rr=gpt_v1)(sc=rrf)(nori=t)(syn=gpt) ===
+01:55:30 | process.pipeline | INFO | >>> Query creation
+01:55:30 | process.query_creation | INFO | Query creation: skipped for RRF — sub-scorer query JSONs are written by the ghost dependency runs (BM25/BOOLEAN/DFR) that precede this run.
+01:55:30 | process.pipeline | INFO | >>> Result generation
+01:55:30 | process.result_generation | INFO | Result generation: workspace=0519 baseline=GENERATE prompt=gpt_v1 index_name=test02_b4d4ea21
+01:55:30 | module.search.search_executor | INFO | Saved 49 hits for Q1
+01:55:30 | process.result_generation | INFO | RRF fused 25 bm25 26 bool 49 dfr documents into 49 unique documents for query Q1
+01:55:34 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:55:34 | module.search.search_executor | INFO | Saved 41 hits for Q2
+01:55:34 | process.result_generation | INFO | RRF fused 11 bm25 41 bool 11 dfr documents into 41 unique documents for query Q2
+01:55:38 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:55:39 | module.search.search_executor | INFO | Saved 110 hits for Q3
+01:55:39 | process.result_generation | INFO | RRF fused 110 bm25 110 bool 110 dfr documents into 110 unique documents for query Q3
+01:55:44 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:55:44 | module.search.search_executor | INFO | Saved 74 hits for Q4
+01:55:44 | process.result_generation | INFO | RRF fused 22 bm25 22 bool 74 dfr documents into 74 unique documents for query Q4
+01:55:48 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:55:48 | module.search.search_executor | INFO | Saved 117 hits for Q5
+01:55:48 | process.result_generation | INFO | RRF fused 96 bm25 96 bool 117 dfr documents into 117 unique documents for query Q5
+01:55:53 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:55:53 | module.search.search_executor | INFO | Saved 79 hits for Q6
+01:55:53 | process.result_generation | INFO | RRF fused 79 bm25 79 bool 79 dfr documents into 79 unique documents for query Q6
+01:55:59 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:55:59 | module.search.search_executor | INFO | Saved 98 hits for Q7
+01:55:59 | process.result_generation | INFO | RRF fused 35 bm25 53 bool 98 dfr documents into 98 unique documents for query Q7
+01:56:06 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:06 | module.search.search_executor | INFO | Saved 169 hits for Q8
+01:56:06 | process.result_generation | INFO | RRF fused 127 bm25 127 bool 169 dfr documents into 169 unique documents for query Q8
+01:56:15 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:16 | module.search.search_executor | INFO | Saved 65 hits for Q9
+01:56:16 | process.result_generation | INFO | RRF fused 65 bm25 65 bool 65 dfr documents into 65 unique documents for query Q9
+01:56:19 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:20 | module.search.search_executor | INFO | Saved 145 hits for Q10
+01:56:20 | process.result_generation | INFO | RRF fused 118 bm25 118 bool 145 dfr documents into 145 unique documents for query Q10
+01:56:25 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:25 | module.search.search_executor | INFO | Saved 154 hits for Q11
+01:56:25 | process.result_generation | INFO | RRF fused 135 bm25 144 bool 154 dfr documents into 154 unique documents for query Q11
+01:56:28 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:28 | module.search.search_executor | INFO | Saved 85 hits for Q12
+01:56:28 | process.result_generation | INFO | RRF fused 10 bm25 63 bool 42 dfr documents into 85 unique documents for query Q12
+01:56:31 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:31 | module.search.search_executor | INFO | Saved 100 hits for Q13
+01:56:31 | process.result_generation | INFO | RRF fused 33 bm25 94 bool 89 dfr documents into 100 unique documents for query Q13
+01:56:38 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:38 | module.search.search_executor | INFO | Saved 35 hits for Q14
+01:56:38 | process.result_generation | INFO | RRF fused 17 bm25 35 bool 17 dfr documents into 35 unique documents for query Q14
+01:56:43 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:43 | module.search.search_executor | INFO | Saved 99 hits for Q15
+01:56:43 | process.result_generation | INFO | RRF fused 92 bm25 99 bool 92 dfr documents into 99 unique documents for query Q15
+01:56:46 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:46 | module.search.search_executor | INFO | Saved 161 hits for Q16
+01:56:46 | process.result_generation | INFO | RRF fused 138 bm25 145 bool 161 dfr documents into 161 unique documents for query Q16
+01:56:51 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:51 | module.search.search_executor | INFO | Saved 38 hits for Q17
+01:56:51 | process.result_generation | INFO | RRF fused 24 bm25 38 bool 24 dfr documents into 38 unique documents for query Q17
+01:56:55 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:55 | module.search.search_executor | INFO | Saved 90 hits for Q18
+01:56:55 | process.result_generation | INFO | RRF fused 34 bm25 90 bool 34 dfr documents into 90 unique documents for query Q18
+01:56:59 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:56:59 | module.search.search_executor | INFO | Saved 134 hits for Q19
+01:56:59 | process.result_generation | INFO | RRF fused 16 bm25 134 bool 16 dfr documents into 134 unique documents for query Q19
+01:57:03 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:57:03 | module.search.search_executor | INFO | Saved 112 hits for Q20
+01:57:03 | process.result_generation | INFO | RRF fused 112 bm25 112 bool 112 dfr documents into 112 unique documents for query Q20
+01:57:07 | httpx | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+01:57:07 | process.pipeline | INFO | >>> Evaluation
+01:57:07 | process.evaluation | INFO | Evaluation: workspace=0519 config=01012(ml=gpt_v1)(ql=gpt_v1)(rr=gpt_v1)(sc=rrf)(nori=t)(syn=gpt)
+01:57:09 | process.evaluation | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/01012(ml=gpt_v1)(ql=gpt_v1)(rr=gpt_v1)(sc=rrf)(nori=t)(syn=gpt)/graded.xlsx
+01:57:09 | process.pipeline | INFO | >>> Metrics
+01:57:09 | process.metrics | INFO | Metrics: workspace=0519 config=01012(ml=gpt_v1)(ql=gpt_v1)(rr=gpt_v1)(sc=rrf)(nori=t)(syn=gpt)
+01:57:09 | process.metrics | INFO | Saved /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/01012(ml=gpt_v1)(ql=gpt_v1)(rr=gpt_v1)(sc=rrf)(nori=t)(syn=gpt)/calculated_metrics.xlsx
+01:57:09 | process.pipeline | INFO | === Pipeline complete: 01012(ml=gpt_v1)(ql=gpt_v1)(rr=gpt_v1)(sc=rrf)(nori=t)(syn=gpt) ===
+01:57:09 | process.pipeline | INFO | Saved compounded results: /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation/compounded_results.xlsx

@@ -1,0 +1,1430 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "function_score": {
+            "query": {
+                "bool": {
+                    "filter": [
+                        {
+                            "bool": {
+                                "should": [
+                                    {
+                                        "multi_match": {
+                                            "query": "교육부 제공",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    }
+                                ],
+                                "minimum_should_match": 1
+                            }
+                        },
+                        {
+                            "bool": {
+                                "should": [
+                                    {
+                                        "multi_match": {
+                                            "query": "수업자료",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "수업연구자료",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "수업 연구 자료",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "연구자료",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "교수학습자료",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "교육자료",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "수업자료집",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "티칭리소스",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "teaching materials",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "instructional materials",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    }
+                                ],
+                                "minimum_should_match": 1
+                            }
+                        },
+                        {
+                            "bool": {
+                                "should": [
+                                    {
+                                        "multi_match": {
+                                            "query": "목록",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "리스트",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "명단",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "일람",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "목차",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "내역",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "리스트업",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "list",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "자료목록",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    },
+                                    {
+                                        "multi_match": {
+                                            "query": "항목집합",
+                                            "fields": [
+                                                "name.nori^3.0",
+                                                "name.nori_synonym_gpt_v1",
+                                                "alternateName.nori^3.0",
+                                                "alternateName.nori_synonym_gpt_v1",
+                                                "description.nori^3.0",
+                                                "description.nori_synonym_gpt_v1",
+                                                "keywords.nori^3.0",
+                                                "keywords.nori_synonym_gpt_v1",
+                                                "syn_augmeta.nori^3.0",
+                                                "syn_augmeta.nori_synonym_gpt_v1",
+                                                "llm_augmeta.nori^3.0",
+                                                "llm_augmeta.nori_synonym_gpt_v1"
+                                            ],
+                                            "auto_generate_synonyms_phrase_query": false
+                                        }
+                                    }
+                                ],
+                                "minimum_should_match": 1
+                            }
+                        }
+                    ]
+                }
+            },
+            "functions": [
+                {
+                    "filter": {
+                        "bool": {
+                            "should": [
+                                {
+                                    "multi_match": {
+                                        "query": "교육부 제공",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업자료",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업연구자료",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업 연구 자료",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "연구자료",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "교수학습자료",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "교육자료",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업자료집",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "티칭리소스",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "teaching materials",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "instructional materials",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "목록",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "리스트",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "명단",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "일람",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "목차",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "내역",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "리스트업",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "list",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "자료목록",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "항목집합",
+                                        "fields": [
+                                            "name.nori^3.0",
+                                            "name.nori_synonym_gpt_v1",
+                                            "alternateName.nori^3.0",
+                                            "alternateName.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                }
+                            ],
+                            "minimum_should_match": 1
+                        }
+                    },
+                    "weight": 5
+                },
+                {
+                    "filter": {
+                        "bool": {
+                            "should": [
+                                {
+                                    "multi_match": {
+                                        "query": "교육부 제공",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업자료",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업연구자료",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업 연구 자료",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "연구자료",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "교수학습자료",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "교육자료",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업자료집",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "티칭리소스",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "teaching materials",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "instructional materials",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "목록",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "리스트",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "명단",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "일람",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "목차",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "내역",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "리스트업",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "list",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "자료목록",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "항목집합",
+                                        "fields": [
+                                            "keywords.nori^3.0",
+                                            "keywords.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                }
+                            ],
+                            "minimum_should_match": 1
+                        }
+                    },
+                    "weight": 4
+                },
+                {
+                    "filter": {
+                        "bool": {
+                            "should": [
+                                {
+                                    "multi_match": {
+                                        "query": "교육부 제공",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업자료",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업연구자료",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업 연구 자료",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "연구자료",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "교수학습자료",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "교육자료",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업자료집",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "티칭리소스",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "teaching materials",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "instructional materials",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "목록",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "리스트",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "명단",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "일람",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "목차",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "내역",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "리스트업",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "list",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "자료목록",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "항목집합",
+                                        "fields": [
+                                            "description.nori^3.0",
+                                            "description.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                }
+                            ],
+                            "minimum_should_match": 1
+                        }
+                    },
+                    "weight": 3
+                },
+                {
+                    "filter": {
+                        "bool": {
+                            "should": [
+                                {
+                                    "multi_match": {
+                                        "query": "교육부 제공",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업자료",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업연구자료",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업 연구 자료",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "연구자료",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "교수학습자료",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "교육자료",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "수업자료집",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "티칭리소스",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "teaching materials",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "instructional materials",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "목록",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "리스트",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "명단",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "일람",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "목차",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "내역",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "리스트업",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "list",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "자료목록",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                },
+                                {
+                                    "multi_match": {
+                                        "query": "항목집합",
+                                        "fields": [
+                                            "syn_augmeta.nori^3.0",
+                                            "syn_augmeta.nori_synonym_gpt_v1",
+                                            "llm_augmeta.nori^3.0",
+                                            "llm_augmeta.nori_synonym_gpt_v1"
+                                        ],
+                                        "auto_generate_synonyms_phrase_query": false
+                                    }
+                                }
+                            ],
+                            "minimum_should_match": 1
+                        }
+                    },
+                    "weight": 1
+                }
+            ],
+            "score_mode": "max",
+            "boost_mode": "replace"
+        }
+    }
+}

@@ -1,0 +1,308 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "안양시",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "경기도 안양시",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "안양시청",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "안양시 행정구역",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "안양시 관할구역",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "안양시 지방자치단체",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "학원",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "교육기관",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "사설교육기관",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "평생교육시설",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원설립·운영등록",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원업체",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "주소",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "도로명주소",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "지번주소",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "행정구역주소",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "건물주소",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "주소정보",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

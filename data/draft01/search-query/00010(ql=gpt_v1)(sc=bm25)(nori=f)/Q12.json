@@ -1,0 +1,398 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "서울",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울특별시",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "수도권",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "특별시",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울시",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울광역시",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울행정구역",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "서울지역",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "학원",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "교육기관",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "사교육기관",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원설립",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원등록",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원종류",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원정보",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "위치",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "소재지",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "주소",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "지리정보",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "위치정보",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "위치좌표",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "지번",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "행정구역위치",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

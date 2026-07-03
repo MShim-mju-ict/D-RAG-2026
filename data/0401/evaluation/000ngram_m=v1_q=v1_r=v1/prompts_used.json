@@ -1,6 +1,0 @@
-{
-  "config_str": "000ngram_m=v1_q=v1_r=v1",
-  "metadata_prompt": "v1",
-  "query_prompt": "v1",
-  "rerank_prompt": "v1"
-}

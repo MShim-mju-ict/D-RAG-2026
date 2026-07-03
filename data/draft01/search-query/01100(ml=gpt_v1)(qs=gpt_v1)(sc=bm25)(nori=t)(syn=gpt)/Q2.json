@@ -1,0 +1,675 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "서울",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "코로나",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "covid19",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "코로나19",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "코비드19",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "코로나 바이러스",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "COVID-19",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "신종 코로나바이러스",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "코로나바이러스감염증",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "코비드",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "신종코로나",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "백신",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "접종",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "예방접종",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "백신접종",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "주사",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "인플루엔자 접종",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "코로나19 접종",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "vaccination",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "inoculation",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "접종자",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "백신접종자",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "예방접종자",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "백신맞은사람",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "백신수령자",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "백신투여자",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "vaccinated person",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "inoculated person",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "접종 인원",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "백신 대상자",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

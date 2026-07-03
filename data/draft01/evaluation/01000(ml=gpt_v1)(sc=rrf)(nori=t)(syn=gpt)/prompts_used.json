@@ -1,0 +1,5 @@
+{
+  "config_str": "01000(ml=gpt_v1)(sc=rrf)(nori=t)(syn=gpt)",
+  "metadata_llm_prompt": "gpt_v1",
+  "synonym_prompt": "gpt_v1"
+}

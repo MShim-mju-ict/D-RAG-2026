@@ -1,0 +1,181 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "서울",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "자살률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "자살률통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "자살률 통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "자살 통계",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "자살 사망률",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "자살 현황",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "자살 데이터",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "suicide statistics",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "suicide rate",
+                                    "fields": [
+                                        "name",
+                                        "alternateName",
+                                        "description",
+                                        "keywords",
+                                        "syn_augmeta",
+                                        "llm_augmeta"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,6 @@
+{
+  "config_str": "01002(ml=gpt_v1)(rr=gpt_v1)(sc=rrf)(nori=t)(syn=gpt)",
+  "metadata_llm_prompt": "gpt_v1",
+  "synonym_prompt": "gpt_v1",
+  "rerank_prompt": "gpt_v1"
+}

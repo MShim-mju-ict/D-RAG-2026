@@ -1,0 +1,668 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "약국",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "약방",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "약제상",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "약사",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "약국점",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "약품점",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "pharmacy",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "drugstore",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "의약품 판매점",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "의약품점",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "현황",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "일반현황",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "기본현황",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "개요",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "일반 정보",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "현황 정보",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "Overview",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "General Status",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "현황자료",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "종합현황",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "정보",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "뉴스",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "소식",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "보도",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "신문",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "뉴스기사",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "뉴스 보도",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "news",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "언론보도",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "방송뉴스",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

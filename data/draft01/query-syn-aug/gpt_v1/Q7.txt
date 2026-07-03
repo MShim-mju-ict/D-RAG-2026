@@ -1,0 +1,3 @@
+노인, 고령, 노령, 고연령, 장년, 시니어, 고령자, 고령 인구, elderly, senior
+복지, 사회복지일반, 사회복지, 사회복지 서비스, 사회 복지 일반, 사회복지정책, 사회복지제도, social welfare, 복지정책, 공공복지
+시설, 시설유형, 시설 종류, 시설 타입, 시설 분류, 시설 형태, 시설 category, facility type, facility category, 시설 유형

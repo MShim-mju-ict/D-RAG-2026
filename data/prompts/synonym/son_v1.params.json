@@ -1,0 +1,18 @@
+{
+  "provider": "claude",
+  "model": "claude-sonnet-4-5",
+  "temperature": 0.3,
+  "max_tokens": 512,
+  "tool_schema": {
+    "type": "object",
+    "properties": {
+      "synonyms": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": ["synonyms"]
+  }
+}

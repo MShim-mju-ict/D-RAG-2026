@@ -1,0 +1,430 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "유치원",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "어린이집",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "키즈가든",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "프리스쿨",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "kindergarten",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "유아교육기관",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "보육시설",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "유아원",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "유아학교",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "수업일수",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "수업 일수",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학사일수",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학사 일수",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "수업기간",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "수업 기간",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학기일수",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학기 일수",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "교육일수",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "school days",
+                                    "fields": [
+                                        "name.nori^3.0",
+                                        "name.nori_synonym_gpt_v1",
+                                        "alternateName.nori^3.0",
+                                        "alternateName.nori_synonym_gpt_v1",
+                                        "description.nori^3.0",
+                                        "description.nori_synonym_gpt_v1",
+                                        "keywords.nori^3.0",
+                                        "keywords.nori_synonym_gpt_v1",
+                                        "syn_augmeta.nori^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1",
+                                        "llm_augmeta.nori^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1"
+                                    ],
+                                    "type": "best_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "temperature": 0.5,
+  "max_tokens": 32768,
+  "response_mime_type": "application/json",
+  "thinking_budget": 1000,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "keywords": {
+        "type": "array",
+        "items": {"type": "string"}
+      }
+    },
+    "required": ["keywords"]
+  }
+}

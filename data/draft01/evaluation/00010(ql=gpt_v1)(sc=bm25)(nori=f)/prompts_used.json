@@ -1,0 +1,4 @@
+{
+  "config_str": "00010(ql=gpt_v1)(sc=bm25)(nori=f)",
+  "query_llm_prompt": "gpt_v1"
+}

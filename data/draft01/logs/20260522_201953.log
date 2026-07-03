@@ -1,0 +1,172 @@
+20:19:53 | config.logging_setup | INFO | Logging to /Users/moonshim/PycharmProjects/PythonProject/data/0519/logs/20260522_201953.log
+20:19:53 | process.pipeline | INFO | === Custom batch: 1 run(s) on subpath=0519 ===
+20:19:53 | process.preflight | INFO | Injected ghost dependency: 00000(sc=bm25)(nori=t)  (required by RRF 00002(rr=gpt_v1)(sc=rrf)(nori=t))
+20:19:53 | process.preflight | INFO | Injected ghost dependency: 00000(sc=bool)(nori=t)  (required by RRF 00002(rr=gpt_v1)(sc=rrf)(nori=t))
+20:19:53 | process.preflight | INFO | Injected ghost dependency: 00000(sc=dfr)(nori=t)  (required by RRF 00002(rr=gpt_v1)(sc=rrf)(nori=t))
+20:19:53 | process.preflight | INFO | Injected rrf_none doc ghost: 00000(sc=rrf)(nori=t)  (unreranked metrics for 00002(rr=gpt_v1)(sc=rrf)(nori=t))
+20:19:53 | process.pipeline | INFO | Batch optimized into 1 index groups.
+20:19:53 | process.pipeline | INFO | --- Processing Group 1/1 (index: test02_772e4cce, runs: 5) ---
+20:19:53 | process.index_creation | INFO | Index creation (Group): index_name=test02_772e4cce workspace=0519 syn=NONE llm=NONE (effective: syn=NONE llm=NONE) runs=5
+20:19:53 | elastic_transport.transport | INFO | HEAD http://localhost:9200/ [status:N/A duration:0.013s]
+20:19:53 | elastic_transport.node_pool | WARNING | Node <Urllib3HttpNode(http://localhost:9200)> has failed for 1 times in a row, putting on 1 second timeout
+20:19:53 | elastic_transport.transport | WARNING | Retrying request after failure (attempt 0 of 3)
+Traceback (most recent call last):
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 174, in _new_conn
+    conn = connection.create_connection(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/util/connection.py", line 96, in create_connection
+    raise err
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/util/connection.py", line 86, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 61] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/elastic_transport/_node/_http_urllib3.py", line 167, in perform_request
+    response = self.pool.urlopen(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 755, in urlopen
+    retries = retries.increment(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/util/retry.py", line 507, in increment
+    raise six.reraise(type(error), error, _stacktrace)
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/packages/six.py", line 770, in reraise
+    raise value
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 699, in urlopen
+    httplib_response = self._make_request(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 394, in _make_request
+    conn.request(method, url, **httplib_request_kw)
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 239, in request
+    super(HTTPConnection, self).request(method, url, body=body, headers=headers)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1285, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1331, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1280, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1040, in _send_output
+    self.send(msg)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 980, in send
+    self.connect()
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 205, in connect
+    conn = self._new_conn()
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 186, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x110807670>: Failed to establish a new connection: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/elastic_transport/_transport.py", line 344, in perform_request
+    resp = node.perform_request(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/elastic_transport/_node/_http_urllib3.py", line 202, in perform_request
+    raise err from e
+elastic_transport.ConnectionError: Connection error caused by: NewConnectionError(<urllib3.connection.HTTPConnection object at 0x110807670>: Failed to establish a new connection: [Errno 61] Connection refused)
+20:19:53 | elastic_transport.transport | INFO | HEAD http://localhost:9200/ [status:N/A duration:0.001s]
+20:19:53 | elastic_transport.node_pool | WARNING | Node <Urllib3HttpNode(http://localhost:9200)> has failed for 2 times in a row, putting on 2 second timeout
+20:19:53 | elastic_transport.transport | WARNING | Retrying request after failure (attempt 1 of 3)
+Traceback (most recent call last):
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 174, in _new_conn
+    conn = connection.create_connection(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/util/connection.py", line 96, in create_connection
+    raise err
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/util/connection.py", line 86, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 61] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/elastic_transport/_node/_http_urllib3.py", line 167, in perform_request
+    response = self.pool.urlopen(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 755, in urlopen
+    retries = retries.increment(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/util/retry.py", line 507, in increment
+    raise six.reraise(type(error), error, _stacktrace)
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/packages/six.py", line 770, in reraise
+    raise value
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 699, in urlopen
+    httplib_response = self._make_request(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 394, in _make_request
+    conn.request(method, url, **httplib_request_kw)
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 239, in request
+    super(HTTPConnection, self).request(method, url, body=body, headers=headers)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1285, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1331, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1280, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1040, in _send_output
+    self.send(msg)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 980, in send
+    self.connect()
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 205, in connect
+    conn = self._new_conn()
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 186, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x110807970>: Failed to establish a new connection: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/elastic_transport/_transport.py", line 344, in perform_request
+    resp = node.perform_request(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/elastic_transport/_node/_http_urllib3.py", line 202, in perform_request
+    raise err from e
+elastic_transport.ConnectionError: Connection error caused by: NewConnectionError(<urllib3.connection.HTTPConnection object at 0x110807970>: Failed to establish a new connection: [Errno 61] Connection refused)
+20:19:53 | elastic_transport.transport | INFO | HEAD http://localhost:9200/ [status:N/A duration:0.001s]
+20:19:53 | elastic_transport.node_pool | WARNING | Node <Urllib3HttpNode(http://localhost:9200)> has failed for 3 times in a row, putting on 4 second timeout
+20:19:53 | elastic_transport.transport | WARNING | Retrying request after failure (attempt 2 of 3)
+Traceback (most recent call last):
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 174, in _new_conn
+    conn = connection.create_connection(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/util/connection.py", line 96, in create_connection
+    raise err
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/util/connection.py", line 86, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 61] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/elastic_transport/_node/_http_urllib3.py", line 167, in perform_request
+    response = self.pool.urlopen(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 755, in urlopen
+    retries = retries.increment(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/util/retry.py", line 507, in increment
+    raise six.reraise(type(error), error, _stacktrace)
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/packages/six.py", line 770, in reraise
+    raise value
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 699, in urlopen
+    httplib_response = self._make_request(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connectionpool.py", line 394, in _make_request
+    conn.request(method, url, **httplib_request_kw)
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 239, in request
+    super(HTTPConnection, self).request(method, url, body=body, headers=headers)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1285, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1331, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1280, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 1040, in _send_output
+    self.send(msg)
+  File "/Library/Frameworks/Python.framework/Versions/3.9/lib/python3.9/http/client.py", line 980, in send
+    self.connect()
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 205, in connect
+    conn = self._new_conn()
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/urllib3/connection.py", line 186, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object at 0x110807d60>: Failed to establish a new connection: [Errno 61] Connection refused
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/elastic_transport/_transport.py", line 344, in perform_request
+    resp = node.perform_request(
+  File "/Users/moonshim/PycharmProjects/PythonProject/.venv/lib/python3.9/site-packages/elastic_transport/_node/_http_urllib3.py", line 202, in perform_request
+    raise err from e
+elastic_transport.ConnectionError: Connection error caused by: NewConnectionError(<urllib3.connection.HTTPConnection object at 0x110807d60>: Failed to establish a new connection: [Errno 61] Connection refused)
+20:19:53 | elastic_transport.transport | INFO | HEAD http://localhost:9200/ [status:N/A duration:0.001s]
+20:19:53 | elastic_transport.node_pool | WARNING | Node <Urllib3HttpNode(http://localhost:9200)> has failed for 4 times in a row, putting on 8 second timeout
+20:19:53 | process.pipeline | ERROR | !!! Index creation failed for group test02_772e4cce: Elasticsearch is not reachable at http://localhost:9200
+20:19:53 | process.pipeline | ERROR | Evaluation root not found: /Users/moonshim/PycharmProjects/PythonProject/data/0519/evaluation

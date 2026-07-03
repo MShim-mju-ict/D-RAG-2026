@@ -1,0 +1,7 @@
+{
+  "provider": "openai",
+  "model": "o4-mini",
+  "max_completion_tokens": 512,
+  "reasoning_effort": "low",
+  "response_format": {"type": "json_object"}
+}

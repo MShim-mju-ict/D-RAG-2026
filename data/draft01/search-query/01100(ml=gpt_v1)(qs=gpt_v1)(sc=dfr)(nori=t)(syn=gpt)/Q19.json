@@ -1,0 +1,479 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "안양시",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "학원",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원명",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원 이름",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "교육기관명",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "교육기관 이름",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "교육기관",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원명칭",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학원명단",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "academy name",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "institute name",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "주소",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "도로명주소",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "도로명 주소",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "새주소",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "신주소",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "도로 주소",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "지번주소",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "도로명",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "address by road name",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "street address",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

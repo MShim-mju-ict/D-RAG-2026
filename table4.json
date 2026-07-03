@@ -1,0 +1,28 @@
+[
+  {
+    "index_syn": "NONE",
+    "index_llm": "NONE",
+    "query_syn": "NONE",
+    "query_llm": "NONE",
+    "result": "GENERATE",
+    "scorer": "bm25",
+    "nori_index": false,
+    "synonym_filter": false,
+
+    "rerank_prompt": "gpt_v1"
+  },
+  {
+    "index_syn": "NONE",
+    "index_llm": "CACHED",
+    "query_syn": "NONE",
+    "query_llm": "CACHED",
+    "result": "NONE",
+    "scorer": "rrf",
+    "nori_index": true,
+    "synonym_filter": true,
+
+    "metadata_llm_prompt": "gpt_v1",
+    "query_llm_prompt": "gpt_v1",
+    "synonym_prompt": "gpt_v1"
+  }
+]

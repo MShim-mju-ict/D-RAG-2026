@@ -1,0 +1,26 @@
+{
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "temperature": 0.1,
+  "max_tokens": 3000,
+  "response_mime_type": "application/json",
+  "thinking_budget": 1000,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "ranked_results": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id":          {"type": "string"},
+            "name":        {"type": "string"},
+            "explanation": {"type": "string"}
+          },
+          "required": ["id", "name", "explanation"]
+        }
+      }
+    },
+    "required": ["ranked_results"]
+  }
+}

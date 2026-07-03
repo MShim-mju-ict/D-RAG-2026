@@ -1,0 +1,864 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "외국인",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "외국인주민",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "외국인 거주자",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "외국인 주민",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "이주민",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "외국 국적자",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "외국인 노동자",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "다문화가정",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "foreign resident",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "immigrant",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "유학",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "국제교육",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "글로벌교육",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "해외교육",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "국제학습",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "국제교류교육",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "international education",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "세계교육",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "국제 교육",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "대학생",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "대학교 학생",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "학부생",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "대학 재학생",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "대학원생",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "college student",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "university student",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "캠퍼스 학생",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "대학 신입생",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "대학 졸업생",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "현황",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "일반현황",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "기본현황",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "개요",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "일반 정보",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "현황 정보",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "Overview",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "General Status",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "현황자료",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "종합현황",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,437 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "고등교육",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "대학교육",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "대학",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고등학교 이후 교육",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고등 학문",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "higher education",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "tertiary education",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고등교육기관",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고등교육과정",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "졸업 후",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "취업률",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고용률",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "취직률",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "일자리비율",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "취업 비율",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "고용 비율",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "employment rate",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "취업성공률",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            },
+                            {
+                                "multi_match": {
+                                    "query": "취업지표",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}

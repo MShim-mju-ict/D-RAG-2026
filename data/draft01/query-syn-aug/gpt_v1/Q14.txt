@@ -1,0 +1,4 @@
+외국인, 외국인주민, 외국인 거주자, 외국인 주민, 이주민, 외국 국적자, 외국인 노동자, 다문화가정, foreign resident, immigrant
+유학, 국제교육, 글로벌교육, 해외교육, 국제학습, 국제교류교육, international education, 세계교육, 국제 교육
+대학생, 대학교 학생, 학부생, 대학 재학생, 대학원생, college student, university student, 캠퍼스 학생, 대학 신입생, 대학 졸업생
+현황, 일반현황, 기본현황, 개요, 일반 정보, 현황 정보, Overview, General Status, 현황자료, 종합현황

@@ -1,0 +1,129 @@
+{
+    "size": 1000,
+    "_source": [
+        "name",
+        "alternateName",
+        "description",
+        "keywords",
+        "llm_augmeta",
+        "syn_augmeta"
+    ],
+    "query": {
+        "bool": {
+            "must": [
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "서울",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "코로나",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "백신",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                },
+                {
+                    "bool": {
+                        "should": [
+                            {
+                                "multi_match": {
+                                    "query": "접종자",
+                                    "fields": [
+                                        "name.nori_dfr^3.0",
+                                        "name.nori_synonym_gpt_v1_dfr",
+                                        "alternateName.nori_dfr^3.0",
+                                        "alternateName.nori_synonym_gpt_v1_dfr",
+                                        "description.nori_dfr^3.0",
+                                        "description.nori_synonym_gpt_v1_dfr",
+                                        "keywords.nori_dfr^3.0",
+                                        "keywords.nori_synonym_gpt_v1_dfr",
+                                        "syn_augmeta.nori_dfr^3.0",
+                                        "syn_augmeta.nori_synonym_gpt_v1_dfr",
+                                        "llm_augmeta.nori_dfr^3.0",
+                                        "llm_augmeta.nori_synonym_gpt_v1_dfr"
+                                    ],
+                                    "type": "most_fields",
+                                    "auto_generate_synonyms_phrase_query": false
+                                }
+                            }
+                        ],
+                        "minimum_should_match": 1
+                    }
+                }
+            ]
+        }
+    }
+}
